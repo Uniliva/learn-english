@@ -1,13 +1,155 @@
-.hero { padding: 4.5rem 0 3.5rem; text-align: center; background: var(--ifm-color-emphasis-100); }
-.titulo { font-size: clamp(2.2rem, 6vw, 3.4rem); margin-bottom: 0.6rem; }
-.subtitulo { font-size: 1.2rem; color: var(--ifm-color-emphasis-700); max-width: 38rem; margin: 0 auto 1.8rem; }
-.botoes { display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; }
-.grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.2rem; }
-.card { padding: 1.2rem 1.3rem; border-radius: 12px; border: 1px solid var(--ifm-color-emphasis-200); }
-.card h3 { margin: 0.4rem 0; }
-.card p { margin: 0; color: var(--ifm-color-emphasis-700); }
-.emoji { font-size: 1.8rem; }
-.niveis { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.7rem; }
-.nivel { display: flex; align-items: center; gap: 0.7rem; padding: 0.8rem 1rem; border-radius: 10px; border: 1px solid var(--ifm-color-emphasis-200); color: inherit; }
-.nivel:hover { border-color: var(--ifm-color-primary); text-decoration: none; }
-.cefr { font-weight: 700; color: var(--ifm-color-primary); min-width: 2rem; }
+.pagina {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0 1.25rem 5rem;
+}
+
+/* ---------- hero: texto à esquerda, linha das temporadas à direita ---------- */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 4rem;
+  align-items: start;
+  padding: 5rem 0 4rem;
+}
+.heroTexto { position: sticky; top: 6rem; }
+.titulo {
+  font-size: clamp(2.8rem, 6.4vw, 5rem);
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+  font-weight: 800;
+  margin: 0 0 1.6rem;
+}
+.lead {
+  font-size: 1.2rem;
+  line-height: 1.65;
+  max-width: 34rem;
+  color: var(--tinta-suave);
+  margin-bottom: 2rem;
+}
+.botoes { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+/* a linha: como um mapa de ônibus de Dublin, cada parada é uma temporada */
+.linha ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+.parada { position: relative; margin: 0; padding: 0 0 0.2rem; }
+.parada::before {
+  /* trecho da linha entre esta parada e a próxima */
+  content: '';
+  position: absolute;
+  left: 0.95rem;
+  top: 1.6rem;
+  bottom: -0.2rem;
+  width: 4px;
+  background: var(--nivel);
+  border-radius: 2px;
+}
+.parada:last-child::before { display: none; }
+.paradaLink {
+  display: grid;
+  grid-template-columns: 2.3rem 1fr;
+  gap: 0.9rem;
+  padding: 0.55rem 0.8rem 1.1rem 0;
+  color: inherit;
+  border-radius: 10px;
+}
+.paradaLink:hover { text-decoration: none; }
+.paradaLink:hover .paradaNome { color: var(--nivel); }
+.porta {
+  /* uma porta georgiana: retângulo com o topo em arco */
+  position: relative;
+  z-index: 1;
+  width: 1.9rem;
+  height: 2.3rem;
+  border-radius: 1rem 1rem 0.2rem 0.2rem;
+  background: var(--nivel);
+  box-shadow: inset 0 0 0 3px var(--papel), 0 0 0 2px var(--nivel);
+}
+.porta::after {
+  /* a maçaneta */
+  content: '';
+  position: absolute;
+  right: 0.42rem;
+  top: 55%;
+  width: 0.28rem;
+  height: 0.28rem;
+  border-radius: 50%;
+  background: var(--papel);
+}
+.paradaTexto { display: flex; flex-direction: column; gap: 0.15rem; padding-top: 0.1rem; }
+.paradaNome {
+  font-family: var(--ifm-heading-font-family);
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  transition: color 0.15s;
+}
+.cefr {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--nivel);
+  border: 1.5px solid var(--nivel);
+  border-radius: 4px;
+  padding: 0 0.3rem;
+  line-height: 1.4;
+}
+.paradaResumo { font-size: 0.95rem; color: var(--tinta-suave); line-height: 1.5; }
+
+/* ---------- como é uma lição: é uma sequência de verdade ---------- */
+.licao {
+  border-top: 1px solid var(--linha);
+  padding-top: 3rem;
+}
+.licao h2, .extras h2 { font-size: 1.7rem; letter-spacing: -0.01em; }
+.passos {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 1.2rem;
+  counter-reset: passo;
+}
+.passos li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: var(--tinta-suave);
+  border-top: 3px solid var(--ifm-color-primary);
+  padding-top: 0.8rem;
+}
+.passos strong { font-family: var(--ifm-heading-font-family); color: var(--tinta); font-size: 1rem; }
+.passoEmoji { font-size: 1.5rem; }
+
+/* ---------- trilhas e referência ---------- */
+.extras {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-top: 4rem;
+  padding-top: 3rem;
+  border-top: 1px solid var(--linha);
+}
+.extras p { color: var(--tinta-suave); max-width: 32rem; }
+.extras a { font-family: var(--ifm-heading-font-family); font-weight: 600; }
+
+/* ---------- celular e tablet ---------- */
+@media (max-width: 996px) {
+  .hero { grid-template-columns: 1fr; gap: 2.5rem; padding: 3rem 0 2.5rem; }
+  .heroTexto { position: static; }
+  .passos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .passos { grid-template-columns: 1fr; }
+  .extras { grid-template-columns: 1fr; gap: 2rem; }
+  .paradaNome { font-size: 1.15rem; }
+}

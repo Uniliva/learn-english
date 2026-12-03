@@ -1,30 +1,284 @@
+/* =========================================================================
+   Learn English: tema
+   Ideia: as portas georgianas de Dublin. Cada nível tem a cor de uma porta,
+   e essa cor acompanha o nível na página inicial, na barra lateral e nas lições.
+   Leitura: Literata (serifada feita para ler em tela) no texto,
+   Bricolage Grotesque nos títulos.
+   ========================================================================= */
+
 :root {
-  --ifm-color-primary: #1f6f5c;
-  --ifm-color-primary-dark: #1c6453;
-  --ifm-color-primary-darker: #1a5e4e;
-  --ifm-color-primary-darkest: #154d40;
-  --ifm-color-primary-light: #227a65;
-  --ifm-color-primary-lighter: #24806a;
-  --ifm-color-primary-lightest: #29917a;
-  --ifm-font-size-base: 106%;
-  --ifm-line-height-base: 1.7;
+  /* tinta e papel */
+  --tinta: #1d2733;
+  --tinta-suave: #4a5866;
+  --papel: #fbfbf9;
+  --papel-2: #f1f3f1;
+  --linha: #dfe3e1;
+
+  /* verde garrafa: a cor da marca */
+  --ifm-color-primary: #17594a;
+  --ifm-color-primary-dark: #145042;
+  --ifm-color-primary-darker: #134b3f;
+  --ifm-color-primary-darkest: #0f3e34;
+  --ifm-color-primary-light: #1a6252;
+  --ifm-color-primary-lighter: #1b6757;
+  --ifm-color-primary-lightest: #1f7562;
+
+  /* portas de Dublin, uma por nível */
+  --porta-0: #d99a0b; /* mostarda */
+  --porta-1: #2d7d4f; /* verde */
+  --porta-2: #c0392b; /* vermelho */
+  --porta-3: #2459a8; /* azul */
+  --porta-4: #7a3e94; /* roxo */
+  --porta-5: #0f7a7a; /* petróleo */
+  --porta-6: #59636e; /* ardósia */
+  --nivel: var(--ifm-color-primary);
+
+  --ifm-background-color: var(--papel);
+  --ifm-font-color-base: var(--tinta);
+  --ifm-color-content-secondary: var(--tinta-suave);
+  --ifm-font-family-base: 'Literata', Georgia, 'Times New Roman', serif;
+  --ifm-heading-font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+  --ifm-font-size-base: 112.5%; /* 18px */
+  --ifm-line-height-base: 1.75;
+  --ifm-heading-font-weight: 700;
+  --ifm-h1-font-size: 2.6rem;
+  --ifm-h2-font-size: 1.6rem;
+  --ifm-h3-font-size: 1.2rem;
+  --ifm-code-font-size: 88%;
+  --ifm-navbar-background-color: var(--papel);
+  --ifm-footer-background-color: #17202a;
+  --ifm-toc-border-color: var(--linha);
+  --ifm-table-stripe-background: transparent;
+  --ifm-global-radius: 6px;
+  --ifm-menu-color: var(--tinta-suave);
+  --docusaurus-highlighted-code-line-bg: rgb(23 89 74 / 10%);
 }
-[data-theme='dark'] {
-  --ifm-color-primary: #4fc1a3;
-  --ifm-color-primary-dark: #3eb897;
-  --ifm-color-primary-darker: #3aae8f;
-  --ifm-color-primary-darkest: #308f76;
-  --ifm-color-primary-light: #66c9ae;
-  --ifm-color-primary-lighter: #71ccb4;
-  --ifm-color-primary-lightest: #92d8c5;
+
+html[data-theme='dark'] {
+  --tinta: #e4e9ee;
+  --tinta-suave: #a7b3bf;
+  --papel: #172029;
+  --papel-2: #1e2934;
+  --linha: #2c3a47;
+
+  --ifm-color-primary: #5ec4a6;
+  --ifm-color-primary-dark: #45bb98;
+  --ifm-color-primary-darker: #3fb08f;
+  --ifm-color-primary-darkest: #349176;
+  --ifm-color-primary-light: #77cdb4;
+  --ifm-color-primary-lighter: #83d1bb;
+  --ifm-color-primary-lightest: #a7dfcf;
+
+  --porta-0: #f0b93a;
+  --porta-1: #5fbf85;
+  --porta-2: #ec7466;
+  --porta-3: #6f9ee6;
+  --porta-4: #b787cf;
+  --porta-5: #4cc3c3;
+  --porta-6: #98a3ae;
+
+  --ifm-background-color: var(--papel);
+  --ifm-background-surface-color: var(--papel-2);
+  --ifm-navbar-background-color: var(--papel);
+  --ifm-font-color-base: var(--tinta);
+  --ifm-footer-background-color: #111820;
+  --docusaurus-highlighted-code-line-bg: rgb(94 196 166 / 14%);
 }
-/* Respostas escondidas dos exercícios */
-details {
-  margin: 0.4rem 0 1rem;
-  padding: 0.4rem 0.8rem;
-  border-radius: 8px;
-  border: 1px solid var(--ifm-color-emphasis-300);
-  background: var(--ifm-color-emphasis-100);
+
+.nivel-0 { --nivel: var(--porta-0); }
+.nivel-1 { --nivel: var(--porta-1); }
+.nivel-2 { --nivel: var(--porta-2); }
+.nivel-3 { --nivel: var(--porta-3); }
+.nivel-4 { --nivel: var(--porta-4); }
+.nivel-5 { --nivel: var(--porta-5); }
+.nivel-6 { --nivel: var(--porta-6); }
+
+/* ---------- estrutura e tipografia ---------- */
+
+body { background: var(--papel); text-rendering: optimizeLegibility; }
+
+h1, h2, h3, h4, .navbar__title, .navbar__link, .footer__title, .menu, .pagination-nav, .table-of-contents, .breadcrumbs, .footer, .button {
+  font-family: var(--ifm-heading-font-family);
 }
-details summary { cursor: pointer; font-weight: 600; color: var(--ifm-color-primary); }
-.markdown blockquote { border-left-color: var(--ifm-color-primary); }
+
+.markdown { max-width: 68ch; }
+.markdown h1:first-child { letter-spacing: -0.02em; line-height: 1.1; margin-bottom: 1.2rem; }
+.markdown h2 { letter-spacing: -0.01em; margin-top: 2.6rem; }
+.markdown p, .markdown li { hyphens: auto; }
+.markdown a { text-underline-offset: 0.18em; }
+.markdown blockquote {
+  border-left: 3px solid var(--nivel);
+  background: var(--papel-2);
+  color: var(--tinta);
+  padding: 0.8rem 1.1rem;
+  border-radius: 0 6px 6px 0;
+}
+
+.markdown table { display: table; width: 100%; border-collapse: collapse; font-size: 0.92em; }
+.markdown table thead tr { border-bottom: 2px solid var(--tinta); }
+.markdown table th { font-family: var(--ifm-heading-font-family); text-align: left; background: transparent; }
+.markdown table td, .markdown table th { border: 0; border-bottom: 1px solid var(--linha); padding: 0.55rem 0.7rem; }
+.markdown table td:first-child strong { color: var(--ifm-color-primary); }
+@media (max-width: 700px) {
+  .markdown table { display: block; overflow-x: auto; }
+}
+
+/* navbar e barra lateral */
+.navbar { box-shadow: none; border-bottom: 1px solid var(--linha); }
+.navbar__title { font-weight: 800; letter-spacing: -0.01em; }
+.menu { font-size: 0.95rem; }
+.menu__link--active:not(.menu__link--sublist) { font-weight: 600; }
+.theme-doc-sidebar-container { border-right-color: var(--linha) !important; }
+
+/* bolinha com a cor do nível ao lado de cada nível na barra lateral */
+.menu__list-item-collapsible > a.menu__link[href*='/curso/nivel-']:not([href*='/modulo-'])::before {
+  content: '';
+  flex: none;
+  width: 0.7rem;
+  height: 1rem;
+  margin-right: 0.55rem;
+  border-radius: 0.35rem 0.35rem 0.1rem 0.1rem; /* uma portinha */
+  background: var(--porta-6);
+}
+a.menu__link[href*='/nivel-0-']:not([href*='/modulo-'])::before { background: var(--porta-0) !important; }
+a.menu__link[href*='/nivel-1-']:not([href*='/modulo-'])::before { background: var(--porta-1) !important; }
+a.menu__link[href*='/nivel-2-']:not([href*='/modulo-'])::before { background: var(--porta-2) !important; }
+a.menu__link[href*='/nivel-3-']:not([href*='/modulo-'])::before { background: var(--porta-3) !important; }
+a.menu__link[href*='/nivel-4-']:not([href*='/modulo-'])::before { background: var(--porta-4) !important; }
+a.menu__link[href*='/nivel-5-']:not([href*='/modulo-'])::before { background: var(--porta-5) !important; }
+
+.table-of-contents { font-size: 0.85rem; }
+.pagination-nav__link { border-color: var(--linha); }
+.pagination-nav__link:hover { border-color: var(--ifm-color-primary); }
+
+/* ---------- páginas do curso ---------- */
+
+.pagina-curso h1:first-child { border-bottom: 4px solid var(--nivel); padding-bottom: 0.6rem; display: inline-block; }
+
+/* linha "Nível 0 · Módulo 01 · Lição 01 · 15 min" */
+.licao-meta {
+  border: 0 !important;
+  background: transparent !important;
+  padding: 0 !important;
+  margin-top: -0.4rem;
+  font-family: var(--ifm-heading-font-family);
+  font-size: 0.9rem;
+  color: var(--tinta-suave) !important;
+}
+.licao-meta strong { color: var(--nivel); font-weight: 700; }
+
+/* blocos da lição */
+.bloco { margin: 2.4rem 0; }
+.bloco > h2 { font-size: 1.35rem; margin: 0 0 0.9rem; }
+
+.bloco--lembra,
+.bloco--missao,
+.bloco--resumo,
+.bloco--curiosidade {
+  padding: 1.1rem 1.4rem 0.4rem;
+  border-radius: 10px;
+  background: var(--papel-2);
+}
+.bloco--lembra { border-left: 5px solid var(--nivel); }
+
+/* a cena: roteiro com falas */
+.bloco--cena {
+  padding: 1.4rem 1.5rem 0.8rem;
+  border-radius: 12px;
+  border: 1px solid var(--linha);
+  background: var(--papel);
+  box-shadow: 0 1px 0 var(--linha);
+}
+.bloco--cena .rubrica { color: var(--tinta-suave); font-size: 0.95em; }
+.fala {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  gap: 0 1rem;
+  margin: 0 0 0.55rem;
+}
+.fala__quem {
+  font-family: var(--ifm-heading-font-family);
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding-top: 0.2rem;
+  text-align: right;
+  color: var(--cor-personagem, var(--tinta-suave));
+}
+.fala--rafa { --cor-personagem: var(--ifm-color-primary); }
+.fala--maya { --cor-personagem: var(--porta-3); }
+.fala--tom { --cor-personagem: var(--porta-2); }
+.fala--priya { --cor-personagem: var(--porta-4); }
+.fala--jake { --cor-personagem: var(--porta-0); }
+.fala--bia { --cor-personagem: var(--porta-5); }
+.fala--mrs-kowalski { --cor-personagem: var(--porta-6); }
+@media (max-width: 600px) {
+  :root { --ifm-font-size-base: 106%; --ifm-h1-font-size: 2.1rem; }
+  .fala { grid-template-columns: 1fr; margin-bottom: 0.9rem; }
+  .fala__quem { text-align: left; padding: 0; }
+  .bloco--cena { padding: 1.1rem 1rem 0.5rem; }
+}
+
+/* gramática de bolso: um caderno com margem */
+.bloco--gramatica {
+  padding-left: 1.4rem;
+  border-left: 2px dashed var(--nivel);
+}
+.bloco--gramatica .fala { grid-template-columns: auto 1fr; gap: 0 0.6rem; }
+.bloco--gramatica .fala__quem { text-align: left; }
+.erro-classico {
+  margin-top: 1.8rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 8px 8px 0 0;
+  background: color-mix(in srgb, var(--porta-2) 12%, transparent);
+  color: var(--porta-2);
+  font-size: 1.05rem;
+}
+.erro-classico + p { margin-top: -1rem; padding: 0.8rem 0.9rem 0; background: color-mix(in srgb, var(--porta-2) 5%, transparent); }
+
+/* fala aí: frases para repetir em voz alta */
+.bloco--fala-ai ol { padding-left: 1.2rem; }
+.bloco--fala-ai ol li { font-family: var(--ifm-heading-font-family); font-size: 1.1rem; margin-bottom: 0.25rem; }
+
+/* missão do dia */
+.bloco--missao { border: 2px solid var(--nivel); background: transparent; }
+
+/* resumo */
+.bloco--resumo ol { counter-reset: none; }
+.bloco--resumo li::marker { color: var(--nivel); font-weight: 700; }
+
+/* respostas escondidas dos exercícios */
+.markdown details {
+  margin: 0.4rem 0 1.4rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  --docusaurus-details-decoration-color: transparent;
+}
+.markdown details > summary {
+  display: inline-block;
+  list-style: none;
+  cursor: pointer;
+  padding: 0.15rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--linha);
+  font-family: var(--ifm-heading-font-family);
+  font-size: 0.85rem;
+  color: var(--ifm-color-primary);
+}
+.markdown details > summary::-webkit-details-marker { display: none; }
+.markdown details > summary::before { content: none !important; }
+.markdown details[open] > summary { background: var(--ifm-color-primary); border-color: var(--ifm-color-primary); color: var(--papel); }
+.markdown details > div { padding: 0.5rem 0 0 0.2rem; border: 0 !important; margin: 0 !important; }
+.markdown details > div > div { border: 0 !important; padding: 0 !important; }
+
+/* foco visível no teclado */
+a:focus-visible, summary:focus-visible, button:focus-visible {
+  outline: 3px solid var(--porta-0);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}

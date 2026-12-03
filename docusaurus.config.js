@@ -1,5 +1,6 @@
 // @ts-check
 import {themes as prismThemes} from 'prism-react-renderer';
+import rehypeLicao from './src/plugins/rehype-licao.mjs';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -20,6 +21,14 @@ const config = {
     hooks: {onBrokenMarkdownLinks: 'throw'},
   },
 
+  headTags: [
+    {tagName: 'link', attributes: {rel: 'preconnect', href: 'https://fonts.googleapis.com'}},
+    {tagName: 'link', attributes: {rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: 'anonymous'}},
+  ],
+  stylesheets: [
+    'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&display=swap',
+  ],
+
   i18n: {defaultLocale: 'pt-BR', locales: ['pt-BR']},
 
   presets: [
@@ -29,6 +38,7 @@ const config = {
       ({
         docs: {
           sidebarPath: './sidebars.js',
+          rehypePlugins: [rehypeLicao],
           editUrl: 'https://github.com/Uniliva/learn-english/edit/main/',
         },
         blog: false,
@@ -41,6 +51,8 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       colorMode: {respectPrefersColorScheme: true},
+      docs: {sidebar: {hideable: true, autoCollapseCategories: true}},
+      tableOfContents: {minHeadingLevel: 2, maxHeadingLevel: 2},
       navbar: {
         title: 'Learn English',
         logo: {alt: 'Learn English', src: 'img/favicon.svg'},
