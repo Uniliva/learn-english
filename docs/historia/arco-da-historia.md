@@ -38,3 +38,5 @@ A definir.
 
 - N0 M01 L01: Rafa recebe o e-mail de Maya e faz a primeira call. Maya pergunta se Rafa pode fazer a entrevista técnica "next week".
 - N0 M01 L02: entrevista marcada para terça, 10 a.m. horário de Dublin. Rafa não sabe que horas isso dá em Recife (gancho para o M03).
+- N0 M01 L03: Rafa conta para Bia (que mora em São Paulo e estuda Design). Bia espalha no grupo da família que Rafa vai morar na Irlanda.
+- N0 M01 L04: quarta-feira, call com Maya e Priya. Priya é de Londres, mora em Dublin, tem uma caneca "Ctrl+Z my life". Maya é do Canadá. Dublin: 12 graus e chuva; Recife: 30 graus.

@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Primeiro contato
 nivel: 0
 modulo: 01
-status: rascunho
+status: pronto
 ---
 
 # Módulo 01: Primeiro contato
@@ -20,5 +20,7 @@ status: rascunho
 
 - [Lição 01: Hi, I'm Rafa!](licao-01-hi-im-rafa.md)
 - [Lição 02: See you next week!](licao-02-see-you-next-week.md)
+- [Lição 03: Hey, Bia! What's up?](licao-03-hey-bia.md)
+- [Lição 04: Where are you from?](licao-04-where-are-you-from.md)
+- [Revisão do módulo](revisao.md)
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
