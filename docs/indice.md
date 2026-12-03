@@ -126,7 +126,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [Were you a good student?](curso/nivel-2-pre-intermediario/modulo-01-como-era/licao-03-were-you-a-good-student.md)
   - 🟢 [There was a bakery on the corner](curso/nivel-2-pre-intermediario/modulo-01-como-era/licao-04-there-was-a-bakery.md)
   - 🟢 [Revisão: Como era](curso/nivel-2-pre-intermediario/modulo-01-como-era/revisao.md)
-- ⚪ [Módulo 02: O que aconteceu?](curso/nivel-2-pre-intermediario/modulo-02-o-que-aconteceu/index.md)
+- 🟢 [Módulo 02: O que aconteceu?](curso/nivel-2-pre-intermediario/modulo-02-o-que-aconteceu/index.md)
+  - 🟢 [We decorated the flat](curso/nivel-2-pre-intermediario/modulo-02-o-que-aconteceu/licao-01-we-decorated-the-flat.md)
+  - 🟢 [I practised every night!](curso/nivel-2-pre-intermediario/modulo-02-o-que-aconteceu/licao-02-i-practised-every-night.md)
+  - 🟢 [Did you have a party, Mr. Lima?](curso/nivel-2-pre-intermediario/modulo-02-o-que-aconteceu/licao-03-did-you-have-a-party.md)
+  - 🟢 [What did you do yesterday?](curso/nivel-2-pre-intermediario/modulo-02-o-que-aconteceu/licao-04-what-did-you-do-yesterday.md)
+  - 🟢 [Revisão: O que aconteceu?](curso/nivel-2-pre-intermediario/modulo-02-o-que-aconteceu/revisao.md)
 - ⚪ [Módulo 03: Os irregulares](curso/nivel-2-pre-intermediario/modulo-03-verbos-irregulares/index.md)
 - ⚪ [Módulo 04: Contando histórias](curso/nivel-2-pre-intermediario/modulo-04-contando-historias/index.md)
 - ⚪ [Módulo 05: Planos](curso/nivel-2-pre-intermediario/modulo-05-planos/index.md)
@@ -192,4 +197,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 90 prontas, 0 em rascunho.
+**Lições:** 95 prontas, 0 em rascunho.

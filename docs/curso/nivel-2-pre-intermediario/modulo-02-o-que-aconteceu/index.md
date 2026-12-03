@@ -3,7 +3,7 @@ tipo: modulo
 titulo: O que aconteceu?
 nivel: 2
 modulo: 02
-status: planejado
+status: pronto
 ---
 
 # Módulo 02: O que aconteceu?
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: We decorated the flat](licao-01-we-decorated-the-flat.md)
+- [Lição 02: I practised every night!](licao-02-i-practised-every-night.md)
+- [Lição 03: Did you have a party, Mr. Lima?](licao-03-did-you-have-a-party.md)
+- [Lição 04: What did you do yesterday?](licao-04-what-did-you-do-yesterday.md)
+- [Revisão do módulo](revisao.md)
