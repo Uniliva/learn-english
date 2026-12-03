@@ -120,7 +120,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 
 ## [Nível 2: Pré-intermediário (A2)](curso/nivel-2-pre-intermediario/index.md)
 
-- ⚪ [Módulo 01: Como era](curso/nivel-2-pre-intermediario/modulo-01-como-era/index.md)
+- 🟢 [Módulo 01: Como era](curso/nivel-2-pre-intermediario/modulo-01-como-era/index.md)
+  - 🟢 [My childhood was great](curso/nivel-2-pre-intermediario/modulo-01-como-era/licao-01-my-childhood-was-great.md)
+  - 🟢 [It wasn't easy](curso/nivel-2-pre-intermediario/modulo-01-como-era/licao-02-it-wasnt-easy.md)
+  - 🟢 [Were you a good student?](curso/nivel-2-pre-intermediario/modulo-01-como-era/licao-03-were-you-a-good-student.md)
+  - 🟢 [There was a bakery on the corner](curso/nivel-2-pre-intermediario/modulo-01-como-era/licao-04-there-was-a-bakery.md)
+  - 🟢 [Revisão: Como era](curso/nivel-2-pre-intermediario/modulo-01-como-era/revisao.md)
 - ⚪ [Módulo 02: O que aconteceu?](curso/nivel-2-pre-intermediario/modulo-02-o-que-aconteceu/index.md)
 - ⚪ [Módulo 03: Os irregulares](curso/nivel-2-pre-intermediario/modulo-03-verbos-irregulares/index.md)
 - ⚪ [Módulo 04: Contando histórias](curso/nivel-2-pre-intermediario/modulo-04-contando-historias/index.md)
@@ -187,4 +192,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 85 prontas, 0 em rascunho.
+**Lições:** 90 prontas, 0 em rascunho.

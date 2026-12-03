@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Como era
 nivel: 2
 modulo: 01
-status: planejado
+status: pronto
 ---
 
 # Módulo 01: Como era
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: My childhood was great](licao-01-my-childhood-was-great.md)
+- [Lição 02: It wasn't easy](licao-02-it-wasnt-easy.md)
+- [Lição 03: Were you a good student?](licao-03-were-you-a-good-student.md)
+- [Lição 04: There was a bakery on the corner](licao-04-there-was-a-bakery.md)
+- [Revisão do módulo](revisao.md)
