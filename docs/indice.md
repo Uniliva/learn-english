@@ -144,7 +144,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [First... then... suddenly!](curso/nivel-2-pre-intermediario/modulo-04-contando-historias/licao-03-first-then-suddenly.md)
   - 🟢 [And then what happened?](curso/nivel-2-pre-intermediario/modulo-04-contando-historias/licao-04-and-then-what.md)
   - 🟢 [Revisão: Contando histórias](curso/nivel-2-pre-intermediario/modulo-04-contando-historias/revisao.md)
-- ⚪ [Módulo 05: Planos](curso/nivel-2-pre-intermediario/modulo-05-planos/index.md)
+- 🟢 [Módulo 05: Planos](curso/nivel-2-pre-intermediario/modulo-05-planos/index.md)
+  - 🟢 [Grandma is going to bring the bolo](curso/nivel-2-pre-intermediario/modulo-05-planos/licao-01-grandma-is-going-to.md)
+  - 🟢 [I'll help!](curso/nivel-2-pre-intermediario/modulo-05-planos/licao-02-ill-help.md)
+  - 🟢 [We're flying on the 18th](curso/nivel-2-pre-intermediario/modulo-05-planos/licao-03-were-flying-on-the-eighteenth.md)
+  - 🟢 [I don't think it'll snow](curso/nivel-2-pre-intermediario/modulo-05-planos/licao-04-i-dont-think-it-will-snow.md)
+  - 🟢 [Revisão: Planos](curso/nivel-2-pre-intermediario/modulo-05-planos/revisao.md)
 - ⚪ [Módulo 06: Escolhendo a viagem](curso/nivel-2-pre-intermediario/modulo-06-escolhendo-a-viagem/index.md)
 - ⚪ [Módulo 07: No médico](curso/nivel-2-pre-intermediario/modulo-07-no-medico/index.md)
 - ⚪ [Módulo 08: Convites](curso/nivel-2-pre-intermediario/modulo-08-convites/index.md)
@@ -207,4 +212,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 105 prontas, 0 em rascunho.
+**Lições:** 110 prontas, 0 em rascunho.

@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Planos
 nivel: 2
 modulo: 05
-status: planejado
+status: pronto
 ---
 
 # Módulo 05: Planos
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: Grandma is going to bring the bolo](licao-01-grandma-is-going-to.md)
+- [Lição 02: I'll help!](licao-02-ill-help.md)
+- [Lição 03: We're flying on the 18th](licao-03-were-flying-on-the-eighteenth.md)
+- [Lição 04: I don't think it'll snow](licao-04-i-dont-think-it-will-snow.md)
+- [Revisão do módulo](revisao.md)
