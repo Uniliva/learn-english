@@ -138,7 +138,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [Where did you leave it, Thomas?](curso/nivel-2-pre-intermediario/modulo-03-verbos-irregulares/licao-03-where-did-you-leave-it.md)
   - 🟢 [The case came home](curso/nivel-2-pre-intermediario/modulo-03-verbos-irregulares/licao-04-the-case-came-home.md)
   - 🟢 [Revisão: Os irregulares](curso/nivel-2-pre-intermediario/modulo-03-verbos-irregulares/revisao.md)
-- ⚪ [Módulo 04: Contando histórias](curso/nivel-2-pre-intermediario/modulo-04-contando-historias/index.md)
+- 🟢 [Módulo 04: Contando histórias](curso/nivel-2-pre-intermediario/modulo-04-contando-historias/index.md)
+  - 🟢 [What were you doing?](curso/nivel-2-pre-intermediario/modulo-04-contando-historias/licao-01-what-were-you-doing.md)
+  - 🟢 [While I was talking to Bia...](curso/nivel-2-pre-intermediario/modulo-04-contando-historias/licao-02-while-i-was-talking.md)
+  - 🟢 [First... then... suddenly!](curso/nivel-2-pre-intermediario/modulo-04-contando-historias/licao-03-first-then-suddenly.md)
+  - 🟢 [And then what happened?](curso/nivel-2-pre-intermediario/modulo-04-contando-historias/licao-04-and-then-what.md)
+  - 🟢 [Revisão: Contando histórias](curso/nivel-2-pre-intermediario/modulo-04-contando-historias/revisao.md)
 - ⚪ [Módulo 05: Planos](curso/nivel-2-pre-intermediario/modulo-05-planos/index.md)
 - ⚪ [Módulo 06: Escolhendo a viagem](curso/nivel-2-pre-intermediario/modulo-06-escolhendo-a-viagem/index.md)
 - ⚪ [Módulo 07: No médico](curso/nivel-2-pre-intermediario/modulo-07-no-medico/index.md)
@@ -202,4 +207,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 100 prontas, 0 em rascunho.
+**Lições:** 105 prontas, 0 em rascunho.

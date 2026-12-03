@@ -30,7 +30,7 @@ Designer americano do Texas, também na Brightloop. Grava um podcast sobre cultu
 **Papel:** inglês americano informal, referências de séries, música e internet.
 
 ## Mrs. Kowalski
-Dona do apartamento, polonesa que mora em Dublin há 40 anos. Formal, rigorosa, coração mole.
+Halina Kowalski. Dona do apartamento, polonesa que mora em Dublin há 40 anos, no térreo do prédio. Formal, rigorosa, coração mole.
 **Papel:** inglês formal, burocracia, mostrar que inglês com sotaque também é inglês.
 
 ## Biscuit
@@ -49,6 +49,8 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 - **Fergal** e **Niamh:** os outros integrantes do The Immersion, a banda do Tom. Fergal toca bateria e tem uma van azul muito velha; Niamh toca baixo e escreve os setlists (N2 M03).
 - **Ger:** funcionário do posto perto de Athlone que guardou o case do Tom (N2 M03).
 - **Declan:** dono do pub de Galway onde Tom pulou do palco (N2 M03).
+- **Siobhán:** atendente da agência do An Post. Lembra de todo mundo e chama todos de *love* (N2 M04).
+- **Garda Brennan:** guarda da Garda station da Pearse Street. Grandão, bigode branco, muito calmo. Tem uma irmã em Cracóvia e ficou amigo da Mrs. Kowalski (N2 M04).
 
 ---
 
