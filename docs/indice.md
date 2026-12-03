@@ -104,7 +104,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [A lovely little old lady](curso/nivel-1-basico/modulo-08-o-tempo-em-dublin/licao-03-a-lovely-little-old-lady.md)
   - 🟢 [What's your sister like?](curso/nivel-1-basico/modulo-08-o-tempo-em-dublin/licao-04-whats-she-like.md)
   - 🟢 [Revisão: O tempo em Dublin](curso/nivel-1-basico/modulo-08-o-tempo-em-dublin/revisao.md)
-- ⚪ [Módulo 09: Perdido na cidade](curso/nivel-1-basico/modulo-09-perdido-na-cidade/index.md)
+- 🟢 [Módulo 09: Perdido na cidade](curso/nivel-1-basico/modulo-09-perdido-na-cidade/index.md)
+  - 🟢 [Wrong direction!](curso/nivel-1-basico/modulo-09-perdido-na-cidade/licao-01-wrong-direction.md)
+  - 🟢 [How do I get to the bus stop?](curso/nivel-1-basico/modulo-09-perdido-na-cidade/licao-02-how-do-i-get-to.md)
+  - 🟢 [How far is it?](curso/nivel-1-basico/modulo-09-perdido-na-cidade/licao-03-how-far-is-it.md)
+  - 🟢 [Don't look at your feet!](curso/nivel-1-basico/modulo-09-perdido-na-cidade/licao-04-dont-look-at-your-feet.md)
+  - 🟢 [Revisão: Perdido na cidade](curso/nivel-1-basico/modulo-09-perdido-na-cidade/revisao.md)
 - ⚪ [Módulo 10: Fim de semana](curso/nivel-1-basico/modulo-10-fim-de-semana/index.md)
 
 ## [Nível 2: Pré-intermediário (A2)](curso/nivel-2-pre-intermediario/index.md)
@@ -176,4 +181,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 75 prontas, 0 em rascunho.
+**Lições:** 80 prontas, 0 em rascunho.
