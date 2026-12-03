@@ -86,7 +86,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [Could I get a SIM card?](curso/nivel-1-basico/modulo-05-resolvendo-a-vida/licao-03-could-i-get-a-sim-card.md)
   - 🟢 [I'd like a letter, please](curso/nivel-1-basico/modulo-05-resolvendo-a-vida/licao-04-id-like-a-letter.md)
   - 🟢 [Revisão: Resolvendo a vida](curso/nivel-1-basico/modulo-05-resolvendo-a-vida/revisao.md)
-- ⚪ [Módulo 06: O que você está fazendo?](curso/nivel-1-basico/modulo-06-o-que-voce-esta-fazendo/index.md)
+- 🟢 [Módulo 06: O que você está fazendo?](curso/nivel-1-basico/modulo-06-o-que-voce-esta-fazendo/index.md)
+  - 🟢 [What are you doing?](curso/nivel-1-basico/modulo-06-o-que-voce-esta-fazendo/licao-01-what-are-you-doing.md)
+  - 🟢 [Are you falling?!](curso/nivel-1-basico/modulo-06-o-que-voce-esta-fazendo/licao-02-are-you-falling.md)
+  - 🟢 [He usually plays covers, but tonight...](curso/nivel-1-basico/modulo-06-o-que-voce-esta-fazendo/licao-03-he-usually-plays.md)
+  - 🟢 [These days, everyone is learning English](curso/nivel-1-basico/modulo-06-o-que-voce-esta-fazendo/licao-04-these-days.md)
+  - 🟢 [Revisão: O que você está fazendo?](curso/nivel-1-basico/modulo-06-o-que-voce-esta-fazendo/revisao.md)
 - ⚪ [Módulo 07: Família e fotos](curso/nivel-1-basico/modulo-07-familia-e-fotos/index.md)
 - ⚪ [Módulo 08: O tempo em Dublin](curso/nivel-1-basico/modulo-08-o-tempo-em-dublin/index.md)
 - ⚪ [Módulo 09: Perdido na cidade](curso/nivel-1-basico/modulo-09-perdido-na-cidade/index.md)
@@ -161,4 +166,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 60 prontas, 0 em rascunho.
+**Lições:** 65 prontas, 0 em rascunho.

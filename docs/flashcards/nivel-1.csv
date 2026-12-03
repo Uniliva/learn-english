@@ -108,3 +108,24 @@ I'd like to open an account.;Eu gostaria de abrir uma conta.;n1 m05 l04
 Would you like a cup of tea? I'd love one.;Aceita uma xícara de chá? Adoraria.;n1 m05 l04
 Could I ask you a favour?;Posso te pedir um favor?;n1 m05 l04
 We have a deal.;Fechado. Temos um acordo.;n1 m05 l04
+What are you doing?;O que você está fazendo?;n1 m06 l01
+I'm making coffee.;Estou fazendo café.;n1 m06 l01
+It's raining. Again.;Está chovendo. De novo.;n1 m06 l01
+I'm making coffee. (não "I making");Estou fazendo café.;n1 m06 l01 erro-classico
+sit → sitting / make → making;sentar → sentando / fazer → fazendo;n1 m06 l01
+Wish me luck.;Me deseja sorte.;n1 m06 l01
+Are you falling? No, I'm not!;Você está caindo? Não, não estou!;n1 m06 l02
+What's happening?;O que está acontecendo?;n1 m06 l02
+Are you riding? (não "Do you riding?");Você está andando (de bike)?;n1 m06 l02 erro-classico
+He isn't crying. He's laughing.;Ele não está chorando. Está rindo.;n1 m06 l02
+second-hand;de segunda mão, usado;n1 m06 l02
+He usually plays the guitar, but tonight he's singing.;Ele normalmente toca guitarra, mas hoje está cantando.;n1 m06 l03
+I know this song. (não "I'm knowing");Eu conheço essa música.;n1 m06 l03 erro-classico
+What kind of music...?;Que tipo de música...?;n1 m06 l03
+I don't believe it!;Não acredito!;n1 m06 l03
+a gig;um show (pequeno);n1 m06 l03
+These days, she's taking online classes.;Ultimamente, ela está fazendo aulas online.;n1 m06 l04
+I'm working on a new project.;Estou trabalhando num projeto novo.;n1 m06 l04
+at the moment;no momento;n1 m06 l04
+Guess what?;Adivinha só?;n1 m06 l04
+I live in Dublin. x I'm living in Dublin.;moro (de vez) x estou morando (por enquanto);n1 m06 l04
