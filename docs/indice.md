@@ -150,7 +150,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [We're flying on the 18th](curso/nivel-2-pre-intermediario/modulo-05-planos/licao-03-were-flying-on-the-eighteenth.md)
   - 🟢 [I don't think it'll snow](curso/nivel-2-pre-intermediario/modulo-05-planos/licao-04-i-dont-think-it-will-snow.md)
   - 🟢 [Revisão: Planos](curso/nivel-2-pre-intermediario/modulo-05-planos/revisao.md)
-- ⚪ [Módulo 06: Escolhendo a viagem](curso/nivel-2-pre-intermediario/modulo-06-escolhendo-a-viagem/index.md)
+- 🟢 [Módulo 06: Escolhendo a viagem](curso/nivel-2-pre-intermediario/modulo-06-escolhendo-a-viagem/index.md)
+  - 🟢 [Edinburgh is cheaper](curso/nivel-2-pre-intermediario/modulo-06-escolhendo-a-viagem/licao-01-edinburgh-is-cheaper.md)
+  - 🟢 [More interesting, but more expensive](curso/nivel-2-pre-intermediario/modulo-06-escolhendo-a-viagem/licao-02-more-interesting.md)
+  - 🟢 [The best city in Europe](curso/nivel-2-pre-intermediario/modulo-06-escolhendo-a-viagem/licao-03-the-best-city-in-europe.md)
+  - 🟢 [It's not as cheap as the hostel](curso/nivel-2-pre-intermediario/modulo-06-escolhendo-a-viagem/licao-04-not-as-cheap-as.md)
+  - 🟢 [Revisão: Escolhendo a viagem](curso/nivel-2-pre-intermediario/modulo-06-escolhendo-a-viagem/revisao.md)
 - ⚪ [Módulo 07: No médico](curso/nivel-2-pre-intermediario/modulo-07-no-medico/index.md)
 - ⚪ [Módulo 08: Convites](curso/nivel-2-pre-intermediario/modulo-08-convites/index.md)
 - ⚪ [Módulo 09: A viagem](curso/nivel-2-pre-intermediario/modulo-09-viagem/index.md)
@@ -212,4 +217,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 110 prontas, 0 em rascunho.
+**Lições:** 115 prontas, 0 em rascunho.
