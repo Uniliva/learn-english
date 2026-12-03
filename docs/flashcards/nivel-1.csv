@@ -45,3 +45,24 @@ She works as an engineer.;Ela trabalha como engenheira.;n1 m02 l04
 He works in tech.;Ele trabalha com tecnologia.;n1 m02 l04
 I go to bed early.;Eu vou dormir cedo.;n1 m02 l04
 commute;trajeto diário casa-trabalho;n1 m02 l04
+Do you like Dublin? Yes, I do.;Você gosta de Dublin? Sim, gosto.;n1 m03 l01
+Do you cook? (não "Are you cook?");Você cozinha?;n1 m03 l01 erro-classico
+Do you need anything?;Você precisa de alguma coisa?;n1 m03 l01
+I miss the sun.;Sinto falta do sol.;n1 m03 l01
+the bill;a conta;n1 m03 l01
+I don't eat meat. (não "I no eat");Eu não como carne.;n1 m03 l02 erro-classico
+She doesn't cook. (não "doesn't cooks");Ela não cozinha.;n1 m03 l02 erro-classico
+take a nap;tirar um cochilo;n1 m03 l02
+crisps (UK/IE) = chips (US);batatinha de pacote;n1 m03 l02
+chips (UK/IE) = fries (US);batata frita;n1 m03 l02
+Does Jake have a girlfriend? No, he doesn't.;O Jake tem namorada? Não, não tem.;n1 m03 l03
+Does she speak French? Yes, she does.;Ela fala francês? Sim, fala.;n1 m03 l03
+Does he play...? (não "Is he play...?");Ele toca...?;n1 m03 l03 erro-classico
+No way! / Way.;Não acredito! / Sério.;n1 m03 l03
+Can I ask you something?;Posso te perguntar uma coisa?;n1 m03 l03
+What do you do?;O que você faz da vida?;n1 m03 l04
+What do you do for fun?;O que você faz para se divertir?;n1 m03 l04
+Where do you live? (não "Where you live?");Onde você mora?;n1 m03 l04 erro-classico
+How often do you dance?;Com que frequência você dança?;n1 m03 l04
+board games;jogos de tabuleiro;n1 m03 l04
+in my free time;no meu tempo livre;n1 m03 l04

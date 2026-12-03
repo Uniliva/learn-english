@@ -68,7 +68,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [Standup at 9:30, every day](curso/nivel-1-basico/modulo-02-primeiro-dia/licao-03-standup-at-nine-thirty.md)
   - 🟢 [Rafa's new routine](curso/nivel-1-basico/modulo-02-primeiro-dia/licao-04-rafas-new-routine.md)
   - 🟢 [Revisão: Primeiro dia](curso/nivel-1-basico/modulo-02-primeiro-dia/revisao.md)
-- ⚪ [Módulo 03: Conhecendo o time](curso/nivel-1-basico/modulo-03-conhecendo-o-time/index.md)
+- 🟢 [Módulo 03: Conhecendo o time](curso/nivel-1-basico/modulo-03-conhecendo-o-time/index.md)
+  - 🟢 [Do you like Dublin?](curso/nivel-1-basico/modulo-03-conhecendo-o-time/licao-01-do-you-like-dublin.md)
+  - 🟢 [We don't eat sandwiches for lunch](curso/nivel-1-basico/modulo-03-conhecendo-o-time/licao-02-we-dont-eat-sandwiches.md)
+  - 🟢 [Does Jake have a girlfriend?](curso/nivel-1-basico/modulo-03-conhecendo-o-time/licao-03-does-jake-have-a-girlfriend.md)
+  - 🟢 [What do you do for fun?](curso/nivel-1-basico/modulo-03-conhecendo-o-time/licao-04-what-do-you-do-for-fun.md)
+  - 🟢 [Revisão: Conhecendo o time](curso/nivel-1-basico/modulo-03-conhecendo-o-time/revisao.md)
 - ⚪ [Módulo 04: No supermercado](curso/nivel-1-basico/modulo-04-supermercado/index.md)
 - ⚪ [Módulo 05: Resolvendo a vida](curso/nivel-1-basico/modulo-05-resolvendo-a-vida/index.md)
 - ⚪ [Módulo 06: O que você está fazendo?](curso/nivel-1-basico/modulo-06-o-que-voce-esta-fazendo/index.md)
@@ -146,4 +151,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 45 prontas, 0 em rascunho.
+**Lições:** 50 prontas, 0 em rascunho.
