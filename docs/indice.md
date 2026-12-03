@@ -28,7 +28,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [When's your birthday?](curso/nivel-0-arrancada/modulo-03-numeros-horas-datas/licao-03-when-is-your-birthday.md)
   - 🟢 [At eleven, on Thursday, in December](curso/nivel-0-arrancada/modulo-03-numeros-horas-datas/licao-04-at-on-in.md)
   - 🟢 [Revisão: Números, horas e datas](curso/nivel-0-arrancada/modulo-03-numeros-horas-datas/revisao.md)
-- ⚪ [Módulo 04: Frases de sobrevivência](curso/nivel-0-arrancada/modulo-04-frases-de-sobrevivencia/index.md)
+- 🟢 [Módulo 04: Frases de sobrevivência](curso/nivel-0-arrancada/modulo-04-frases-de-sobrevivencia/index.md)
+  - 🟢 [Sorry, can you repeat that?](curso/nivel-0-arrancada/modulo-04-frases-de-sobrevivencia/licao-01-can-you-repeat-that.md)
+  - 🟢 [What does it mean?](curso/nivel-0-arrancada/modulo-04-frases-de-sobrevivencia/licao-02-what-does-it-mean.md)
+  - 🟢 [Hmm... let me think](curso/nivel-0-arrancada/modulo-04-frases-de-sobrevivencia/licao-03-let-me-think.md)
+  - 🟢 [Do you have any questions?](curso/nivel-0-arrancada/modulo-04-frases-de-sobrevivencia/licao-04-any-questions.md)
+  - 🟢 [Revisão: Frases de sobrevivência](curso/nivel-0-arrancada/modulo-04-frases-de-sobrevivencia/revisao.md)
 - ⚪ [Módulo 05: O verbo to be completo](curso/nivel-0-arrancada/modulo-05-verbo-to-be/index.md)
 - ⚪ [Módulo 06: Coisas e lugares](curso/nivel-0-arrancada/modulo-06-coisas-e-lugares/index.md)
 - ⚪ [Módulo 07: No aeroporto](curso/nivel-0-arrancada/modulo-07-no-aeroporto/index.md)
@@ -115,4 +120,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 15 prontas, 0 em rascunho.
+**Lições:** 20 prontas, 0 em rascunho.

@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Frases de sobrevivência
 nivel: 0
 modulo: 04
-status: planejado
+status: pronto
 ---
 
 # Módulo 04: Frases de sobrevivência
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: Sorry, can you repeat that?](licao-01-can-you-repeat-that.md)
+- [Lição 02: What does it mean?](licao-02-what-does-it-mean.md)
+- [Lição 03: Hmm... let me think](licao-03-let-me-think.md)
+- [Lição 04: Do you have any questions?](licao-04-any-questions.md)
+- [Revisão do módulo](revisao.md)
