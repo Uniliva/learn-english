@@ -12,6 +12,7 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 
 - 🟡 [Módulo 01: Primeiro contato](curso/nivel-0-arrancada/modulo-01-primeiro-contato/index.md)
   - 🟢 [Hi, I'm Rafa!](curso/nivel-0-arrancada/modulo-01-primeiro-contato/licao-01-hi-im-rafa.md)
+  - 🟢 [See you next week!](curso/nivel-0-arrancada/modulo-01-primeiro-contato/licao-02-see-you-next-week.md)
 - ⚪ [Módulo 02: Os sons do inglês](curso/nivel-0-arrancada/modulo-02-sons-do-ingles/index.md)
 - ⚪ [Módulo 03: Números, horas e datas](curso/nivel-0-arrancada/modulo-03-numeros-horas-datas/index.md)
 - ⚪ [Módulo 04: Frases de sobrevivência](curso/nivel-0-arrancada/modulo-04-frases-de-sobrevivencia/index.md)
@@ -101,4 +102,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 1 prontas, 0 em rascunho.
+**Lições:** 2 prontas, 0 em rascunho.

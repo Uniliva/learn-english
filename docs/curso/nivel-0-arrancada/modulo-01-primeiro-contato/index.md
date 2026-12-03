@@ -19,5 +19,6 @@ status: rascunho
 ## Lições
 
 - [Lição 01: Hi, I'm Rafa!](licao-01-hi-im-rafa.md)
+- [Lição 02: See you next week!](licao-02-see-you-next-week.md)
 
 Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).

@@ -9,3 +9,10 @@ Good evening (chegando à noite);Boa noite (ao chegar);n0 m01 l01 erro-classico
 Good night (indo embora);Boa noite (ao sair ou dormir);n0 m01 l01 erro-classico
 Sorry!;Desculpa!;n0 m01 l01
 You're doing great.;Você tá indo muito bem.;n0 m01 l01
+Are you free next week?;Você está livre semana que vem?;n0 m01 l02
+Sure!;Claro! / Com certeza!;n0 m01 l02
+Thank you! → (resposta);You're welcome. / No problem.;n0 m01 l02 erro-classico
+Have a nice day! → (resposta);Thanks, you too!;n0 m01 l02 erro-classico
+See you next week!;Até a semana que vem!;n0 m01 l02
+Talk to you soon!;Falamos em breve!;n0 m01 l02
+I'm here.;Tô aqui.;n0 m01 l02

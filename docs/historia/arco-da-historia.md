@@ -37,3 +37,4 @@ A definir.
 - N0 M01 L01: Maya mandou o e-mail numa segunda-feira; a entrevista é na quinta. -->
 
 - N0 M01 L01: Rafa recebe o e-mail de Maya e faz a primeira call. Maya pergunta se Rafa pode fazer a entrevista técnica "next week".
+- N0 M01 L02: entrevista marcada para terça, 10 a.m. horário de Dublin. Rafa não sabe que horas isso dá em Recife (gancho para o M03).
