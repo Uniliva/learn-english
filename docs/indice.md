@@ -34,7 +34,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [Hmm... let me think](curso/nivel-0-arrancada/modulo-04-frases-de-sobrevivencia/licao-03-let-me-think.md)
   - 🟢 [Do you have any questions?](curso/nivel-0-arrancada/modulo-04-frases-de-sobrevivencia/licao-04-any-questions.md)
   - 🟢 [Revisão: Frases de sobrevivência](curso/nivel-0-arrancada/modulo-04-frases-de-sobrevivencia/revisao.md)
-- ⚪ [Módulo 05: O verbo to be completo](curso/nivel-0-arrancada/modulo-05-verbo-to-be/index.md)
+- 🟢 [Módulo 05: O verbo to be completo](curso/nivel-0-arrancada/modulo-05-verbo-to-be/index.md)
+  - 🟢 [You're hired!](curso/nivel-0-arrancada/modulo-05-verbo-to-be/licao-01-youre-hired.md)
+  - 🟢 [Ireland isn't in England, Mom!](curso/nivel-0-arrancada/modulo-05-verbo-to-be/licao-02-ireland-is-not-in-england.md)
+  - 🟢 [Are you serious?](curso/nivel-0-arrancada/modulo-05-verbo-to-be/licao-03-are-you-serious.md)
+  - 🟢 [Who's who at Brightloop](curso/nivel-0-arrancada/modulo-05-verbo-to-be/licao-04-whos-who.md)
+  - 🟢 [Revisão: O verbo to be](curso/nivel-0-arrancada/modulo-05-verbo-to-be/revisao.md)
 - ⚪ [Módulo 06: Coisas e lugares](curso/nivel-0-arrancada/modulo-06-coisas-e-lugares/index.md)
 - ⚪ [Módulo 07: No aeroporto](curso/nivel-0-arrancada/modulo-07-no-aeroporto/index.md)
 
@@ -120,4 +125,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 20 prontas, 0 em rascunho.
+**Lições:** 25 prontas, 0 em rascunho.

@@ -3,7 +3,7 @@ tipo: modulo
 titulo: O verbo to be completo
 nivel: 0
 modulo: 05
-status: planejado
+status: pronto
 ---
 
 # Módulo 05: O verbo to be completo
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: You're hired!](licao-01-youre-hired.md)
+- [Lição 02: Ireland isn't in England, Mom!](licao-02-ireland-is-not-in-england.md)
+- [Lição 03: Are you serious?](licao-03-are-you-serious.md)
+- [Lição 04: Who's who at Brightloop](licao-04-whos-who.md)
+- [Revisão do módulo](revisao.md)
