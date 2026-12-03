@@ -43,6 +43,8 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 
 - **Carla:** atendente do check-in no aeroporto do Recife. Topou fazer o check-in em inglês para Rafa treinar (N0 M07).
 - **Nora:** senhora irlandesa de Cork, 70 anos, vizinha de assento no voo para Lisboa. Fala muito, chama todo mundo de *love* e diz *grand* para tudo. O neto, Liam, é professor de surfe em Recife (N0 M07).
+- **Ciarán:** funcionário jovem do supermercado da esquina, em Stoneybatter. Indica a Capel Street para achar comida brasileira (N1 M04).
+- **Kasia:** polonesa que trabalha no "Sabor do Brasil", mercadinho brasileiro na Capel Street. Sabe falar "obrigada" e "feijão" e conhece os produtos brasileiros melhor que muito brasileiro (N1 M04).
 
 ---
 

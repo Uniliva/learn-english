@@ -74,7 +74,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [Does Jake have a girlfriend?](curso/nivel-1-basico/modulo-03-conhecendo-o-time/licao-03-does-jake-have-a-girlfriend.md)
   - 🟢 [What do you do for fun?](curso/nivel-1-basico/modulo-03-conhecendo-o-time/licao-04-what-do-you-do-for-fun.md)
   - 🟢 [Revisão: Conhecendo o time](curso/nivel-1-basico/modulo-03-conhecendo-o-time/revisao.md)
-- ⚪ [Módulo 04: No supermercado](curso/nivel-1-basico/modulo-04-supermercado/index.md)
+- 🟢 [Módulo 04: No supermercado](curso/nivel-1-basico/modulo-04-supermercado/index.md)
+  - 🟢 [Some rice, some beans](curso/nivel-1-basico/modulo-04-supermercado/licao-01-some-rice-some-beans.md)
+  - 🟢 [Are there any black beans?](curso/nivel-1-basico/modulo-04-supermercado/licao-02-are-there-any-black-beans.md)
+  - 🟢 [How much is it?](curso/nivel-1-basico/modulo-04-supermercado/licao-03-how-much-is-it.md)
+  - 🟢 [A bag of crisps and a pot of feijoada](curso/nivel-1-basico/modulo-04-supermercado/licao-04-a-bag-of-crisps.md)
+  - 🟢 [Revisão: No supermercado](curso/nivel-1-basico/modulo-04-supermercado/revisao.md)
 - ⚪ [Módulo 05: Resolvendo a vida](curso/nivel-1-basico/modulo-05-resolvendo-a-vida/index.md)
 - ⚪ [Módulo 06: O que você está fazendo?](curso/nivel-1-basico/modulo-06-o-que-voce-esta-fazendo/index.md)
 - ⚪ [Módulo 07: Família e fotos](curso/nivel-1-basico/modulo-07-familia-e-fotos/index.md)
@@ -151,4 +156,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 50 prontas, 0 em rascunho.
+**Lições:** 55 prontas, 0 em rascunho.
