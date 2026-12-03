@@ -92,7 +92,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [He usually plays covers, but tonight...](curso/nivel-1-basico/modulo-06-o-que-voce-esta-fazendo/licao-03-he-usually-plays.md)
   - 🟢 [These days, everyone is learning English](curso/nivel-1-basico/modulo-06-o-que-voce-esta-fazendo/licao-04-these-days.md)
   - 🟢 [Revisão: O que você está fazendo?](curso/nivel-1-basico/modulo-06-o-que-voce-esta-fazendo/revisao.md)
-- ⚪ [Módulo 07: Família e fotos](curso/nivel-1-basico/modulo-07-familia-e-fotos/index.md)
+- 🟢 [Módulo 07: Família e fotos](curso/nivel-1-basico/modulo-07-familia-e-fotos/index.md)
+  - 🟢 [This is my family](curso/nivel-1-basico/modulo-07-familia-e-fotos/licao-01-this-is-my-family.md)
+  - 🟢 [Is that YOU?!](curso/nivel-1-basico/modulo-07-familia-e-fotos/licao-02-is-that-you.md)
+  - 🟢 [Whose mug is this?](curso/nivel-1-basico/modulo-07-familia-e-fotos/licao-03-whose-mug-is-this.md)
+  - 🟢 [Sunday at Tom's mam's](curso/nivel-1-basico/modulo-07-familia-e-fotos/licao-04-sunday-at-toms-mams.md)
+  - 🟢 [Revisão: Família e fotos](curso/nivel-1-basico/modulo-07-familia-e-fotos/revisao.md)
 - ⚪ [Módulo 08: O tempo em Dublin](curso/nivel-1-basico/modulo-08-o-tempo-em-dublin/index.md)
 - ⚪ [Módulo 09: Perdido na cidade](curso/nivel-1-basico/modulo-09-perdido-na-cidade/index.md)
 - ⚪ [Módulo 10: Fim de semana](curso/nivel-1-basico/modulo-10-fim-de-semana/index.md)
@@ -166,4 +171,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 65 prontas, 0 em rascunho.
+**Lições:** 70 prontas, 0 em rascunho.

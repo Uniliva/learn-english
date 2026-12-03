@@ -44,7 +44,7 @@ criado: 2026-12-03
 
 **Priya:** He can't sing.
 
-**Maya:** *(passando com um café)* What are we talking about?
+**Maya:** *(passando com uma caneca de chá)* What are we talking about?
 
 **Rafa:** What we can and can't do. Maya, can you speak Irish?
 
