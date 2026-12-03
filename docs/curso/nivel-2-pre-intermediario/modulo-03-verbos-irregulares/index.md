@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Os irregulares
 nivel: 2
 modulo: 03
-status: planejado
+status: pronto
 ---
 
 # Módulo 03: Os irregulares
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: We went to Galway](licao-01-we-went-to-galway.md)
+- [Lição 02: I lost my shoe](licao-02-i-lost-my-shoe.md)
+- [Lição 03: Where did you leave it, Thomas?](licao-03-where-did-you-leave-it.md)
+- [Lição 04: The case came home](licao-04-the-case-came-home.md)
+- [Revisão do módulo](revisao.md)

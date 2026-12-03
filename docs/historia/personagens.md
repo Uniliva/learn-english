@@ -46,6 +46,9 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 - **Ciarán:** funcionário jovem do supermercado da esquina, em Stoneybatter. Indica a Capel Street para achar comida brasileira (N1 M04).
 - **Kasia:** polonesa que trabalha no "Sabor do Brasil", mercadinho brasileiro na Capel Street. Sabe falar "obrigada" e "feijão" e conhece os produtos brasileiros melhor que muito brasileiro (N1 M04).
 - **Darragh:** atendente da loja de celular na Henry Street. Uns 20 anos, fala *Hiya*, *No bother* e *Deadly!*. Tem um primo em São Paulo (N1 M05).
+- **Fergal** e **Niamh:** os outros integrantes do The Immersion, a banda do Tom. Fergal toca bateria e tem uma van azul muito velha; Niamh toca baixo e escreve os setlists (N2 M03).
+- **Ger:** funcionário do posto perto de Athlone que guardou o case do Tom (N2 M03).
+- **Declan:** dono do pub de Galway onde Tom pulou do palco (N2 M03).
 
 ---
 

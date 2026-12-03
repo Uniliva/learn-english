@@ -132,7 +132,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [Did you have a party, Mr. Lima?](curso/nivel-2-pre-intermediario/modulo-02-o-que-aconteceu/licao-03-did-you-have-a-party.md)
   - 🟢 [What did you do yesterday?](curso/nivel-2-pre-intermediario/modulo-02-o-que-aconteceu/licao-04-what-did-you-do-yesterday.md)
   - 🟢 [Revisão: O que aconteceu?](curso/nivel-2-pre-intermediario/modulo-02-o-que-aconteceu/revisao.md)
-- ⚪ [Módulo 03: Os irregulares](curso/nivel-2-pre-intermediario/modulo-03-verbos-irregulares/index.md)
+- 🟢 [Módulo 03: Os irregulares](curso/nivel-2-pre-intermediario/modulo-03-verbos-irregulares/index.md)
+  - 🟢 [We went to Galway](curso/nivel-2-pre-intermediario/modulo-03-verbos-irregulares/licao-01-we-went-to-galway.md)
+  - 🟢 [I lost my shoe](curso/nivel-2-pre-intermediario/modulo-03-verbos-irregulares/licao-02-i-lost-my-shoe.md)
+  - 🟢 [Where did you leave it, Thomas?](curso/nivel-2-pre-intermediario/modulo-03-verbos-irregulares/licao-03-where-did-you-leave-it.md)
+  - 🟢 [The case came home](curso/nivel-2-pre-intermediario/modulo-03-verbos-irregulares/licao-04-the-case-came-home.md)
+  - 🟢 [Revisão: Os irregulares](curso/nivel-2-pre-intermediario/modulo-03-verbos-irregulares/revisao.md)
 - ⚪ [Módulo 04: Contando histórias](curso/nivel-2-pre-intermediario/modulo-04-contando-historias/index.md)
 - ⚪ [Módulo 05: Planos](curso/nivel-2-pre-intermediario/modulo-05-planos/index.md)
 - ⚪ [Módulo 06: Escolhendo a viagem](curso/nivel-2-pre-intermediario/modulo-06-escolhendo-a-viagem/index.md)
@@ -197,4 +202,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 95 prontas, 0 em rascunho.
+**Lições:** 100 prontas, 0 em rascunho.
