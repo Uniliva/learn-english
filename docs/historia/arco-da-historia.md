@@ -44,3 +44,7 @@ A definir.
 - N0 M02 L02: Bia treina o TH e o H com Rafa por vídeo.
 - N0 M02 L03: sexta-feira, primeira "mock interview" com Priya. Rafa diz "I leave in Recife" e erra "beach".
 - N0 M02 L04: segunda-feira, véspera da entrevista (terça). Última mock com Priya (finais sem "i", letras mudas). Rafa AINDA não converteu o horário de Dublin para Recife (gancho para o M03).
+- N0 M03 L01: terça, 8 de dezembro. Rafa perde a entrevista (dormindo, achou que era 10h em Recife). Jake liga às 10h05 de Dublin. Rafa tem 28 anos; telefone +55 81 9876-5432.
+- N0 M03 L02: Maya remarca. Dublin está 3h à frente de Recife (inverno europeu). Nova entrevista: quinta, 2 p.m. Dublin = 11 a.m. Recife. Post-it "DUBLIN = RECIFE + 3".
+- N0 M03 L03: quarta, Jake confirma por telefone. Rafa nasceu em 3 de maio de 1998; aniversário de Jake é 21 de maio. Rafa pode começar em 1º de fevereiro.
+- N0 M03 L04: quinta, 10 de dezembro, 10h30 em Recife. Priya manda áudio: a primeira entrevista dela foi em 2019. Se Rafa passar, tem jantar do time na sexta no pub. 10h59: a entrevista começa (gancho para o M04).

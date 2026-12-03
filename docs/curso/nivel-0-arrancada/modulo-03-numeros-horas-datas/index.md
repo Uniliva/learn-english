@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Números, horas e datas
 nivel: 0
 modulo: 03
-status: planejado
+status: pronto
 ---
 
 # Módulo 03: Números, horas e datas
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: Fifteen or fifty?](licao-01-fifteen-or-fifty.md)
+- [Lição 02: What time is it there?](licao-02-what-time-is-it-there.md)
+- [Lição 03: When's your birthday?](licao-03-when-is-your-birthday.md)
+- [Lição 04: At eleven, on Thursday, in December](licao-04-at-on-in.md)
+- [Revisão do módulo](revisao.md)
