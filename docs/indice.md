@@ -98,7 +98,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [Whose mug is this?](curso/nivel-1-basico/modulo-07-familia-e-fotos/licao-03-whose-mug-is-this.md)
   - 🟢 [Sunday at Tom's mam's](curso/nivel-1-basico/modulo-07-familia-e-fotos/licao-04-sunday-at-toms-mams.md)
   - 🟢 [Revisão: Família e fotos](curso/nivel-1-basico/modulo-07-familia-e-fotos/revisao.md)
-- ⚪ [Módulo 08: O tempo em Dublin](curso/nivel-1-basico/modulo-08-o-tempo-em-dublin/index.md)
+- 🟢 [Módulo 08: O tempo em Dublin](curso/nivel-1-basico/modulo-08-o-tempo-em-dublin/index.md)
+  - 🟢 [Four seasons in one day](curso/nivel-1-basico/modulo-08-o-tempo-em-dublin/licao-01-four-seasons-in-one-day.md)
+  - 🟢 [It's a bit chilly](curso/nivel-1-basico/modulo-08-o-tempo-em-dublin/licao-02-its-a-bit-chilly.md)
+  - 🟢 [A lovely little old lady](curso/nivel-1-basico/modulo-08-o-tempo-em-dublin/licao-03-a-lovely-little-old-lady.md)
+  - 🟢 [What's your sister like?](curso/nivel-1-basico/modulo-08-o-tempo-em-dublin/licao-04-whats-she-like.md)
+  - 🟢 [Revisão: O tempo em Dublin](curso/nivel-1-basico/modulo-08-o-tempo-em-dublin/revisao.md)
 - ⚪ [Módulo 09: Perdido na cidade](curso/nivel-1-basico/modulo-09-perdido-na-cidade/index.md)
 - ⚪ [Módulo 10: Fim de semana](curso/nivel-1-basico/modulo-10-fim-de-semana/index.md)
 
@@ -171,4 +176,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 70 prontas, 0 em rascunho.
+**Lições:** 75 prontas, 0 em rascunho.
