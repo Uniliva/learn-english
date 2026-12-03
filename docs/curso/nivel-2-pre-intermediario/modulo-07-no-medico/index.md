@@ -3,7 +3,7 @@ tipo: modulo
 titulo: No médico
 nivel: 2
 modulo: 07
-status: planejado
+status: pronto
 ---
 
 # Módulo 07: No médico
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: You should stay in bed](licao-01-you-should-stay-in-bed.md)
+- [Lição 02: I have to see a GP](licao-02-i-have-to-see-a-gp.md)
+- [Lição 03: You mustn't stop early](licao-03-you-mustnt-stop.md)
+- [Lição 04: Are you feeling better?](licao-04-are-you-feeling-better.md)
+- [Revisão do módulo](revisao.md)

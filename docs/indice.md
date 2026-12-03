@@ -156,7 +156,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [The best city in Europe](curso/nivel-2-pre-intermediario/modulo-06-escolhendo-a-viagem/licao-03-the-best-city-in-europe.md)
   - 🟢 [It's not as cheap as the hostel](curso/nivel-2-pre-intermediario/modulo-06-escolhendo-a-viagem/licao-04-not-as-cheap-as.md)
   - 🟢 [Revisão: Escolhendo a viagem](curso/nivel-2-pre-intermediario/modulo-06-escolhendo-a-viagem/revisao.md)
-- ⚪ [Módulo 07: No médico](curso/nivel-2-pre-intermediario/modulo-07-no-medico/index.md)
+- 🟢 [Módulo 07: No médico](curso/nivel-2-pre-intermediario/modulo-07-no-medico/index.md)
+  - 🟢 [You should stay in bed](curso/nivel-2-pre-intermediario/modulo-07-no-medico/licao-01-you-should-stay-in-bed.md)
+  - 🟢 [I have to see a GP](curso/nivel-2-pre-intermediario/modulo-07-no-medico/licao-02-i-have-to-see-a-gp.md)
+  - 🟢 [You mustn't stop early](curso/nivel-2-pre-intermediario/modulo-07-no-medico/licao-03-you-mustnt-stop.md)
+  - 🟢 [Are you feeling better?](curso/nivel-2-pre-intermediario/modulo-07-no-medico/licao-04-are-you-feeling-better.md)
+  - 🟢 [Revisão: No médico](curso/nivel-2-pre-intermediario/modulo-07-no-medico/revisao.md)
 - ⚪ [Módulo 08: Convites](curso/nivel-2-pre-intermediario/modulo-08-convites/index.md)
 - ⚪ [Módulo 09: A viagem](curso/nivel-2-pre-intermediario/modulo-09-viagem/index.md)
 - ⚪ [Módulo 10: Saudade](curso/nivel-2-pre-intermediario/modulo-10-saudade/index.md)
@@ -217,4 +222,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 115 prontas, 0 em rascunho.
+**Lições:** 120 prontas, 0 em rascunho.
