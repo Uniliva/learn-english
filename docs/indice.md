@@ -162,7 +162,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [You mustn't stop early](curso/nivel-2-pre-intermediario/modulo-07-no-medico/licao-03-you-mustnt-stop.md)
   - 🟢 [Are you feeling better?](curso/nivel-2-pre-intermediario/modulo-07-no-medico/licao-04-are-you-feeling-better.md)
   - 🟢 [Revisão: No médico](curso/nivel-2-pre-intermediario/modulo-07-no-medico/revisao.md)
-- ⚪ [Módulo 08: Convites](curso/nivel-2-pre-intermediario/modulo-08-convites/index.md)
+- 🟢 [Módulo 08: Convites](curso/nivel-2-pre-intermediario/modulo-08-convites/index.md)
+  - 🟢 [Would you like to come?](curso/nivel-2-pre-intermediario/modulo-08-convites/licao-01-would-you-like-to-come.md)
+  - 🟢 [Let's meet at six](curso/nivel-2-pre-intermediario/modulo-08-convites/licao-02-lets-meet-at-six.md)
+  - 🟢 [Sorry, I've got plans](curso/nivel-2-pre-intermediario/modulo-08-convites/licao-03-ive-got-plans.md)
+  - 🟢 [What would you like to drink?](curso/nivel-2-pre-intermediario/modulo-08-convites/licao-04-what-would-you-like.md)
+  - 🟢 [Revisão: Convites](curso/nivel-2-pre-intermediario/modulo-08-convites/revisao.md)
 - ⚪ [Módulo 09: A viagem](curso/nivel-2-pre-intermediario/modulo-09-viagem/index.md)
 - ⚪ [Módulo 10: Saudade](curso/nivel-2-pre-intermediario/modulo-10-saudade/index.md)
 
@@ -222,4 +227,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 120 prontas, 0 em rascunho.
+**Lições:** 125 prontas, 0 em rascunho.

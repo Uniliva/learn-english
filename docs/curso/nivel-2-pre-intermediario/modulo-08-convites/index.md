@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Convites
 nivel: 2
 modulo: 08
-status: planejado
+status: pronto
 ---
 
 # Módulo 08: Convites
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: Would you like to come?](licao-01-would-you-like-to-come.md)
+- [Lição 02: Let's meet at six](licao-02-lets-meet-at-six.md)
+- [Lição 03: Sorry, I've got plans](licao-03-ive-got-plans.md)
+- [Lição 04: What would you like to drink?](licao-04-what-would-you-like.md)
+- [Revisão do módulo](revisao.md)
