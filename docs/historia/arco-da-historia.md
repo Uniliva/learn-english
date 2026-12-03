@@ -40,3 +40,7 @@ A definir.
 - N0 M01 L02: entrevista marcada para terça, 10 a.m. horário de Dublin. Rafa não sabe que horas isso dá em Recife (gancho para o M03).
 - N0 M01 L03: Rafa conta para Bia (que mora em São Paulo e estuda Design). Bia espalha no grupo da família que Rafa vai morar na Irlanda.
 - N0 M01 L04: quarta-feira, call com Maya e Priya. Priya é de Londres, mora em Dublin, tem uma caneca "Ctrl+Z my life". Maya é do Canadá. Dublin: 12 graus e chuva; Recife: 30 graus.
+- N0 M02 L01: quinta-feira, Rafa liga para a Brightloop e fala com Jake (cobrindo a recepção). Jake erra o sobrenome (LEMA) e o convite vai para o e-mail errado; ele reenvia.
+- N0 M02 L02: Bia treina o TH e o H com Rafa por vídeo.
+- N0 M02 L03: sexta-feira, primeira "mock interview" com Priya. Rafa diz "I leave in Recife" e erra "beach".
+- N0 M02 L04: segunda-feira, véspera da entrevista (terça). Última mock com Priya (finais sem "i", letras mudas). Rafa AINDA não converteu o horário de Dublin para Recife (gancho para o M03).

@@ -16,7 +16,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [Hey, Bia! What's up?](curso/nivel-0-arrancada/modulo-01-primeiro-contato/licao-03-hey-bia.md)
   - 🟢 [Where are you from?](curso/nivel-0-arrancada/modulo-01-primeiro-contato/licao-04-where-are-you-from.md)
   - 🟢 [Revisão: Primeiro contato](curso/nivel-0-arrancada/modulo-01-primeiro-contato/revisao.md)
-- ⚪ [Módulo 02: Os sons do inglês](curso/nivel-0-arrancada/modulo-02-sons-do-ingles/index.md)
+- 🟢 [Módulo 02: Os sons do inglês](curso/nivel-0-arrancada/modulo-02-sons-do-ingles/index.md)
+  - 🟢 [Can you spell that, please?](curso/nivel-0-arrancada/modulo-02-sons-do-ingles/licao-01-spell-it-please.md)
+  - 🟢 [Thank you, not tank you](curso/nivel-0-arrancada/modulo-02-sons-do-ingles/licao-02-thank-you-not-tank-you.md)
+  - 🟢 [Ship or sheep?](curso/nivel-0-arrancada/modulo-02-sons-do-ingles/licao-03-ship-or-sheep.md)
+  - 🟢 [Laptop, not laptopi](curso/nivel-0-arrancada/modulo-02-sons-do-ingles/licao-04-laptop-not-laptopi.md)
+  - 🟢 [Revisão: Os sons do inglês](curso/nivel-0-arrancada/modulo-02-sons-do-ingles/revisao.md)
 - ⚪ [Módulo 03: Números, horas e datas](curso/nivel-0-arrancada/modulo-03-numeros-horas-datas/index.md)
 - ⚪ [Módulo 04: Frases de sobrevivência](curso/nivel-0-arrancada/modulo-04-frases-de-sobrevivencia/index.md)
 - ⚪ [Módulo 05: O verbo to be completo](curso/nivel-0-arrancada/modulo-05-verbo-to-be/index.md)
@@ -105,4 +110,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 5 prontas, 0 em rascunho.
+**Lições:** 10 prontas, 0 em rascunho.

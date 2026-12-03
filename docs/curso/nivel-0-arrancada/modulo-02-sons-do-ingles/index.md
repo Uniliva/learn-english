@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Os sons do inglês
 nivel: 0
 modulo: 02
-status: planejado
+status: pronto
 ---
 
 # Módulo 02: Os sons do inglês
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: Can you spell that, please?](licao-01-spell-it-please.md)
+- [Lição 02: Thank you, not tank you](licao-02-thank-you-not-tank-you.md)
+- [Lição 03: Ship or sheep?](licao-03-ship-or-sheep.md)
+- [Lição 04: Laptop, not laptopi](licao-04-laptop-not-laptopi.md)
+- [Revisão do módulo](revisao.md)
