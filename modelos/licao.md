@@ -1,6 +1,6 @@
 ---
 tipo: licao
-titulo: {{titulo}}
+titulo: {{titulo_yaml}}
 nivel: {{nivel}}
 modulo: {{modulo}}
 licao: {{licao}}

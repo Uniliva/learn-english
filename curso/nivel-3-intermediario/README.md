@@ -11,17 +11,17 @@ cefr: B1
 
 ## Módulos
 
-- [Módulo 01: Você já...?](modulo-01-voce-ja/): Jogo de 'Never have I ever' no pub
-- [Módulo 02: Desde quando?](modulo-02-desde-quando/): Rafa renova o contrato
-- [Módulo 03: Phrasal verbs essenciais](modulo-03-phrasal-verbs-1/): Tom ensina inglês 'de verdade'
-- [Módulo 04: Bug em produção](modulo-04-bug-em-producao/): Sexta-feira, 17h, o sistema cai
-- [Módulo 05: E se...?](modulo-05-e-se/): Rafa pensa em voltar pro Brasil
-- [Módulo 06: Gosto de fazer, quero fazer](modulo-06-gosto-de-fazer/): Aulas de surfe gelado
-- [Módulo 07: A pessoa que...](modulo-07-a-pessoa-que/): Descrevendo o suspeito do sumiço do bolo do escritório
-- [Módulo 08: Deve ser...](modulo-08-deve-ser/): O mistério da porta trancada
-- [Módulo 09: Choque cultural](modulo-09-choque-cultural/): Por que irlandês pede desculpa por tudo?
-- [Módulo 10: Primeiro date](modulo-10-primeiro-date/): Rafa sai com alguém do curso de surfe
-- [Módulo 11: Reuniões](modulo-11-reunioes/): A primeira reunião em que Rafa discorda do chefe
+- [Módulo 01: Você já...?](modulo-01-voce-ja/README.md): Jogo de 'Never have I ever' no pub
+- [Módulo 02: Desde quando?](modulo-02-desde-quando/README.md): Rafa renova o contrato
+- [Módulo 03: Phrasal verbs essenciais](modulo-03-phrasal-verbs-1/README.md): Tom ensina inglês 'de verdade'
+- [Módulo 04: Bug em produção](modulo-04-bug-em-producao/README.md): Sexta-feira, 17h, o sistema cai
+- [Módulo 05: E se...?](modulo-05-e-se/README.md): Rafa pensa em voltar pro Brasil
+- [Módulo 06: Gosto de fazer, quero fazer](modulo-06-gosto-de-fazer/README.md): Aulas de surfe gelado
+- [Módulo 07: A pessoa que...](modulo-07-a-pessoa-que/README.md): Descrevendo o suspeito do sumiço do bolo do escritório
+- [Módulo 08: Deve ser...](modulo-08-deve-ser/README.md): O mistério da porta trancada
+- [Módulo 09: Choque cultural](modulo-09-choque-cultural/README.md): Por que irlandês pede desculpa por tudo?
+- [Módulo 10: Primeiro date](modulo-10-primeiro-date/README.md): Rafa sai com alguém do curso de surfe
+- [Módulo 11: Reuniões](modulo-11-reunioes/README.md): A primeira reunião em que Rafa discorda do chefe
 
 ## Ao terminar este nível
 

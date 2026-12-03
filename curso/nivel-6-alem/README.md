@@ -11,7 +11,7 @@ cefr: C2
 
 ## Módulos
 
-- [Módulo 01: A definir](modulo-01-a-definir/): A definir
+- [Módulo 01: A definir](modulo-01-a-definir/README.md): A definir
 
 ## Ao terminar este nível
 

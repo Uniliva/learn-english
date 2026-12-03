@@ -1,6 +1,6 @@
 ---
 tipo: trilha
-titulo: {{titulo}}
+titulo: {{titulo_yaml}}
 nivel-minimo: 
 status: rascunho
 criado: {{data}}

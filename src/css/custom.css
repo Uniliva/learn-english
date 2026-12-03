@@ -1,0 +1,30 @@
+:root {
+  --ifm-color-primary: #1f6f5c;
+  --ifm-color-primary-dark: #1c6453;
+  --ifm-color-primary-darker: #1a5e4e;
+  --ifm-color-primary-darkest: #154d40;
+  --ifm-color-primary-light: #227a65;
+  --ifm-color-primary-lighter: #24806a;
+  --ifm-color-primary-lightest: #29917a;
+  --ifm-font-size-base: 106%;
+  --ifm-line-height-base: 1.7;
+}
+[data-theme='dark'] {
+  --ifm-color-primary: #4fc1a3;
+  --ifm-color-primary-dark: #3eb897;
+  --ifm-color-primary-darker: #3aae8f;
+  --ifm-color-primary-darkest: #308f76;
+  --ifm-color-primary-light: #66c9ae;
+  --ifm-color-primary-lighter: #71ccb4;
+  --ifm-color-primary-lightest: #92d8c5;
+}
+/* Respostas escondidas dos exercícios */
+details {
+  margin: 0.4rem 0 1rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  background: var(--ifm-color-emphasis-100);
+}
+details summary { cursor: pointer; font-weight: 600; color: var(--ifm-color-primary); }
+.markdown blockquote { border-left-color: var(--ifm-color-primary); }

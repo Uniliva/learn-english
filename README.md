@@ -1,4 +1,8 @@
-# learn-english
+---
+sidebar_label: Início
+---
+
+# 📘 Learn English
 
 **Um curso de inglês do zero à fluência, contado como uma série.**
 
@@ -26,20 +30,20 @@ Rafa é dev em Recife, recebe uma proposta para trabalhar em Dublin e não fala 
 
 | Nível | CEFR | Temporada | |
 |---|---|---|---|
-| [0 Arrancada](curso/nivel-0-arrancada/) | A0 | A Oferta | primeiras frases, sons, sobrevivência |
-| [1 Básico](curso/nivel-1-basico/) | A1 | Chegando em Dublin | presente, rotina, dia a dia |
-| [2 Pré-intermediário](curso/nivel-2-pre-intermediario/) | A2 | Fazendo a vida | passado, futuro, contar histórias |
-| [3 Intermediário](curso/nivel-3-intermediario/) | B1 | Raízes | present perfect, condicionais, reuniões |
-| [4 Intermediário avançado](curso/nivel-4-intermediario-avancado/) | B2 | Subindo de nível | voz passiva, apresentações, debate |
-| [5 Fluência](curso/nivel-5-fluencia/) | C1 | Em casa | idioms, negociação, humor, storytelling |
-| [6 Além](curso/nivel-6-alem/) | C2 | em aberto | |
+| [0 Arrancada](curso/nivel-0-arrancada/README.md) | A0 | A Oferta | primeiras frases, sons, sobrevivência |
+| [1 Básico](curso/nivel-1-basico/README.md) | A1 | Chegando em Dublin | presente, rotina, dia a dia |
+| [2 Pré-intermediário](curso/nivel-2-pre-intermediario/README.md) | A2 | Fazendo a vida | passado, futuro, contar histórias |
+| [3 Intermediário](curso/nivel-3-intermediario/README.md) | B1 | Raízes | present perfect, condicionais, reuniões |
+| [4 Intermediário avançado](curso/nivel-4-intermediario-avancado/README.md) | B2 | Subindo de nível | voz passiva, apresentações, debate |
+| [5 Fluência](curso/nivel-5-fluencia/README.md) | C1 | Em casa | idioms, negociação, humor, storytelling |
+| [6 Além](curso/nivel-6-alem/README.md) | C2 | em aberto | |
 
 - 📋 Plano completo, módulo por módulo: [PLANO.md](PLANO.md)
 - 📑 O que já está escrito: [INDICE.md](INDICE.md)
-- 🛤️ Trilhas extras (pronúncia, phrasal verbs, inglês para tech...): [trilhas/](trilhas/)
-- 🧠 Gramática por tópico: [gramatica/](gramatica/)
-- 📚 Vocabulário por tema: [vocabulario/](vocabulario/)
-- 🃏 Flashcards: [flashcards/](flashcards/)
+- 🛤️ Trilhas extras (pronúncia, phrasal verbs, inglês para tech...): [trilhas/](trilhas/README.md)
+- 🧠 Gramática por tópico: [gramatica/](gramatica/README.md)
+- 📚 Vocabulário por tema: [vocabulario/](vocabulario/README.md)
+- 🃏 Flashcards: [flashcards/](flashcards/README.md)
 
 ## 📁 Estrutura
 
@@ -50,6 +54,7 @@ learn-english/
 ├── PLANO.md                mapa completo de níveis e módulos
 ├── INDICE.md               gerado automaticamente: o que já existe
 ├── CONTRIBUINDO.md         como adicionar conteúdo novo
+├── SITE.md                 como o site é publicado
 ├── curso/
 │   └── nivel-N-nome/
 │       ├── README.md
@@ -64,7 +69,11 @@ learn-english/
 ├── vocabulario/            listas por tema
 ├── flashcards/             um CSV por nível (Anki)
 ├── modelos/                modelos de lição, módulo, revisão, chefão
-└── scripts/curso.py        gera o índice e cria lições e módulos novos
+├── scripts/curso.py        gera o índice e cria lições e módulos novos
+├── docusaurus.config.js    configuração do site
+├── sidebars.js             barras laterais do site (geradas pelas pastas)
+├── src/, static/           estilo, ícone e CNAME do site
+└── .github/workflows/      deploy automático no GitHub Pages
 ```
 
 ## ➕ Adicionando conteúdo
@@ -77,6 +86,12 @@ python3 scripts/curso.py indice
 ```
 
 Detalhes e convenções em [CONTRIBUINDO.md](CONTRIBUINDO.md).
+
+## 🌐 Site
+
+O curso também é publicado como site em **https://english.uniii.com.br**, feito com [Docusaurus](https://docusaurus.io/).
+O site lê direto as pastas do repositório: criou uma lição, ela aparece no site no próximo push para `main`.
+Como funciona e o que configurar uma única vez: [SITE.md](SITE.md).
 
 ## 📊 Progresso
 

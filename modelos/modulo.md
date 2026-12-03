@@ -1,6 +1,6 @@
 ---
 tipo: modulo
-titulo: {{titulo}}
+titulo: {{titulo_yaml}}
 nivel: {{nivel}}
 modulo: {{modulo}}
 status: planejado

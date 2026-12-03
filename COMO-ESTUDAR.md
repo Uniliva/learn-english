@@ -47,5 +47,5 @@ A memória esquece rápido, mas cada revisão no momento certo faz a lembrança 
 
 - **Anki**, para os flashcards
 - **Gravador do celular**, para as missões de fala
-- **Uma IA de conversa**, para treinar diálogos (roteiros prontos na trilha de [conversação](trilhas/conversacao/))
-- **Séries e podcasts**, indicados por nível na trilha de [listening](trilhas/listening/)
+- **Uma IA de conversa**, para treinar diálogos (roteiros prontos na trilha de [conversação](trilhas/conversacao/README.md))
+- **Séries e podcasts**, indicados por nível na trilha de [listening](trilhas/listening/README.md)

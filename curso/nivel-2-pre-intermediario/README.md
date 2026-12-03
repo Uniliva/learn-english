@@ -11,16 +11,16 @@ cefr: A2
 
 ## Módulos
 
-- [Módulo 01: Como era](modulo-01-como-era/): Rafa conta como era a vida em Recife
-- [Módulo 02: O que aconteceu?](modulo-02-o-que-aconteceu/): A festa de aniversário de Priya
-- [Módulo 03: Os irregulares](modulo-03-verbos-irregulares/): O fim de semana desastroso de Tom
-- [Módulo 04: Contando histórias](modulo-04-contando-historias/): O dia em que Rafa perdeu o passaporte
-- [Módulo 05: Planos](modulo-05-planos/): Planejando o Natal longe de casa
-- [Módulo 06: Escolhendo a viagem](modulo-06-escolhendo-a-viagem/): Edimburgo ou Amsterdã?
-- [Módulo 07: No médico](modulo-07-no-medico/): Rafa pega uma gripe irlandesa
-- [Módulo 08: Convites](modulo-08-convites/): Jake chama todo mundo para um show
-- [Módulo 09: A viagem](modulo-09-viagem/): Hotel, check-in e uma reclamação
-- [Módulo 10: Saudade](modulo-10-saudade/): Rafa tenta explicar 'saudade' pros amigos
+- [Módulo 01: Como era](modulo-01-como-era/README.md): Rafa conta como era a vida em Recife
+- [Módulo 02: O que aconteceu?](modulo-02-o-que-aconteceu/README.md): A festa de aniversário de Priya
+- [Módulo 03: Os irregulares](modulo-03-verbos-irregulares/README.md): O fim de semana desastroso de Tom
+- [Módulo 04: Contando histórias](modulo-04-contando-historias/README.md): O dia em que Rafa perdeu o passaporte
+- [Módulo 05: Planos](modulo-05-planos/README.md): Planejando o Natal longe de casa
+- [Módulo 06: Escolhendo a viagem](modulo-06-escolhendo-a-viagem/README.md): Edimburgo ou Amsterdã?
+- [Módulo 07: No médico](modulo-07-no-medico/README.md): Rafa pega uma gripe irlandesa
+- [Módulo 08: Convites](modulo-08-convites/README.md): Jake chama todo mundo para um show
+- [Módulo 09: A viagem](modulo-09-viagem/README.md): Hotel, check-in e uma reclamação
+- [Módulo 10: Saudade](modulo-10-saudade/README.md): Rafa tenta explicar 'saudade' pros amigos
 
 ## Ao terminar este nível
 

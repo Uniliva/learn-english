@@ -45,7 +45,10 @@ def ler_frontmatter(caminho):
     for linha in m.group(1).splitlines():
         if ":" in linha:
             k, v = linha.split(":", 1)
-            dados[k.strip()] = v.strip()
+            v = v.strip()
+            if len(v) >= 2 and v[0] == v[-1] == '"':
+                v = v[1:-1].replace('\\"', '"')
+            dados[k.strip()] = v
     return dados
 
 
@@ -61,6 +64,9 @@ def proximo_numero(pasta, prefixo):
 def preencher_modelo(nome_modelo, valores):
     with open(os.path.join(RAIZ, "modelos", nome_modelo), encoding="utf-8") as f:
         texto = f.read()
+    if "titulo" in valores:
+        # aspas no cabeçalho para títulos com ":" não quebrarem o YAML
+        valores = dict(valores, titulo_yaml='"' + str(valores["titulo"]).replace('"', '\\"') + '"')
     for k, v in valores.items():
         texto = texto.replace("{{" + k + "}}", str(v))
     return texto
@@ -88,13 +94,13 @@ def cmd_indice():
     for nivel in ordenados(curso, "nivel-"):
         pn = os.path.join(curso, nivel)
         fn = ler_frontmatter(os.path.join(pn, "README.md"))
-        linhas.append(f"## [Nível {fn.get('nivel', '?')}: {fn.get('titulo', nivel)} ({fn.get('cefr', '')})](curso/{nivel}/)")
+        linhas.append(f"## [Nível {fn.get('nivel', '?')}: {fn.get('titulo', nivel)} ({fn.get('cefr', '')})](curso/{nivel}/README.md)")
         linhas.append("")
         for mod in ordenados(pn, "modulo-"):
             pm = os.path.join(pn, mod)
             fm = ler_frontmatter(os.path.join(pm, "README.md"))
             st = fm.get("status", "planejado")
-            linhas.append(f"- {STATUS.get(st, '⚪')} [Módulo {fm.get('modulo', '?')}: {fm.get('titulo', mod)}](curso/{nivel}/{mod}/)")
+            linhas.append(f"- {STATUS.get(st, '⚪')} [Módulo {fm.get('modulo', '?')}: {fm.get('titulo', mod)}](curso/{nivel}/{mod}/README.md)")
             for arq in ordenados(pm, "licao-") + [a for a in ("revisao.md",) if os.path.exists(os.path.join(pm, a))]:
                 fl = ler_frontmatter(os.path.join(pm, arq))
                 stl = fl.get("status", "rascunho")
@@ -111,7 +117,7 @@ def cmd_indice():
             continue
         ft = ler_frontmatter(os.path.join(pt, "README.md"))
         itens = sorted(a for a in os.listdir(pt) if re.match(r"^\d+", a))
-        linhas.append(f"- [{ft.get('titulo', tr)}](trilhas/{tr}/) ({len(itens)} itens)")
+        linhas.append(f"- [{ft.get('titulo', tr)}](trilhas/{tr}/README.md) ({len(itens)} itens)")
         for it in itens:
             fi = ler_frontmatter(os.path.join(pt, it))
             linhas.append(f"  - {STATUS.get(fi.get('status', 'rascunho'), '🟡')} [{fi.get('titulo', it)}](trilhas/{tr}/{it})")
@@ -147,7 +153,7 @@ def cmd_novo_nivel(nome, cefr):
     nums = [int(re.match(r"nivel-(\d+)", d).group(1)) for d in os.listdir(curso) if d.startswith("nivel-")]
     n = max(nums) + 1 if nums else 0
     caminho = os.path.join(curso, f"nivel-{n}-{slug(nome)}", "README.md")
-    criar(caminho, f"---\ntipo: nivel\ntitulo: {nome}\nnivel: {n}\ncefr: {cefr}\n---\n\n# Nível {n}: {nome} ({cefr})\n\n## Módulos\n\n")
+    criar(caminho, f"---\ntipo: nivel\ntitulo: \"{nome}\"\nnivel: {n}\ncefr: {cefr}\n---\n\n# Nível {n}: {nome} ({cefr})\n\n## Módulos\n\n")
 
 
 def cmd_novo_item(pasta_trilha, titulo):

@@ -1,6 +1,6 @@
 ---
 tipo: trilha-indice
-titulo: Listening: séries, podcasts e vídeos
+titulo: "Listening: séries, podcasts e vídeos"
 nivel-minimo: A1
 ---
 
