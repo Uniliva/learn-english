@@ -1,0 +1,24 @@
+frente;verso;tags
+There's a café around the corner.;Tem um café na esquina.;n1 m01 l01
+There are two pubs on our street.;Tem dois pubs na nossa rua.;n1 m01 l01
+There's a park in my city. (não "have");Tem um parque na minha cidade.;n1 m01 l01 erro-classico
+What's Stoneybatter like?;Como é Stoneybatter?;n1 m01 l01
+neighbourhood;bairro;n1 m01 l01
+brilliant;excelente, muito bom (UK/IE);n1 m01 l01
+Is there a dryer? No, there isn't.;Tem secadora? Não, não tem.;n1 m01 l02
+Are there any curtains?;Tem alguma cortina?;n1 m01 l02
+There aren't any curtains. (não "aren't no");Não tem nenhuma cortina.;n1 m01 l02 erro-classico
+kitchen / living room / bathroom / bedroom;cozinha / sala / banheiro / quarto;n1 m01 l02
+the immersion (Irlanda);o aquecedor de água (ligar antes do banho);n1 m01 l02
+clothes horse;varal de chão;n1 m01 l02
+behind the sofa;atrás do sofá;n1 m01 l03
+between the fridge and the wall;entre a geladeira e a parede;n1 m01 l03
+opposite the pub;em frente ao pub (do outro lado);n1 m01 l03
+in front of the window;na frente da janela (colado);n1 m01 l03
+above the TV;acima da TV;n1 m01 l03
+behind the sofa (sem "of");atrás do sofá;n1 m01 l03 erro-classico
+How many chairs are there?;Quantas cadeiras tem?;n1 m01 l04
+landlady / landlord;proprietária / proprietário (de imóvel alugado);n1 m01 l04
+the rent;o aluguel;n1 m01 l04
+Likewise.;Igualmente. (formal);n1 m01 l04
+allowed;permitido;n1 m01 l04

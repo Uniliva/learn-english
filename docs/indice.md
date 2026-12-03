@@ -56,7 +56,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 
 ## [Nível 1: Básico (A1)](curso/nivel-1-basico/index.md)
 
-- ⚪ [Módulo 01: A casa nova](curso/nivel-1-basico/modulo-01-a-casa-nova/index.md)
+- 🟢 [Módulo 01: A casa nova](curso/nivel-1-basico/modulo-01-a-casa-nova/index.md)
+  - 🟢 [There's a cat in the car](curso/nivel-1-basico/modulo-01-a-casa-nova/licao-01-theres-a-cat-in-the-car.md)
+  - 🟢 [Is there a dryer?](curso/nivel-1-basico/modulo-01-a-casa-nova/licao-02-is-there-a-dryer.md)
+  - 🟢 [Where's Biscuit?](curso/nivel-1-basico/modulo-01-a-casa-nova/licao-03-wheres-biscuit.md)
+  - 🟢 [Mrs. Kowalski and the inventory](curso/nivel-1-basico/modulo-01-a-casa-nova/licao-04-mrs-kowalski.md)
+  - 🟢 [Revisão: A casa nova](curso/nivel-1-basico/modulo-01-a-casa-nova/revisao.md)
 - ⚪ [Módulo 02: Primeiro dia](curso/nivel-1-basico/modulo-02-primeiro-dia/index.md)
 - ⚪ [Módulo 03: Conhecendo o time](curso/nivel-1-basico/modulo-03-conhecendo-o-time/index.md)
 - ⚪ [Módulo 04: No supermercado](curso/nivel-1-basico/modulo-04-supermercado/index.md)
@@ -136,4 +141,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 35 prontas, 0 em rascunho.
+**Lições:** 40 prontas, 0 em rascunho.
