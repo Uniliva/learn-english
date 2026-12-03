@@ -1,0 +1,47 @@
+# 🎭 Personagens
+
+O curso é uma série. Cada lição é uma cena, cada módulo é um episódio e cada nível é uma temporada.
+Use sempre estes personagens para manter a história coerente. Quer um personagem novo? Adicione aqui antes de usar.
+
+## Rafa Lima
+Dev backend de Recife, 28 anos. Curioso, otimista e meio desastrado. Fala inglês "de filme" no começo e vai melhorando junto com você.
+Gosta de forró, café forte e de explicar tudo comparando com o Brasil.
+**Papel:** protagonista. Os erros de Rafa são os erros do aluno.
+
+## Bia Lima
+Irmã mais nova de Rafa, fica no Brasil. Estudante de Design, sem papas na língua.
+Conversa com Rafa por áudio e mensagem, sempre em português misturado com inglês.
+**Papel:** faz as perguntas que o aluno faria ("mas por que é *does* e não *do*?"). Aparece muito na seção 🧠 Gramática de bolso.
+
+## Maya Chen
+Tech lead canadense na Brightloop, 35 anos. Direta, gentil e paciente. Fala devagar e claro.
+**Papel:** inglês norte-americano padrão, contexto de trabalho, linguagem educada e profissional.
+
+## Tom Byrne
+Irlandês de Dublin, divide o apartamento com Rafa. Barista e músico nas horas vagas. Engraçado, fala rápido e cheio de gírias.
+**Papel:** inglês informal, gírias irlandesas e britânicas, humor, "como o nativo fala de verdade".
+
+## Priya Shah
+Dev britânica de origem indiana, colega de Rafa. Já mudou de país duas vezes e entende o choque cultural.
+**Papel:** inglês britânico, dicas culturais, a amiga que explica as coisas.
+
+## Jake Morales
+Designer americano do Texas, também na Brightloop. Grava um podcast sobre cultura pop.
+**Papel:** inglês americano informal, referências de séries, música e internet.
+
+## Mrs. Kowalski
+Dona do apartamento, polonesa que mora em Dublin há 40 anos. Formal, rigorosa, coração mole.
+**Papel:** inglês formal, burocracia, mostrar que inglês com sotaque também é inglês.
+
+## Biscuit
+O gato de Tom. Não fala, mas aparece em muita confusão.
+**Papel:** alívio cômico e desculpa para vocabulário de casa.
+
+---
+
+## Regras para escrever cenas
+- Cada cena tem de 8 a 16 falas e cabe numa tela.
+- O vocabulário e a gramática da cena respeitam o nível. Uma ou duas palavras acima do nível tudo bem, desde que expliquem no 🔍.
+- Termine com um gancho sempre que der ("Then the lights went out...").
+- Os personagens mantêm o jeito de falar: Maya clara, Tom informal, Mrs. Kowalski formal.
+- Humor é bem-vindo. Lição sem nenhum sorriso é lição chata.
