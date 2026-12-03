@@ -80,7 +80,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [How much is it?](curso/nivel-1-basico/modulo-04-supermercado/licao-03-how-much-is-it.md)
   - 🟢 [A bag of crisps and a pot of feijoada](curso/nivel-1-basico/modulo-04-supermercado/licao-04-a-bag-of-crisps.md)
   - 🟢 [Revisão: No supermercado](curso/nivel-1-basico/modulo-04-supermercado/revisao.md)
-- ⚪ [Módulo 05: Resolvendo a vida](curso/nivel-1-basico/modulo-05-resolvendo-a-vida/index.md)
+- 🟢 [Módulo 05: Resolvendo a vida](curso/nivel-1-basico/modulo-05-resolvendo-a-vida/index.md)
+  - 🟢 [Can I open an account?](curso/nivel-1-basico/modulo-05-resolvendo-a-vida/licao-01-can-i-open-an-account.md)
+  - 🟢 [Can you ride a bike?](curso/nivel-1-basico/modulo-05-resolvendo-a-vida/licao-02-can-you-ride-a-bike.md)
+  - 🟢 [Could I get a SIM card?](curso/nivel-1-basico/modulo-05-resolvendo-a-vida/licao-03-could-i-get-a-sim-card.md)
+  - 🟢 [I'd like a letter, please](curso/nivel-1-basico/modulo-05-resolvendo-a-vida/licao-04-id-like-a-letter.md)
+  - 🟢 [Revisão: Resolvendo a vida](curso/nivel-1-basico/modulo-05-resolvendo-a-vida/revisao.md)
 - ⚪ [Módulo 06: O que você está fazendo?](curso/nivel-1-basico/modulo-06-o-que-voce-esta-fazendo/index.md)
 - ⚪ [Módulo 07: Família e fotos](curso/nivel-1-basico/modulo-07-familia-e-fotos/index.md)
 - ⚪ [Módulo 08: O tempo em Dublin](curso/nivel-1-basico/modulo-08-o-tempo-em-dublin/index.md)
@@ -156,4 +161,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 55 prontas, 0 em rascunho.
+**Lições:** 60 prontas, 0 em rascunho.
