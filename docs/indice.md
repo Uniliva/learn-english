@@ -62,7 +62,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [Where's Biscuit?](curso/nivel-1-basico/modulo-01-a-casa-nova/licao-03-wheres-biscuit.md)
   - 🟢 [Mrs. Kowalski and the inventory](curso/nivel-1-basico/modulo-01-a-casa-nova/licao-04-mrs-kowalski.md)
   - 🟢 [Revisão: A casa nova](curso/nivel-1-basico/modulo-01-a-casa-nova/revisao.md)
-- ⚪ [Módulo 02: Primeiro dia](curso/nivel-1-basico/modulo-02-primeiro-dia/index.md)
+- 🟢 [Módulo 02: Primeiro dia](curso/nivel-1-basico/modulo-02-primeiro-dia/index.md)
+  - 🟢 [I take the 8:10 bus](curso/nivel-1-basico/modulo-02-primeiro-dia/licao-01-i-take-the-bus.md)
+  - 🟢 [Maya starts at eight](curso/nivel-1-basico/modulo-02-primeiro-dia/licao-02-maya-starts-at-eight.md)
+  - 🟢 [Standup at 9:30, every day](curso/nivel-1-basico/modulo-02-primeiro-dia/licao-03-standup-at-nine-thirty.md)
+  - 🟢 [Rafa's new routine](curso/nivel-1-basico/modulo-02-primeiro-dia/licao-04-rafas-new-routine.md)
+  - 🟢 [Revisão: Primeiro dia](curso/nivel-1-basico/modulo-02-primeiro-dia/revisao.md)
 - ⚪ [Módulo 03: Conhecendo o time](curso/nivel-1-basico/modulo-03-conhecendo-o-time/index.md)
 - ⚪ [Módulo 04: No supermercado](curso/nivel-1-basico/modulo-04-supermercado/index.md)
 - ⚪ [Módulo 05: Resolvendo a vida](curso/nivel-1-basico/modulo-05-resolvendo-a-vida/index.md)
@@ -141,4 +146,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 40 prontas, 0 em rascunho.
+**Lições:** 45 prontas, 0 em rascunho.
