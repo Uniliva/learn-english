@@ -40,8 +40,19 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [Are you serious?](curso/nivel-0-arrancada/modulo-05-verbo-to-be/licao-03-are-you-serious.md)
   - 🟢 [Who's who at Brightloop](curso/nivel-0-arrancada/modulo-05-verbo-to-be/licao-04-whos-who.md)
   - 🟢 [Revisão: O verbo to be](curso/nivel-0-arrancada/modulo-05-verbo-to-be/revisao.md)
-- ⚪ [Módulo 06: Coisas e lugares](curso/nivel-0-arrancada/modulo-06-coisas-e-lugares/index.md)
-- ⚪ [Módulo 07: No aeroporto](curso/nivel-0-arrancada/modulo-07-no-aeroporto/index.md)
+- 🟢 [Módulo 06: Coisas e lugares](curso/nivel-0-arrancada/modulo-06-coisas-e-lugares/index.md)
+  - 🟢 [What's that? A hammock?!](curso/nivel-0-arrancada/modulo-06-coisas-e-lugares/licao-01-whats-that.md)
+  - 🟢 [Two sweaters, three pairs of socks](curso/nivel-0-arrancada/modulo-06-coisas-e-lugares/licao-02-two-sweaters-three-socks.md)
+  - 🟢 [These boots or those boots?](curso/nivel-0-arrancada/modulo-06-coisas-e-lugares/licao-03-these-or-those.md)
+  - 🟢 [What's in your backpack?](curso/nivel-0-arrancada/modulo-06-coisas-e-lugares/licao-04-whats-in-your-backpack.md)
+  - 🟢 [Revisão: Coisas e lugares](curso/nivel-0-arrancada/modulo-06-coisas-e-lugares/revisao.md)
+- 🟢 [Módulo 07: No aeroporto](curso/nivel-0-arrancada/modulo-07-no-aeroporto/index.md)
+  - 🟢 [Window or aisle?](curso/nivel-0-arrancada/modulo-07-no-aeroporto/licao-01-window-or-aisle.md)
+  - 🟢 [Chicken or pasta?](curso/nivel-0-arrancada/modulo-07-no-aeroporto/licao-02-chicken-or-pasta.md)
+  - 🟢 [Gate change!](curso/nivel-0-arrancada/modulo-07-no-aeroporto/licao-03-gate-change.md)
+  - 🟢 [What's the purpose of your visit?](curso/nivel-0-arrancada/modulo-07-no-aeroporto/licao-04-purpose-of-your-visit.md)
+  - 🟢 [Revisão: No aeroporto](curso/nivel-0-arrancada/modulo-07-no-aeroporto/revisao.md)
+- 👾 [Chefão do nível](curso/nivel-0-arrancada/chefao.md)
 
 ## [Nível 1: Básico (A1)](curso/nivel-1-basico/index.md)
 
@@ -125,4 +136,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 25 prontas, 0 em rascunho.
+**Lições:** 35 prontas, 0 em rascunho.

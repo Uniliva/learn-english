@@ -3,7 +3,7 @@ tipo: modulo
 titulo: No aeroporto
 nivel: 0
 modulo: 07
-status: planejado
+status: pronto
 ---
 
 # Módulo 07: No aeroporto
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: Window or aisle?](licao-01-window-or-aisle.md)
+- [Lição 02: Chicken or pasta?](licao-02-chicken-or-pasta.md)
+- [Lição 03: Gate change!](licao-03-gate-change.md)
+- [Lição 04: What's the purpose of your visit?](licao-04-purpose-of-your-visit.md)
+- [Revisão do módulo](revisao.md)

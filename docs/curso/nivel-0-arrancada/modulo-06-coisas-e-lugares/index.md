@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Coisas e lugares
 nivel: 0
 modulo: 06
-status: planejado
+status: pronto
 ---
 
 # Módulo 06: Coisas e lugares
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: What's that? A hammock?!](licao-01-whats-that.md)
+- [Lição 02: Two sweaters, three pairs of socks](licao-02-two-sweaters-three-socks.md)
+- [Lição 03: These boots or those boots?](licao-03-these-or-those.md)
+- [Lição 04: What's in your backpack?](licao-04-whats-in-your-backpack.md)
+- [Revisão do módulo](revisao.md)

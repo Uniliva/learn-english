@@ -37,6 +37,13 @@ Dona do apartamento, polonesa que mora em Dublin há 40 anos. Formal, rigorosa, 
 O gato de Tom. Não fala, mas aparece em muita confusão.
 **Papel:** alívio cômico e desculpa para vocabulário de casa.
 
+## Personagens de passagem
+
+Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
+
+- **Carla:** atendente do check-in no aeroporto do Recife. Topou fazer o check-in em inglês para Rafa treinar (N0 M07).
+- **Nora:** senhora irlandesa de Cork, 70 anos, vizinha de assento no voo para Lisboa. Fala muito, chama todo mundo de *love* e diz *grand* para tudo. O neto, Liam, é professor de surfe em Recife (N0 M07).
+
 ---
 
 ## Regras para escrever cenas
