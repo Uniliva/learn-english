@@ -3,19 +3,19 @@
 
 Uso:
   python3 scripts/curso.py indice
-      Regera o INDICE.md lendo o cabeçalho (frontmatter) de todos os arquivos.
+      Regera o docs/indice.md lendo o cabeçalho (frontmatter) de todos os arquivos.
 
-  python3 scripts/curso.py nova-licao curso/nivel-1-basico/modulo-02-primeiro-dia "Título da lição"
-      Cria a próxima lição do módulo a partir de modelos/licao.md.
+  python3 scripts/curso.py nova-licao docs/curso/nivel-1-basico/modulo-02-primeiro-dia "Título da lição"
+      Cria a próxima lição do módulo a partir de docs/_modelos/licao.md.
 
-  python3 scripts/curso.py novo-modulo curso/nivel-1-basico "Título do módulo"
-      Cria a próxima pasta de módulo com README a partir de modelos/modulo.md.
+  python3 scripts/curso.py novo-modulo docs/curso/nivel-1-basico "Título do módulo"
+      Cria a próxima pasta de módulo com index.md a partir de docs/_modelos/modulo.md.
 
   python3 scripts/curso.py novo-nivel "Nome do nível" C2
-      Cria a próxima pasta de nível em curso/.
+      Cria a próxima pasta de nível em docs/curso/.
 
-  python3 scripts/curso.py novo-item trilhas/phrasal-verbs "Título"
-      Cria o próximo item numerado de uma trilha extra a partir de modelos/trilha-item.md.
+  python3 scripts/curso.py novo-item docs/trilhas/phrasal-verbs "Título"
+      Cria o próximo item numerado de uma trilha extra a partir de docs/_modelos/trilha-item.md.
 """
 import os
 import re
@@ -24,6 +24,8 @@ import unicodedata
 from datetime import date
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DOCS = os.path.join(RAIZ, "docs")
+MODELOS = os.path.join(DOCS, "_modelos")
 STATUS = {"planejado": "⚪", "rascunho": "🟡", "pronto": "🟢"}
 
 
@@ -62,7 +64,7 @@ def proximo_numero(pasta, prefixo):
 
 
 def preencher_modelo(nome_modelo, valores):
-    with open(os.path.join(RAIZ, "modelos", nome_modelo), encoding="utf-8") as f:
+    with open(os.path.join(MODELOS, nome_modelo), encoding="utf-8") as f:
         texto = f.read()
     if "titulo" in valores:
         # aspas no cabeçalho para títulos com ":" não quebrarem o YAML
@@ -86,21 +88,21 @@ def ordenados(pasta, prefixo):
 
 
 def cmd_indice():
-    linhas = ["# Índice do curso", "",
+    linhas = ["---", "sidebar_position: 99", "---", "", "# 📑 Índice do curso", "",
               "> Gerado por `python3 scripts/curso.py indice`. Não edite à mão.", "",
               "Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto", ""]
     total = {k: 0 for k in STATUS}
-    curso = os.path.join(RAIZ, "curso")
+    curso = os.path.join(DOCS, "curso")
     for nivel in ordenados(curso, "nivel-"):
         pn = os.path.join(curso, nivel)
-        fn = ler_frontmatter(os.path.join(pn, "README.md"))
-        linhas.append(f"## [Nível {fn.get('nivel', '?')}: {fn.get('titulo', nivel)} ({fn.get('cefr', '')})](curso/{nivel}/README.md)")
+        fn = ler_frontmatter(os.path.join(pn, "index.md"))
+        linhas.append(f"## [Nível {fn.get('nivel', '?')}: {fn.get('titulo', nivel)} ({fn.get('cefr', '')})](curso/{nivel}/index.md)")
         linhas.append("")
         for mod in ordenados(pn, "modulo-"):
             pm = os.path.join(pn, mod)
-            fm = ler_frontmatter(os.path.join(pm, "README.md"))
+            fm = ler_frontmatter(os.path.join(pm, "index.md"))
             st = fm.get("status", "planejado")
-            linhas.append(f"- {STATUS.get(st, '⚪')} [Módulo {fm.get('modulo', '?')}: {fm.get('titulo', mod)}](curso/{nivel}/{mod}/README.md)")
+            linhas.append(f"- {STATUS.get(st, '⚪')} [Módulo {fm.get('modulo', '?')}: {fm.get('titulo', mod)}](curso/{nivel}/{mod}/index.md)")
             for arq in ordenados(pm, "licao-") + [a for a in ("revisao.md",) if os.path.exists(os.path.join(pm, a))]:
                 fl = ler_frontmatter(os.path.join(pm, arq))
                 stl = fl.get("status", "rascunho")
@@ -109,27 +111,27 @@ def cmd_indice():
         if os.path.exists(os.path.join(pn, "chefao.md")):
             linhas.append(f"- 👾 [Chefão do nível](curso/{nivel}/chefao.md)")
         linhas.append("")
-    trilhas = os.path.join(RAIZ, "trilhas")
+    trilhas = os.path.join(DOCS, "trilhas")
     linhas += ["## Trilhas extras", ""]
     for tr in sorted(os.listdir(trilhas)):
         pt = os.path.join(trilhas, tr)
         if not os.path.isdir(pt):
             continue
-        ft = ler_frontmatter(os.path.join(pt, "README.md"))
+        ft = ler_frontmatter(os.path.join(pt, "index.md"))
         itens = sorted(a for a in os.listdir(pt) if re.match(r"^\d+", a))
-        linhas.append(f"- [{ft.get('titulo', tr)}](trilhas/{tr}/README.md) ({len(itens)} itens)")
+        linhas.append(f"- [{ft.get('titulo', tr)}](trilhas/{tr}/index.md) ({len(itens)} itens)")
         for it in itens:
             fi = ler_frontmatter(os.path.join(pt, it))
             linhas.append(f"  - {STATUS.get(fi.get('status', 'rascunho'), '🟡')} [{fi.get('titulo', it)}](trilhas/{tr}/{it})")
     linhas += ["", f"**Lições:** {total.get('pronto', 0)} prontas, {total.get('rascunho', 0)} em rascunho."]
-    with open(os.path.join(RAIZ, "INDICE.md"), "w", encoding="utf-8") as f:
+    with open(os.path.join(DOCS, "indice.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(linhas) + "\n")
-    print("INDICE.md atualizado.")
+    print("docs/indice.md atualizado.")
 
 
 def cmd_nova_licao(pasta_modulo, titulo):
     pm = os.path.join(RAIZ, pasta_modulo)
-    fm = ler_frontmatter(os.path.join(pm, "README.md"))
+    fm = ler_frontmatter(os.path.join(pm, "index.md"))
     n = proximo_numero(pm, "licao")
     caminho = os.path.join(pm, f"licao-{n:02d}-{slug(titulo)}.md")
     criar(caminho, preencher_modelo("licao.md", {
@@ -139,20 +141,20 @@ def cmd_nova_licao(pasta_modulo, titulo):
 
 def cmd_novo_modulo(pasta_nivel, titulo):
     pn = os.path.join(RAIZ, pasta_nivel)
-    fn = ler_frontmatter(os.path.join(pn, "README.md"))
+    fn = ler_frontmatter(os.path.join(pn, "index.md"))
     n = proximo_numero(pn, "modulo")
-    caminho = os.path.join(pn, f"modulo-{n:02d}-{slug(titulo)}", "README.md")
+    caminho = os.path.join(pn, f"modulo-{n:02d}-{slug(titulo)}", "index.md")
     criar(caminho, preencher_modelo("modulo.md", {
         "titulo": titulo, "nivel": fn.get("nivel", "?"), "modulo": f"{n:02d}"}))
-    print("Lembre de adicionar o módulo na tabela do PLANO.md e no README do nível.")
+    print("Lembre de adicionar o módulo na tabela de docs/plano.md e no index.md do nível.")
 
 
 def cmd_novo_nivel(nome, cefr):
-    curso = os.path.join(RAIZ, "curso")
+    curso = os.path.join(DOCS, "curso")
     # níveis começam em 0, então o próximo é o maior + 1
     nums = [int(re.match(r"nivel-(\d+)", d).group(1)) for d in os.listdir(curso) if d.startswith("nivel-")]
     n = max(nums) + 1 if nums else 0
-    caminho = os.path.join(curso, f"nivel-{n}-{slug(nome)}", "README.md")
+    caminho = os.path.join(curso, f"nivel-{n}-{slug(nome)}", "index.md")
     criar(caminho, f"---\ntipo: nivel\ntitulo: \"{nome}\"\nnivel: {n}\ncefr: {cefr}\n---\n\n# Nível {n}: {nome} ({cefr})\n\n## Módulos\n\n")
 
 

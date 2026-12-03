@@ -1,17 +1,24 @@
 # 🌐 Como o site é publicado
 
-O site **https://english.uniii.com.br** é gerado com [Docusaurus](https://docusaurus.io/) a partir das mesmas pastas do curso.
-Não existe uma cópia do conteúdo para o site: o Markdown de `curso/`, `trilhas/`, `historia/`, `gramatica/`, `vocabulario/` e `flashcards/` vira página direto.
+O site **https://english.uniii.com.br** é feito com [Docusaurus](https://docusaurus.io/), na estrutura padrão:
+
+```
+docs/                  todo o conteúdo do curso (vira /docs/... no site)
+src/pages/index.js     página inicial
+src/css/custom.css     cores e estilo
+static/                arquivos servidos como estão (ícone e CNAME do domínio)
+sidebars.js            barras laterais (Curso, Trilhas extras, Referência)
+docusaurus.config.js   configuração do site
+```
 
 ## Como funciona
 
-- A cada push na branch `main`, o workflow `.github/workflows/deploy.yml` regera o `INDICE.md`, gera o site e publica no GitHub Pages.
-- As barras laterais são montadas pelas pastas. Lição, módulo, nível ou trilha nova aparece no site sozinha, com o nome tirado do título do `README.md` da pasta.
-- A pasta `modelos/` não vai para o site.
+- A cada push na branch `main`, o workflow `.github/workflows/deploy.yml` regera o `docs/indice.md`, gera o site e publica no GitHub Pages.
+- As barras laterais são geradas pelas pastas de `docs/`. Lição, módulo, nível ou trilha nova aparece sozinha. O nome de cada pasta na barra vem do título do `index.md` dela, e a ordem vem do número no nome (`modulo-01`, `modulo-02`...).
+- Pastas e arquivos que começam com `_` (como `docs/_modelos/`) não viram página.
 - O domínio vem do arquivo `static/CNAME`.
 - Arquivos `.md` são Markdown comum, então `<details>` e comentários `<!-- -->` funcionam. Use `.mdx` só se quiser componentes React numa página.
-- Links entre páginas devem apontar para o arquivo (`../modulo-02-sons-do-ingles/README.md`), não para a pasta. Assim funcionam no GitHub e no site. Um link quebrado faz o build falhar de propósito.
-- Títulos com `:` no cabeçalho precisam de aspas (`titulo: "Listening: séries"`). O script `curso.py` já faz isso sozinho.
+- Um link quebrado faz o build falhar, de propósito.
 
 ## Ver o site no seu computador
 
@@ -28,10 +35,10 @@ Precisa de Node 20 ou mais novo.
 ### 1. Ativar o GitHub Pages
 1. Abra https://github.com/Uniliva/learn-english/settings/pages
 2. Em **Build and deployment → Source**, escolha **GitHub Actions**.
-3. Faça um push na `main` (ou rode o workflow "Publicar site" na aba Actions).
+3. Na aba **Actions**, rode de novo o workflow "Publicar site" (ou faça um push na `main`).
 
 ### 2. Apontar o domínio
-No painel de DNS de **uniii.com.br** (onde o domínio está registrado ou hospedado), crie:
+No painel de DNS de **uniii.com.br**, crie:
 
 | Tipo | Nome | Valor |
 |---|---|---|

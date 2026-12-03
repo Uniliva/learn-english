@@ -1,20 +1,21 @@
 # ➕ Como adicionar conteúdo
 
-O curso foi montado para crescer sem precisar reorganizar nada. Tudo segue as mesmas convenções e o índice se regera sozinho.
+O curso foi montado para crescer sem precisar reorganizar nada. Todo o conteúdo fica em `docs/` (padrão do Docusaurus), tudo segue as mesmas convenções e o índice se regera sozinho.
 
 ## Convenções de nome
 
 | O quê | Padrão | Exemplo |
 |---|---|---|
-| Nível | `curso/nivel-N-nome/` | `curso/nivel-1-basico/` |
-| Módulo | `modulo-NN-nome/` | `modulo-04-supermercado/` |
+| Nível | `docs/curso/nivel-N-nome/` (com `index.md`) | `docs/curso/nivel-1-basico/` |
+| Módulo | `modulo-NN-nome/` (com `index.md`) | `modulo-04-supermercado/` |
 | Lição | `licao-NN-nome.md` | `licao-02-some-or-any.md` |
 | Revisão do módulo | `revisao.md` | |
 | Chefão do nível | `chefao.md` (na pasta do nível) | |
-| Trilha extra | `trilhas/nome/NN-item.md` | `trilhas/phrasal-verbs/03-out.md` |
-| Vocabulário | `vocabulario/tema.md` | `vocabulario/comida.md` |
-| Gramática (consulta) | `gramatica/topico.md` | `gramatica/present-perfect.md` |
-| Flashcards | `flashcards/nivel-N.csv` | `flashcards/nivel-1.csv` |
+| Trilha extra | `docs/trilhas/nome/NN-item.md` | `docs/trilhas/phrasal-verbs/03-out.md` |
+| Vocabulário | `docs/vocabulario/tema.md` | `docs/vocabulario/comida.md` |
+| Gramática (consulta) | `docs/gramatica/topico.md` | `docs/gramatica/present-perfect.md` |
+| Flashcards | `docs/flashcards/nivel-N.csv` | `docs/flashcards/nivel-1.csv` |
+| Modelos | `docs/_modelos/` | pastas com `_` não viram página no site |
 
 Nomes sempre em minúsculas, sem acento, com hífen. Números com dois dígitos (`01`, `02`...) para a ordem ficar certa.
 
@@ -41,36 +42,40 @@ status: pronto
 
 ```bash
 # nova lição no módulo (pega o próximo número sozinho)
-python3 scripts/curso.py nova-licao curso/nivel-1-basico/modulo-02-primeiro-dia "Título"
+python3 scripts/curso.py nova-licao docs/curso/nivel-1-basico/modulo-02-primeiro-dia "Título"
 
 # novo módulo no nível
-python3 scripts/curso.py novo-modulo curso/nivel-1-basico "Título do módulo"
+python3 scripts/curso.py novo-modulo docs/curso/nivel-1-basico "Título do módulo"
 
 # novo nível
 python3 scripts/curso.py novo-nivel "Nome do nível" C2
 
 # novo item numa trilha extra
-python3 scripts/curso.py novo-item trilhas/ingles-para-tech "Título"
+python3 scripts/curso.py novo-item docs/trilhas/ingles-para-tech "Título"
 
-# regerar o INDICE.md (rode sempre depois de adicionar ou mudar status)
+# regerar o docs/indice.md (rode sempre depois de adicionar ou mudar status)
 python3 scripts/curso.py indice
 ```
 
-Nova trilha extra: crie a pasta em `trilhas/` com um `README.md` igual ao das outras e adicione na tabela de `trilhas/README.md`.
+Nova trilha extra: crie a pasta em `docs/trilhas/` com um `index.md` igual ao das outras e adicione na tabela de `docs/trilhas/index.md`.
+
+**Links entre páginas** apontam para o arquivo `.md` (`../modulo-02-sons-do-ingles/index.md`), nunca para a pasta. Link quebrado faz o build do site falhar.
 
 ## Checklist para uma lição nova
 
-- [ ] Partiu do modelo (`modelos/licao.md`), com todas as seções
-- [ ] A cena continua a história (veja o diário em `historia/arco-da-historia.md`) e usa os [personagens](historia/personagens.md)
+- [ ] Partiu do modelo (`docs/_modelos/licao.md`), com todas as seções
+- [ ] A cena continua a história (veja o diário em `docs/historia/arco-da-historia.md`) e usa os [personagens](docs/historia/personagens.md)
 - [ ] Uma regra de gramática só
 - [ ] Tem o 🚫 erro clássico de brasileiro
 - [ ] O 🔁 Lembra? puxa itens de 1, 3 e 7 lições atrás
 - [ ] 5 a 8 exercícios variados, com respostas em `<details>`
 - [ ] Missão pequena e concreta
-- [ ] Cards adicionados em `flashcards/nivel-N.csv`
-- [ ] Link da lição no `README.md` do módulo
+- [ ] Falas da cena separadas por linha em branco
+- [ ] Cards adicionados em `docs/flashcards/nivel-N.csv`
+- [ ] Link da lição no `index.md` do módulo
 - [ ] Anotou no diário de continuidade o que aconteceu na história
 - [ ] Rodou `python3 scripts/curso.py indice`
+- [ ] (Opcional) Conferiu no site com `npm start`
 
 ## Língua das explicações
 

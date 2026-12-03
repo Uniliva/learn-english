@@ -1,0 +1,39 @@
+# 📺 Arco da história
+
+Cada nível é uma temporada. O mapa de capítulos por módulo está no [Plano do curso](../plano.md).
+Ao escrever uma lição nova, leia o resumo da temporada e anote aqui o que aconteceu de importante, para a próxima lição continuar de onde parou.
+
+## Temporada 0: A Oferta (nível 0, A0)
+Rafa recebe um e-mail de Maya convidando para uma entrevista na Brightloop, uma startup de Dublin. Trava, se salva com frases de sobrevivência, passa, conta para Bia, faz a mala e encara a imigração.
+**Gancho final:** no aeroporto de Dublin, ninguém aparece para buscar Rafa.
+
+## Temporada 1: Chegando em Dublin (nível 1, A1)
+Tom aparece atrasado (e com o gato). Rafa conhece o apartamento, o time, o supermercado sem feijão, o banco, o clima maluco e se perde de ônibus.
+**Gancho final:** Maya avisa que Rafa vai ter que viajar a trabalho.
+
+## Temporada 2: Fazendo a vida (nível 2, A2)
+Histórias do Brasil, a festa de Priya, o passaporte perdido, o primeiro Natal longe de casa, uma gripe, a viagem e a saudade.
+**Gancho final:** Rafa recebe uma proposta para ficar mais dois anos.
+
+## Temporada 3: Raízes (nível 3, B1)
+Renovação de contrato, bug em produção numa sexta às 17h, a dúvida de voltar para o Brasil, o mistério do bolo do escritório, choque cultural, o primeiro date e a primeira vez que Rafa discorda do chefe.
+**Gancho final:** a discordância de Rafa estava certa, e a diretoria quer falar com Rafa.
+
+## Temporada 4: Subindo de nível (nível 4, B2)
+Promoção, post-mortem, fofoca, atrasos, arrependimentos, a grande apresentação, debates sobre IA e a renovação do visto.
+**Gancho final:** uma empresa do Brasil faz uma proposta irrecusável.
+
+## Temporada 5: Em casa (nível 5, C1)
+Casamento de Tom, liderança, gírias pelo mundo, negociação de salário, stand-up, conferência e a grande decisão: ficar em Dublin ou voltar?
+**Final:** em aberto, para o aluno decidir na missão final.
+
+## Temporada 6: em aberto (nível 6, C2)
+A definir.
+
+---
+
+## Diário de continuidade
+<!-- Anote aqui fatos que as próximas lições precisam respeitar. Exemplo:
+- N0 M01 L01: Maya mandou o e-mail numa segunda-feira; a entrevista é na quinta. -->
+
+- N0 M01 L01: Rafa recebe o e-mail de Maya e faz a primeira call. Maya pergunta se Rafa pode fazer a entrevista técnica "next week".
