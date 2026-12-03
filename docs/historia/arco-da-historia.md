@@ -9,7 +9,7 @@ Rafa recebe um e-mail de Maya convidando para uma entrevista na Brightloop, uma 
 
 ## Temporada 1: Chegando em Dublin (nível 1, A1)
 Tom aparece atrasado (e com o gato). Rafa conhece o apartamento, o time, o supermercado sem feijão, o banco, o clima maluco e se perde de ônibus.
-**Gancho final:** Maya avisa que Rafa vai ter que viajar a trabalho.
+**Gancho final:** o episódio de Rafa no podcast do Jake faz sucesso, e a parte 2 é sobre a infância dele no Brasil. Só que Rafa não sabe falar no passado.
 
 ## Temporada 2: Fazendo a vida (nível 2, A2)
 Histórias do Brasil, a festa de Priya, o passaporte perdido, o primeiro Natal longe de casa, uma gripe, a viagem e a saudade.
@@ -106,3 +106,8 @@ A definir.
 - N1 M09 L03: 21h20, no ônibus certo. Kasia ao telefone: bar a ~500 m do Town Hall, na rua principal, à direita, do lado de um takeaway chinês. Celular morre. Um rapaz diz que a pé é mais rápido (1 km, 10 min) por causa do trânsito; Rafa desce perto do Grand Canal e anda.
 - N1 M09 L04: 21h35, noite de forró em Rathmines (brasileiros, irlandeses, espanhóis, poloneses amigos da Kasia). Ciarán (do supermercado) está lá, primeira vez; Rafa ensina o passo básico. Ciarán dança até as 2h com uma senhora de Goiânia. Forró em Rathmines é um sábado sim, outro não (próximo: 27/03). O sábado 20/03 fica livre: o primeiro sábado livre de Rafa (gancho para o M10).
 - N1 M09 revisão: Rafa escreve um guia no grupo do time; Priya fixa a mensagem. Jake quer ir ao próximo forró ("I can learn!").
+- N1 M10 L01: sábado, 20 de março, 10h. Primeiro sábado livre de Rafa. Em Recife: ama praia, futebol com amigos e cozinhar para a família aos domingos. Odeia andar na chuva. Gosta de ler, mas em português. Tom ama dormir até tarde e "fazer absolutamente nada". Maya convida o time para escalada à tarde com os filhos.
+- N1 M10 L02: sábado, 15h, academia de escalada num galpão. Leo e Clara escalam todo sábado e muitas vezes às quartas. Sofia quase nunca escala (fica assistindo, brinca com ambulância). Rafa tem medo de altura, mas chega ao topo (6 m). Clara: "Mum says you're always late."
+- N1 M10 L03: sábado, 19h, flat do Jake no centro (pôster do Shrek). Podcast do Jake: "Pixel & Popcorn" (filmes, séries, games). Rafa entra como convidado de emergência. Rafa vê filmes 2x por semana, vai ao cinema 1x por mês, maratona séries todo fim de semana, joga games de futebol de vez em quando com o primo Diego, ouve podcasts todo dia no ônibus. Ouve o podcast do Jake "once in a blue moon", que vira o título do episódio.
+- N1 M10 L04: domingo, 21 de março. Bia no ateliê da faculdade. Rafa conta o sábado "no presente, como num filme", porque não sabe falar no passado. Jake pergunta da Bia todo dia. Fim de semana perfeito de Rafa: lie-in, brunch no café do Tom, escalada ou mercado, forró ou show do The Immersion; domingo em casa ligando para a irmã. Episódio no ar com 300 ouvintes; Jake marca a parte 2 para o sábado seguinte (27/03): "Rafa's life in Brazil", sobre a infância (gancho para o Nível 2: passado).
+- N1 M10 revisão: "Flatmate Quiz" do The Immersion. Tom está sempre atrasado, nunca lava a frigideira e canta às 2h. Clara diz que Rafa é "not bad for an old man".

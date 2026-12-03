@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Fim de semana
 nivel: 1
 modulo: 10
-status: planejado
+status: pronto
 ---
 
 # Módulo 10: Fim de semana
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: What do you like doing?](licao-01-what-do-you-like-doing.md)
+- [Lição 02: We often climb on Saturdays](licao-02-we-often-climb.md)
+- [Lição 03: How often do you watch films?](licao-03-how-often-do-you.md)
+- [Lição 04: My perfect weekend](licao-04-my-perfect-weekend.md)
+- [Revisão do módulo](revisao.md)

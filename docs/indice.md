@@ -110,7 +110,13 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [How far is it?](curso/nivel-1-basico/modulo-09-perdido-na-cidade/licao-03-how-far-is-it.md)
   - 🟢 [Don't look at your feet!](curso/nivel-1-basico/modulo-09-perdido-na-cidade/licao-04-dont-look-at-your-feet.md)
   - 🟢 [Revisão: Perdido na cidade](curso/nivel-1-basico/modulo-09-perdido-na-cidade/revisao.md)
-- ⚪ [Módulo 10: Fim de semana](curso/nivel-1-basico/modulo-10-fim-de-semana/index.md)
+- 🟢 [Módulo 10: Fim de semana](curso/nivel-1-basico/modulo-10-fim-de-semana/index.md)
+  - 🟢 [What do you like doing?](curso/nivel-1-basico/modulo-10-fim-de-semana/licao-01-what-do-you-like-doing.md)
+  - 🟢 [We often climb on Saturdays](curso/nivel-1-basico/modulo-10-fim-de-semana/licao-02-we-often-climb.md)
+  - 🟢 [How often do you watch films?](curso/nivel-1-basico/modulo-10-fim-de-semana/licao-03-how-often-do-you.md)
+  - 🟢 [My perfect weekend](curso/nivel-1-basico/modulo-10-fim-de-semana/licao-04-my-perfect-weekend.md)
+  - 🟢 [Revisão: Fim de semana](curso/nivel-1-basico/modulo-10-fim-de-semana/revisao.md)
+- 👾 [Chefão do nível](curso/nivel-1-basico/chefao.md)
 
 ## [Nível 2: Pré-intermediário (A2)](curso/nivel-2-pre-intermediario/index.md)
 
@@ -181,4 +187,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 80 prontas, 0 em rascunho.
+**Lições:** 85 prontas, 0 em rascunho.
