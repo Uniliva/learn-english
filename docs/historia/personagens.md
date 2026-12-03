@@ -52,6 +52,8 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 - **Siobhán:** atendente da agência do An Post. Lembra de todo mundo e chama todos de *love* (N2 M04).
 - **Garda Brennan:** guarda da Garda station da Pearse Street. Grandão, bigode branco, muito calmo. Tem uma irmã em Cracóvia e ficou amigo da Mrs. Kowalski (N2 M04).
 - **Dr. Walsh:** clínico geral (GP) do Liffey Medical Centre. Magro, óculos, gravata-borboleta, pontualíssimo e seco, com um humor escondido (N2 M07).
+- **Mrs. MacLeod:** dona da Heather House Guesthouse, em Edimburgo. Cabelo branco em coque, cardigã xadrez, chama todo mundo de "love". Calorosa e prática; guarda protetores de ouvido no avental (N2 M09).
+- **Angus MacLeod:** filho da Mrs. MacLeod. Gigante ruivo e calado, carrega malas com uma mão só (N2 M09).
 
 ---
 

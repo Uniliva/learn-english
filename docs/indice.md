@@ -168,7 +168,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [Sorry, I've got plans](curso/nivel-2-pre-intermediario/modulo-08-convites/licao-03-ive-got-plans.md)
   - 🟢 [What would you like to drink?](curso/nivel-2-pre-intermediario/modulo-08-convites/licao-04-what-would-you-like.md)
   - 🟢 [Revisão: Convites](curso/nivel-2-pre-intermediario/modulo-08-convites/revisao.md)
-- ⚪ [Módulo 09: A viagem](curso/nivel-2-pre-intermediario/modulo-09-viagem/index.md)
+- 🟢 [Módulo 09: A viagem](curso/nivel-2-pre-intermediario/modulo-09-viagem/index.md)
+  - 🟢 [Take a photo of us!](curso/nivel-2-pre-intermediario/modulo-09-viagem/licao-01-take-a-photo-of-us.md)
+  - 🟢 [We have a reservation](curso/nivel-2-pre-intermediario/modulo-09-viagem/licao-02-we-have-a-reservation.md)
+  - 🟢 [The bed is too small](curso/nivel-2-pre-intermediario/modulo-09-viagem/licao-03-too-small.md)
+  - 🟢 [I'm afraid there's a problem](curso/nivel-2-pre-intermediario/modulo-09-viagem/licao-04-im-afraid-theres-a-problem.md)
+  - 🟢 [Revisão: A viagem](curso/nivel-2-pre-intermediario/modulo-09-viagem/revisao.md)
 - ⚪ [Módulo 10: Saudade](curso/nivel-2-pre-intermediario/modulo-10-saudade/index.md)
 
 ## [Nível 3: Intermediário (B1)](curso/nivel-3-intermediario/index.md)
@@ -227,4 +232,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 125 prontas, 0 em rascunho.
+**Lições:** 130 prontas, 0 em rascunho.
