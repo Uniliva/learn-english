@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Você já...?
 nivel: 3
 modulo: 01
-status: planejado
+status: pronto
 ---
 
 # Módulo 01: Você já...?
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: Never have I ever...](licao-01-never-have-i-ever.md)
+- [Lição 02: Have you ever been to Rio?](licao-02-have-you-ever.md)
+- [Lição 03: He's gone to Texas](licao-03-been-or-gone.md)
+- [Lição 04: Have you ever...? When did you...?](licao-04-when-did-you.md)
+- [Revisão do módulo](revisao.md)

@@ -30,7 +30,7 @@ Designer americano do Texas, também na Brightloop. Grava um podcast sobre cultu
 **Papel:** inglês americano informal, referências de séries, música e internet.
 
 ## Mrs. Kowalski
-Halina Kowalski. Dona do apartamento, polonesa que mora em Dublin há 40 anos, no térreo do prédio. Formal, rigorosa, coração mole.
+Halina Kowalski. Dona do apartamento, polonesa que mora em Dublin há 40 anos, no térreo do prédio. Viúva de Michael, marinheiro irlandês que ela conheceu no Rio em 1979, numa turnê do seu grupo de dança folclórica de Cracóvia (N3 M01). Formal, rigorosa, coração mole.
 **Papel:** inglês formal, burocracia, mostrar que inglês com sotaque também é inglês.
 
 ## Biscuit
