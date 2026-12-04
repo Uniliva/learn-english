@@ -70,3 +70,22 @@ Look it up.;Pesquisa.;n3 m03 l04
 I'm looking forward to seeing you. (não "to see");Estou ansioso para te ver.;n3 m03 l04 erro-classico
 Look out!;Cuidado!;n3 m03 l04
 I'm coming over.;Estou indo aí.;n3 m03 l04
+If we deploy now, something will break.;Se fizermos deploy agora, algo vai quebrar.;n3 m04 l01
+If it rains, I'll stay home. (não "If it will rain");Se chover, fico em casa.;n3 m04 l01 erro-classico
+If something goes wrong, we'll roll back.;Se algo der errado, a gente volta a versão.;n3 m04 l01
+I told you so.;Eu avisei.;n3 m04 l01
+Noted.;Anotado.;n3 m04 l01
+Unless we fix it, nobody can pay.;A não ser que a gente conserte, ninguém consegue pagar.;n3 m04 l02
+Unless it's urgent, don't call me. (não "unless it isn't");A não ser que seja urgente, não me liga.;n3 m04 l02 erro-classico
+What's the impact?;Qual é o impacto?;n3 m04 l02
+Who's on it? / I'm on it.;Quem está cuidando disso? / Deixa comigo.;n3 m04 l02
+As soon as I arrive, I'll call you. (não "I will arrive");Assim que eu chegar, te ligo.;n3 m04 l03 erro-classico
+Nobody leaves until it's zero.;Ninguém sai até chegar a zero.;n3 m04 l03
+When I get home, I'll call you. (when = com certeza);Quando eu chegar em casa, te ligo.;n3 m04 l03
+We're back up and running.;Voltamos a funcionar.;n3 m04 l03
+We'll find out.;A gente descobre.;n3 m04 l03
+I don't know, but I'll find out.;Não sei, mas vou descobrir.;n3 m04 l04
+Let me check and get back to you. (não "I will verify");Vou verificar e te retorno.;n3 m04 l04 erro-classico
+root cause;causa raiz;n3 m04 l04
+It was my mistake.;O erro foi meu.;n3 m04 l04
+My door is open.;Minha porta está aberta.;n3 m04 l04

@@ -202,7 +202,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [I can't put up with this mess](curso/nivel-3-intermediario/modulo-03-phrasal-verbs-1/licao-03-put-up-with.md)
   - 🟢 [Can you look after Biscuit?](curso/nivel-3-intermediario/modulo-03-phrasal-verbs-1/licao-04-look-after-biscuit.md)
   - 🟢 [Revisão: Phrasal verbs essenciais](curso/nivel-3-intermediario/modulo-03-phrasal-verbs-1/revisao.md)
-- ⚪ [Módulo 04: Bug em produção](curso/nivel-3-intermediario/modulo-04-bug-em-producao/index.md)
+- 🟢 [Módulo 04: Bug em produção](curso/nivel-3-intermediario/modulo-04-bug-em-producao/index.md)
+  - 🟢 [If we deploy now, something will break](curso/nivel-3-intermediario/modulo-04-bug-em-producao/licao-01-if-we-deploy-now.md)
+  - 🟢 [Unless we fix it, nobody can pay](curso/nivel-3-intermediario/modulo-04-bug-em-producao/licao-02-unless-we-fix-it.md)
+  - 🟢 [As soon as it's green, we'll go](curso/nivel-3-intermediario/modulo-04-bug-em-producao/licao-03-as-soon-as.md)
+  - 🟢 [If it happens again, we'll know](curso/nivel-3-intermediario/modulo-04-bug-em-producao/licao-04-if-it-happens-again.md)
+  - 🟢 [Revisão: Bug em produção](curso/nivel-3-intermediario/modulo-04-bug-em-producao/revisao.md)
 - ⚪ [Módulo 05: E se...?](curso/nivel-3-intermediario/modulo-05-e-se/index.md)
 - ⚪ [Módulo 06: Gosto de fazer, quero fazer](curso/nivel-3-intermediario/modulo-06-gosto-de-fazer/index.md)
 - ⚪ [Módulo 07: A pessoa que...](curso/nivel-3-intermediario/modulo-07-a-pessoa-que/index.md)
@@ -253,4 +258,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 150 prontas, 0 em rascunho.
+**Lições:** 155 prontas, 0 em rascunho.
