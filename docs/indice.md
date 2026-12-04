@@ -196,7 +196,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [I lived there for two years](curso/nivel-3-intermediario/modulo-02-desde-quando/licao-03-i-lived-there-for-two-years.md)
   - 🟢 [I've just signed!](curso/nivel-3-intermediario/modulo-02-desde-quando/licao-04-ive-just-signed.md)
   - 🟢 [Revisão: Desde quando?](curso/nivel-3-intermediario/modulo-02-desde-quando/revisao.md)
-- ⚪ [Módulo 03: Phrasal verbs essenciais](curso/nivel-3-intermediario/modulo-03-phrasal-verbs-1/index.md)
+- 🟢 [Módulo 03: Phrasal verbs essenciais](curso/nivel-3-intermediario/modulo-03-phrasal-verbs-1/index.md)
+  - 🟢 [Get up! Lesson one.](curso/nivel-3-intermediario/modulo-03-phrasal-verbs-1/licao-01-get-up.md)
+  - 🟢 [He takes after his dad](curso/nivel-3-intermediario/modulo-03-phrasal-verbs-1/licao-02-take-after.md)
+  - 🟢 [I can't put up with this mess](curso/nivel-3-intermediario/modulo-03-phrasal-verbs-1/licao-03-put-up-with.md)
+  - 🟢 [Can you look after Biscuit?](curso/nivel-3-intermediario/modulo-03-phrasal-verbs-1/licao-04-look-after-biscuit.md)
+  - 🟢 [Revisão: Phrasal verbs essenciais](curso/nivel-3-intermediario/modulo-03-phrasal-verbs-1/revisao.md)
 - ⚪ [Módulo 04: Bug em produção](curso/nivel-3-intermediario/modulo-04-bug-em-producao/index.md)
 - ⚪ [Módulo 05: E se...?](curso/nivel-3-intermediario/modulo-05-e-se/index.md)
 - ⚪ [Módulo 06: Gosto de fazer, quero fazer](curso/nivel-3-intermediario/modulo-06-gosto-de-fazer/index.md)
@@ -248,4 +253,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 145 prontas, 0 em rascunho.
+**Lições:** 150 prontas, 0 em rascunho.

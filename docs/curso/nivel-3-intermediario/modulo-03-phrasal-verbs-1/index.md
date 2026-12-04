@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Phrasal verbs essenciais
 nivel: 3
 modulo: 03
-status: planejado
+status: pronto
 ---
 
 # Módulo 03: Phrasal verbs essenciais
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: Get up! Lesson one.](licao-01-get-up.md)
+- [Lição 02: He takes after his dad](licao-02-take-after.md)
+- [Lição 03: I can't put up with this mess](licao-03-put-up-with.md)
+- [Lição 04: Can you look after Biscuit?](licao-04-look-after-biscuit.md)
+- [Revisão do módulo](revisao.md)
