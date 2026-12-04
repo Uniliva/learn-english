@@ -214,7 +214,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [I wish you were here](curso/nivel-3-intermediario/modulo-05-e-se/licao-03-i-wish-you-were-here.md)
   - 🟢 [If I go... If I went...](curso/nivel-3-intermediario/modulo-05-e-se/licao-04-if-i-go-if-i-went.md)
   - 🟢 [Revisão: E se...?](curso/nivel-3-intermediario/modulo-05-e-se/revisao.md)
-- ⚪ [Módulo 06: Gosto de fazer, quero fazer](curso/nivel-3-intermediario/modulo-06-gosto-de-fazer/index.md)
+- 🟢 [Módulo 06: Gosto de fazer, quero fazer](curso/nivel-3-intermediario/modulo-06-gosto-de-fazer/index.md)
+  - 🟢 [I don't mind being cold](curso/nivel-3-intermediario/modulo-06-gosto-de-fazer/licao-01-i-enjoy-swimming.md)
+  - 🟢 [I just want to stand up!](curso/nivel-3-intermediario/modulo-06-gosto-de-fazer/licao-02-i-want-to-stand-up.md)
+  - 🟢 [Stop checking your phone!](curso/nivel-3-intermediario/modulo-06-gosto-de-fazer/licao-03-stop-to-or-stop-ing.md)
+  - 🟢 [I've decided to start...](curso/nivel-3-intermediario/modulo-06-gosto-de-fazer/licao-04-ive-decided-to-start.md)
+  - 🟢 [Revisão: Gosto de fazer, quero fazer](curso/nivel-3-intermediario/modulo-06-gosto-de-fazer/revisao.md)
 - ⚪ [Módulo 07: A pessoa que...](curso/nivel-3-intermediario/modulo-07-a-pessoa-que/index.md)
 - ⚪ [Módulo 08: Deve ser...](curso/nivel-3-intermediario/modulo-08-deve-ser/index.md)
 - ⚪ [Módulo 09: Choque cultural](curso/nivel-3-intermediario/modulo-09-choque-cultural/index.md)
@@ -263,4 +268,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 160 prontas, 0 em rascunho.
+**Lições:** 165 prontas, 0 em rascunho.
