@@ -190,7 +190,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [He's gone to Texas](curso/nivel-3-intermediario/modulo-01-voce-ja/licao-03-been-or-gone.md)
   - 🟢 [Have you ever...? When did you...?](curso/nivel-3-intermediario/modulo-01-voce-ja/licao-04-when-did-you.md)
   - 🟢 [Revisão: Você já...?](curso/nivel-3-intermediario/modulo-01-voce-ja/revisao.md)
-- ⚪ [Módulo 02: Desde quando?](curso/nivel-3-intermediario/modulo-02-desde-quando/index.md)
+- 🟢 [Módulo 02: Desde quando?](curso/nivel-3-intermediario/modulo-02-desde-quando/index.md)
+  - 🟢 [How long have you worked here?](curso/nivel-3-intermediario/modulo-02-desde-quando/licao-01-how-long-have-you-worked-here.md)
+  - 🟢 [Have you decided yet?](curso/nivel-3-intermediario/modulo-02-desde-quando/licao-02-have-you-decided-yet.md)
+  - 🟢 [I lived there for two years](curso/nivel-3-intermediario/modulo-02-desde-quando/licao-03-i-lived-there-for-two-years.md)
+  - 🟢 [I've just signed!](curso/nivel-3-intermediario/modulo-02-desde-quando/licao-04-ive-just-signed.md)
+  - 🟢 [Revisão: Desde quando?](curso/nivel-3-intermediario/modulo-02-desde-quando/revisao.md)
 - ⚪ [Módulo 03: Phrasal verbs essenciais](curso/nivel-3-intermediario/modulo-03-phrasal-verbs-1/index.md)
 - ⚪ [Módulo 04: Bug em produção](curso/nivel-3-intermediario/modulo-04-bug-em-producao/index.md)
 - ⚪ [Módulo 05: E se...?](curso/nivel-3-intermediario/modulo-05-e-se/index.md)
@@ -243,4 +248,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 140 prontas, 0 em rascunho.
+**Lições:** 145 prontas, 0 em rascunho.

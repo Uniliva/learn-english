@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Desde quando?
 nivel: 3
 modulo: 02
-status: planejado
+status: pronto
 ---
 
 # Módulo 02: Desde quando?
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: How long have you worked here?](licao-01-how-long-have-you-worked-here.md)
+- [Lição 02: Have you decided yet?](licao-02-have-you-decided-yet.md)
+- [Lição 03: I lived there for two years](licao-03-i-lived-there-for-two-years.md)
+- [Lição 04: I've just signed!](licao-04-ive-just-signed.md)
+- [Revisão do módulo](revisao.md)
