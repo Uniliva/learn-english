@@ -226,7 +226,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [Ronan, who sits next to the kitchen](curso/nivel-3-intermediario/modulo-07-a-pessoa-que/licao-03-ronan-who-sits-by-the-kitchen.md)
   - 🟢 [It's a kind of cake that...](curso/nivel-3-intermediario/modulo-07-a-pessoa-que/licao-04-its-a-kind-of-cake-that.md)
   - 🟢 [Revisão: A pessoa que...](curso/nivel-3-intermediario/modulo-07-a-pessoa-que/revisao.md)
-- ⚪ [Módulo 08: Deve ser...](curso/nivel-3-intermediario/modulo-08-deve-ser/index.md)
+- 🟢 [Módulo 08: Deve ser...](curso/nivel-3-intermediario/modulo-08-deve-ser/index.md)
+  - 🟢 [She must be inside](curso/nivel-3-intermediario/modulo-08-deve-ser/licao-01-she-must-be-inside.md)
+  - 🟢 [He might be a doctor](curso/nivel-3-intermediario/modulo-08-deve-ser/licao-02-he-might-be-a-doctor.md)
+  - 🟢 [She must have left in a hurry](curso/nivel-3-intermediario/modulo-08-deve-ser/licao-03-she-must-have-left-in-a-hurry.md)
+  - 🟢 [She looks as if she's twenty](curso/nivel-3-intermediario/modulo-08-deve-ser/licao-04-she-looks-as-if.md)
+  - 🟢 [Revisão: Deve ser...](curso/nivel-3-intermediario/modulo-08-deve-ser/revisao.md)
 - ⚪ [Módulo 09: Choque cultural](curso/nivel-3-intermediario/modulo-09-choque-cultural/index.md)
 - ⚪ [Módulo 10: Primeiro date](curso/nivel-3-intermediario/modulo-10-primeiro-date/index.md)
 - ⚪ [Módulo 11: Reuniões](curso/nivel-3-intermediario/modulo-11-reunioes/index.md)
@@ -273,4 +278,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 170 prontas, 0 em rascunho.
+**Lições:** 175 prontas, 0 em rascunho.

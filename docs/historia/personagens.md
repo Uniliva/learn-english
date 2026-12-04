@@ -50,7 +50,7 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 - **Ger:** funcionário do posto perto de Athlone que guardou o case do Tom (N2 M03).
 - **Declan:** dono do pub de Galway onde Tom pulou do palco (N2 M03).
 - **Siobhán:** atendente da agência do An Post. Lembra de todo mundo e chama todos de *love* (N2 M04).
-- **Garda Brennan:** guarda da Garda station da Pearse Street. Grandão, bigode branco, muito calmo. Tem uma irmã em Cracóvia e ficou amigo da Mrs. Kowalski (N2 M04).
+- **Garda Brennan:** Seamus Brennan, guarda da Garda station da Pearse Street. Grandão, bigode branco, muito calmo. Tem uma irmã em Cracóvia e ficou amigo da Mrs. Kowalski (N2 M04). Levou Halina a um tea dance no Shelbourne; diz "I'm grand" e pede desculpas por tudo (N3 M08).
 - **Dr. Walsh:** clínico geral (GP) do Liffey Medical Centre. Magro, óculos, gravata-borboleta, pontualíssimo e seco, com um humor escondido (N2 M07).
 - **Mrs. MacLeod:** dona da Heather House Guesthouse, em Edimburgo. Cabelo branco em coque, cardigã xadrez, chama todo mundo de "love". Calorosa e prática; guarda protetores de ouvido no avental (N2 M09).
 - **Angus MacLeod:** filho da Mrs. MacLeod. Gigante ruivo e calado, carrega malas com uma mão só (N2 M09).
@@ -64,6 +64,8 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 - **Owen:** de Finanças na Brightloop. Cardigã e óculos; usa a mesma caneca há dez anos como lancheira (sanduíche de cheddar com picles). Não come bolo. Testemunha-chave do caso do bolo (N3 M07).
 - **Siobhan:** de Vendas, senta na frente do Ronan (N3 M07).
 - **Margaret Doyle:** presidente do conselho (chair of the board) da Brightloop, mora em Londres. Não costuma comer sobremesa e comeu três fatias do bolo de rolo. Quer conhecer o Rafa (N3 M07).
+- **Mr. Doherty:** Frank Doherty, vizinho do último andar, uns 80 anos, viúvo, suspensórios. Vê tudo da janela. Guarda a chave reserva da Mrs. Kowalski na lata de biscoitos (N3 M08).
+- **Dessie:** dançarino do tea dance do Shelbourne, com ciúmes do Garda Brennan (N3 M08).
 
 ---
 
