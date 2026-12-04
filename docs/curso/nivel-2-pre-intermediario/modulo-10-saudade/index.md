@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Saudade
 nivel: 2
 modulo: 10
-status: planejado
+status: pronto
 ---
 
 # Módulo 10: Saudade
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: I feel a bit homesick](licao-01-i-feel-homesick.md)
+- [Lição 02: When I was a kid...](licao-02-when-i-was-a-kid.md)
+- [Lição 03: We're recording on Saturday](licao-03-were-recording-on-saturday.md)
+- [Lição 04: It's a feeling that you have when...](licao-04-its-a-feeling-that.md)
+- [Revisão do módulo](revisao.md)

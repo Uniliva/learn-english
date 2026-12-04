@@ -174,7 +174,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [The bed is too small](curso/nivel-2-pre-intermediario/modulo-09-viagem/licao-03-too-small.md)
   - 🟢 [I'm afraid there's a problem](curso/nivel-2-pre-intermediario/modulo-09-viagem/licao-04-im-afraid-theres-a-problem.md)
   - 🟢 [Revisão: A viagem](curso/nivel-2-pre-intermediario/modulo-09-viagem/revisao.md)
-- ⚪ [Módulo 10: Saudade](curso/nivel-2-pre-intermediario/modulo-10-saudade/index.md)
+- 🟢 [Módulo 10: Saudade](curso/nivel-2-pre-intermediario/modulo-10-saudade/index.md)
+  - 🟢 [I feel a bit homesick](curso/nivel-2-pre-intermediario/modulo-10-saudade/licao-01-i-feel-homesick.md)
+  - 🟢 [When I was a kid...](curso/nivel-2-pre-intermediario/modulo-10-saudade/licao-02-when-i-was-a-kid.md)
+  - 🟢 [We're recording on Saturday](curso/nivel-2-pre-intermediario/modulo-10-saudade/licao-03-were-recording-on-saturday.md)
+  - 🟢 [It's a feeling that you have when...](curso/nivel-2-pre-intermediario/modulo-10-saudade/licao-04-its-a-feeling-that.md)
+  - 🟢 [Revisão: Saudade](curso/nivel-2-pre-intermediario/modulo-10-saudade/revisao.md)
 
 ## [Nível 3: Intermediário (B1)](curso/nivel-3-intermediario/index.md)
 
@@ -232,4 +237,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 130 prontas, 0 em rascunho.
+**Lições:** 135 prontas, 0 em rascunho.
