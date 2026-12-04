@@ -180,6 +180,7 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [We're recording on Saturday](curso/nivel-2-pre-intermediario/modulo-10-saudade/licao-03-were-recording-on-saturday.md)
   - 🟢 [It's a feeling that you have when...](curso/nivel-2-pre-intermediario/modulo-10-saudade/licao-04-its-a-feeling-that.md)
   - 🟢 [Revisão: Saudade](curso/nivel-2-pre-intermediario/modulo-10-saudade/revisao.md)
+- 👾 [Chefão do nível](curso/nivel-2-pre-intermediario/chefao.md)
 
 ## [Nível 3: Intermediário (B1)](curso/nivel-3-intermediario/index.md)
 
