@@ -3,7 +3,7 @@ tipo: modulo
 titulo: A pessoa que...
 nivel: 3
 modulo: 07
-status: planejado
+status: pronto
 ---
 
 # Módulo 07: A pessoa que...
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: The person who ate my cake](licao-01-the-person-who-ate-my-cake.md)
+- [Lição 02: The man whose mug was in the sink](licao-02-the-kitchen-where.md)
+- [Lição 03: Ronan, who sits next to the kitchen](licao-03-ronan-who-sits-by-the-kitchen.md)
+- [Lição 04: It's a kind of cake that...](licao-04-its-a-kind-of-cake-that.md)
+- [Revisão do módulo](revisao.md)

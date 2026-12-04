@@ -220,7 +220,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [Stop checking your phone!](curso/nivel-3-intermediario/modulo-06-gosto-de-fazer/licao-03-stop-to-or-stop-ing.md)
   - 🟢 [I've decided to start...](curso/nivel-3-intermediario/modulo-06-gosto-de-fazer/licao-04-ive-decided-to-start.md)
   - 🟢 [Revisão: Gosto de fazer, quero fazer](curso/nivel-3-intermediario/modulo-06-gosto-de-fazer/revisao.md)
-- ⚪ [Módulo 07: A pessoa que...](curso/nivel-3-intermediario/modulo-07-a-pessoa-que/index.md)
+- 🟢 [Módulo 07: A pessoa que...](curso/nivel-3-intermediario/modulo-07-a-pessoa-que/index.md)
+  - 🟢 [The person who ate my cake](curso/nivel-3-intermediario/modulo-07-a-pessoa-que/licao-01-the-person-who-ate-my-cake.md)
+  - 🟢 [The man whose mug was in the sink](curso/nivel-3-intermediario/modulo-07-a-pessoa-que/licao-02-the-kitchen-where.md)
+  - 🟢 [Ronan, who sits next to the kitchen](curso/nivel-3-intermediario/modulo-07-a-pessoa-que/licao-03-ronan-who-sits-by-the-kitchen.md)
+  - 🟢 [It's a kind of cake that...](curso/nivel-3-intermediario/modulo-07-a-pessoa-que/licao-04-its-a-kind-of-cake-that.md)
+  - 🟢 [Revisão: A pessoa que...](curso/nivel-3-intermediario/modulo-07-a-pessoa-que/revisao.md)
 - ⚪ [Módulo 08: Deve ser...](curso/nivel-3-intermediario/modulo-08-deve-ser/index.md)
 - ⚪ [Módulo 09: Choque cultural](curso/nivel-3-intermediario/modulo-09-choque-cultural/index.md)
 - ⚪ [Módulo 10: Primeiro date](curso/nivel-3-intermediario/modulo-10-primeiro-date/index.md)
@@ -268,4 +273,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 165 prontas, 0 em rascunho.
+**Lições:** 170 prontas, 0 em rascunho.

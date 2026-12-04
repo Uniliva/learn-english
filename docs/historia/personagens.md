@@ -60,6 +60,11 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 - **Liam:** 25 anos, neto da Nora de Cork. Instrutor de surfe em Bundoran no verão irlandês e em Boa Viagem, Recife, no inverno. Loiro, bronzeado demais para a Irlanda (N0 M07, N3 M06).
 - **Saoirse:** (pronuncia "sír-xa") de Galway, enfermeira, plantões de 12 horas. Cabelo escuro cacheado, ri de tudo, odeia frio e mesmo assim surfa. Conheceu Rafa na primeira aula de surfe em Bundoran (N3 M06).
 
+- **Ronan:** de Vendas na Brightloop. Mesa ao lado da cozinha, formiga, tem uma gaveta só de biscoitos. Pergunta sobre reembolsos em todo all-hands (N3 M04, M07).
+- **Owen:** de Finanças na Brightloop. Cardigã e óculos; usa a mesma caneca há dez anos como lancheira (sanduíche de cheddar com picles). Não come bolo. Testemunha-chave do caso do bolo (N3 M07).
+- **Siobhan:** de Vendas, senta na frente do Ronan (N3 M07).
+- **Margaret Doyle:** presidente do conselho (chair of the board) da Brightloop, mora em Londres. Não costuma comer sobremesa e comeu três fatias do bolo de rolo. Quer conhecer o Rafa (N3 M07).
+
 ---
 
 ## Regras para escrever cenas
