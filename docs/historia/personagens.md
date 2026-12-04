@@ -54,6 +54,8 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 - **Dr. Walsh:** clínico geral (GP) do Liffey Medical Centre. Magro, óculos, gravata-borboleta, pontualíssimo e seco, com um humor escondido (N2 M07).
 - **Mrs. MacLeod:** dona da Heather House Guesthouse, em Edimburgo. Cabelo branco em coque, cardigã xadrez, chama todo mundo de "love". Calorosa e prática; guarda protetores de ouvido no avental (N2 M09).
 - **Angus MacLeod:** filho da Mrs. MacLeod. Gigante ruivo e calado, carrega malas com uma mão só (N2 M09).
+- **Família Byrne (família do Tom), em Cabra:** a mãe Bernadette ("Bernie"), que chama Tom de "Thomas" e resolve tudo em 10 minutos; o pai Paddy ("Da"), que fala pouco, ri muito e fez aulas de dança para o casamento do filho; a avó "Nan", 91 anos, que tem certeza de tudo; o irmão mais novo Seán, que puxou ao pai, casado com Aoife desde 26 de junho, num castelo em Wicklow (N1 M07, N3 M03).
+- **Michael:** marinheiro irlandês, marido falecido da Mrs. Kowalski. Conheceu Halina no Rio em 1979 e escreveu para ela todo mês por sete anos. Morreu há 11 anos; a poltrona dele agora é do Biscuit aos sábados (N3 M01, N3 M03).
 
 ---
 
