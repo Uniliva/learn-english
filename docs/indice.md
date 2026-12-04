@@ -208,7 +208,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [As soon as it's green, we'll go](curso/nivel-3-intermediario/modulo-04-bug-em-producao/licao-03-as-soon-as.md)
   - 🟢 [If it happens again, we'll know](curso/nivel-3-intermediario/modulo-04-bug-em-producao/licao-04-if-it-happens-again.md)
   - 🟢 [Revisão: Bug em produção](curso/nivel-3-intermediario/modulo-04-bug-em-producao/revisao.md)
-- ⚪ [Módulo 05: E se...?](curso/nivel-3-intermediario/modulo-05-e-se/index.md)
+- 🟢 [Módulo 05: E se...?](curso/nivel-3-intermediario/modulo-05-e-se/index.md)
+  - 🟢 [If I lived in Recife...](curso/nivel-3-intermediario/modulo-05-e-se/licao-01-if-i-lived-in-recife.md)
+  - 🟢 [If I were you, I'd...](curso/nivel-3-intermediario/modulo-05-e-se/licao-02-if-i-were-you.md)
+  - 🟢 [I wish you were here](curso/nivel-3-intermediario/modulo-05-e-se/licao-03-i-wish-you-were-here.md)
+  - 🟢 [If I go... If I went...](curso/nivel-3-intermediario/modulo-05-e-se/licao-04-if-i-go-if-i-went.md)
+  - 🟢 [Revisão: E se...?](curso/nivel-3-intermediario/modulo-05-e-se/revisao.md)
 - ⚪ [Módulo 06: Gosto de fazer, quero fazer](curso/nivel-3-intermediario/modulo-06-gosto-de-fazer/index.md)
 - ⚪ [Módulo 07: A pessoa que...](curso/nivel-3-intermediario/modulo-07-a-pessoa-que/index.md)
 - ⚪ [Módulo 08: Deve ser...](curso/nivel-3-intermediario/modulo-08-deve-ser/index.md)
@@ -258,4 +263,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 155 prontas, 0 em rascunho.
+**Lições:** 160 prontas, 0 em rascunho.
