@@ -335,7 +335,9 @@ html:not(:has(.theme-doc-sidebar-container, .theme-doc-toc-desktop)) .botao-leit
   html[data-foco] .col:has(> .theme-doc-toc-desktop) { display: none !important; }
   html[data-foco] main[class*='docMainContainer'] { max-width: 100% !important; }
   html[data-foco] [class*='docItemCol'] { max-width: 100% !important; }
-  html[data-foco] main[class*='docMainContainer'] > .container { max-width: calc(68ch + 6rem); margin: 0 auto; }
+  /* o conteúdo ocupa 80% da largura da tela, e o texto acompanha */
+  html[data-foco] main[class*='docMainContainer'] > .container { width: 80%; max-width: none; margin: 0 auto; }
+  html[data-foco] .markdown { max-width: none; }
 }
 
 /* foco visível no teclado */
