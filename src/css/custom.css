@@ -85,6 +85,38 @@ html[data-theme='dark'] {
   --docusaurus-highlighted-code-line-bg: rgb(94 196 166 / 14%);
 }
 
+/* tema sépia: papel amarelado para leituras longas (só vale por cima do modo claro) */
+html[data-theme='light'][data-sepia] {
+  --tinta: #3b2f22;
+  --tinta-suave: #6b5944;
+  --papel: #f5ecd7;
+  --papel-2: #ece0c3;
+  --linha: #dccdaa;
+
+  --ifm-color-primary: #155445;
+  --ifm-color-primary-dark: #134c3e;
+  --ifm-color-primary-darker: #12473b;
+  --ifm-color-primary-darkest: #0e3b31;
+  --ifm-color-primary-light: #175c4c;
+  --ifm-color-primary-lighter: #186150;
+  --ifm-color-primary-lightest: #1c6f5c;
+
+  --porta-0: #a8740a;
+  --porta-6: #5a5148;
+
+  --ifm-background-color: var(--papel);
+  --ifm-background-surface-color: var(--papel);
+  --ifm-navbar-background-color: var(--papel);
+  --ifm-font-color-base: var(--tinta);
+  --ifm-code-background: #ebdfc2;
+  --ifm-menu-color-background-active: rgb(59 47 34 / 8%);
+  --ifm-menu-color-background-hover: rgb(59 47 34 / 6%);
+  --ifm-hover-overlay: rgb(59 47 34 / 6%);
+  --ifm-footer-background-color: #2b2219;
+  --docusaurus-highlighted-code-line-bg: rgb(59 47 34 / 10%);
+}
+html[data-theme='light'][data-sepia] .prism-code { background-color: #efe5cd !important; }
+
 .nivel-0 { --nivel: var(--porta-0); }
 .nivel-1 { --nivel: var(--porta-1); }
 .nivel-2 { --nivel: var(--porta-2); }
@@ -271,6 +303,42 @@ a.menu__link[href*='/nivel-5-']:not([href*='/modulo-'])::before { background: va
 .markdown details[open] > summary { background: var(--ifm-color-primary); border-color: var(--ifm-color-primary); color: var(--papel); }
 .markdown details > div { padding: 0.5rem 0 0 0.2rem; border: 0 !important; margin: 0 !important; }
 .markdown details > div > div { border: 0 !important; padding: 0 !important; }
+
+/* ---------- botões de leitura (sépia e modo foco) ---------- */
+
+.botoes-leitura { display: flex; align-items: center; gap: 0.15rem; }
+.botao-leitura {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ifm-navbar-link-color);
+  cursor: pointer;
+  transition: background var(--ifm-transition-fast);
+}
+.botao-leitura:hover { background: var(--ifm-color-emphasis-200); }
+.botao-leitura--ativo { color: var(--ifm-color-primary); background: var(--ifm-color-emphasis-200); }
+/* no celular a barra lateral e o índice já ficam escondidos, então o botão de foco some */
+@media (max-width: 996px) { .botao-leitura--foco { display: none; } }
+/* o modo foco só faz sentido nas páginas do curso, que têm barra lateral ou índice */
+html:not(:has(.theme-doc-sidebar-container, .theme-doc-toc-desktop)) .botao-leitura--foco { display: none; }
+
+/* modo foco: esconde a barra lateral e o índice, e centraliza o texto */
+@media (min-width: 997px) {
+  html[data-foco] .theme-doc-sidebar-container,
+  html[data-foco] .col:has(> .theme-doc-toc-desktop) { display: none !important; }
+  html[data-foco] main[class*='docMainContainer'] { max-width: 100% !important; }
+  html[data-foco] [class*='docItemCol'] { max-width: 100% !important; }
+  /* o conteúdo ocupa 80% da largura da tela, e o texto acompanha */
+  html[data-foco] main[class*='docMainContainer'] > .container { width: 80%; max-width: none; margin: 0 auto; }
+  html[data-foco] .markdown { max-width: none; }
+}
 
 /* foco visível no teclado */
 a:focus-visible, summary:focus-visible, button:focus-visible {

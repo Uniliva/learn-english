@@ -24,6 +24,13 @@ const config = {
   headTags: [
     {tagName: 'link', attributes: {rel: 'preconnect', href: 'https://fonts.googleapis.com'}},
     {tagName: 'link', attributes: {rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: 'anonymous'}},
+    // aplica o tema sépia e o modo foco salvos antes da página aparecer (evita piscar)
+    {
+      tagName: 'script',
+      attributes: {},
+      innerHTML:
+        "try{var d=document.documentElement;if(localStorage.getItem('leitura-sepia')==='1')d.setAttribute('data-sepia','');if(localStorage.getItem('leitura-foco')==='1')d.setAttribute('data-foco','')}catch(e){}",
+    },
   ],
   stylesheets: [
     'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&display=swap',
@@ -60,6 +67,7 @@ const config = {
           {type: 'docSidebar', sidebarId: 'curso', position: 'left', label: 'Curso'},
           {type: 'docSidebar', sidebarId: 'trilhas', position: 'left', label: 'Trilhas extras'},
           {type: 'docSidebar', sidebarId: 'referencia', position: 'left', label: 'Referência'},
+          {type: 'custom-leitura', position: 'right'},
           {href: 'https://github.com/Uniliva/learn-english', label: 'GitHub', position: 'right'},
         ],
       },
