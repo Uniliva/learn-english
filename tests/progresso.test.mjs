@@ -2,8 +2,8 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  compararIds, concluir, desmarcar, ehIdValido, idDoFrontmatter, MAX_LICOES,
-  normalizar, proximoId, registrarVisita, totalConcluido, unir, vazio,
+  compararIds, concluir, desmarcar, ehIdValido, idDoFrontmatter, iguais, MAX_LICOES,
+  mesclar, normalizar, proximoId, registrarVisita, totalConcluido, unir, vazio,
 } from '../src/progresso/nucleo.mjs';
 
 const T1 = new Date('2026-12-09T10:00:00.000Z');
@@ -91,4 +91,31 @@ test('proximoId: para onde "Continuar" leva', () => {
   assert.equal(totalConcluido(ids, e), 4);
   e = registrarVisita(e, 'n9-chefao', T2);
   assert.equal(proximoId(ids, desmarcar(e, l3)), l3, 'última aberta fora da lista é ignorada');
+});
+
+test('mesclar: primeiro login (sem base) é a união simples', () => {
+  const local = {v: 1, licoes: {'n0-m01-l01': T2.toISOString()}, ultima: {id: 'n0-m01-l01', em: T2.toISOString()}};
+  const conta = {v: 1, licoes: {'n0-m01-l01': T1.toISOString(), 'n0-m01-l02': T1.toISOString()}, ultima: null};
+  assert.deepEqual(mesclar(local, conta), unir(local, conta));
+  assert.deepEqual(mesclar(local, null), normalizar(local));
+});
+
+test('mesclar: desmarcar aqui ou em outro aparelho vale; concluir em qualquer lado também', () => {
+  const t = T1.toISOString();
+  const base = ['n0-m01-l01', 'n0-m01-l02'];
+  // aqui: desmarquei l01 e concluí l03; na conta: outro aparelho desmarcou l02 e concluiu l04
+  const local = {v: 1, licoes: {'n0-m01-l02': t, 'n0-m01-l03': t}, ultima: null};
+  const conta = {v: 1, licoes: {'n0-m01-l01': t, 'n0-m01-l04': t}, ultima: null};
+  assert.deepEqual(Object.keys(mesclar(local, conta, base).licoes).sort(), ['n0-m01-l03', 'n0-m01-l04']);
+  // sem mudanças dos dois lados, nada muda
+  const igual = {v: 1, licoes: {'n0-m01-l01': t, 'n0-m01-l02': t}, ultima: null};
+  assert.deepEqual(mesclar(igual, igual, base).licoes, igual.licoes);
+});
+
+test('iguais compara lições e última visita', () => {
+  const a = concluir(vazio(), 'n0-m01-l01', T1);
+  assert.ok(iguais(a, {...a}));
+  assert.ok(!iguais(a, vazio()));
+  assert.ok(!iguais(a, registrarVisita(a, 'n0-m01-l01', T2)));
+  assert.ok(!iguais(a, concluir(vazio(), 'n0-m01-l01', T2)));
 });

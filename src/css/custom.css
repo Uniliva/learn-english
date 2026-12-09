@@ -377,3 +377,44 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
 
 /* progresso: contagem embaixo do botão "Continuar" na home */
 .continuar-estudo__contagem { order: 1; flex-basis: 100%; margin: 0; font-size: 0.9rem; color: var(--ifm-color-emphasis-700); }
+
+/* conta (login opcional com Google) no navbar */
+.conta { position: relative; display: flex; align-items: center; margin-left: 0.25rem; }
+.conta--carregando { width: 34px; height: 34px; }
+.conta__entrar {
+  display: inline-flex; align-items: center; gap: 0.45rem;
+  padding: 0.35rem 0.8rem; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--ifm-color-emphasis-300); background: transparent;
+  color: var(--ifm-navbar-link-color); font: inherit; font-weight: 600;
+}
+.conta__entrar:hover { background: var(--ifm-color-emphasis-200); }
+.conta__avatar {
+  position: relative; width: 34px; height: 34px; border-radius: 50%; cursor: pointer;
+  border: none; background: var(--ifm-color-primary); color: var(--ifm-color-white);
+  font: inherit; font-weight: 700;
+}
+.conta__sinal {
+  position: absolute; right: -1px; bottom: -1px; width: 11px; height: 11px; border-radius: 50%;
+  border: 2px solid var(--ifm-navbar-background-color); background: var(--ifm-color-warning);
+}
+.conta__sinal--erro, .conta__sinal--limite { background: var(--ifm-color-danger); }
+.conta__menu {
+  position: absolute; right: 0; top: calc(100% + 0.5rem); z-index: 100; width: 18rem;
+  padding: 0.75rem; border-radius: 12px; border: 1px solid var(--ifm-color-emphasis-300);
+  background: var(--ifm-background-surface-color); box-shadow: var(--ifm-global-shadow-md);
+}
+.conta__quem { display: flex; flex-direction: column; margin: 0 0 0.5rem; overflow-wrap: anywhere; }
+.conta__quem span, .conta__sync { font-size: 0.85rem; color: var(--ifm-color-emphasis-700); }
+.conta__sync { margin: 0 0 0.5rem; }
+.conta__erro { margin: 0.4rem 0; font-size: 0.85rem; color: var(--ifm-color-danger-darker); }
+.conta--mobile .conta__erro, .conta:not(.conta--mobile) > .conta__erro {
+  position: absolute; top: calc(100% + 0.4rem); right: 0; width: 16rem; padding: 0.5rem;
+  border-radius: 8px; background: var(--ifm-background-surface-color); border: 1px solid var(--ifm-color-danger);
+}
+.conta__item {
+  display: block; width: 100%; text-align: left; padding: 0.45rem 0.5rem; border-radius: 6px;
+  border: none; background: transparent; color: inherit; font: inherit; cursor: pointer;
+}
+.conta__item:hover { background: var(--ifm-color-emphasis-200); }
+.conta__item--perigo { color: var(--ifm-color-danger-darker); }
+.conta__privacidade { display: block; margin-top: 0.4rem; padding: 0 0.5rem; font-size: 0.85rem; }

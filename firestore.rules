@@ -1,0 +1,53 @@
+rules_version = '2';
+
+// Progresso do aluno: um documento por conta, em progresso/{uid}.
+// - Só o dono (login Google) lê, grava ou apaga o próprio documento.
+// - Formato fixo e tamanho limitado.
+// - Limite de uso por conta: 1 gravação a cada 10 s e 200 por dia (UTC),
+//   para ninguém esgotar a cota gratuita do Firestore.
+// Testes: tests/regras.test.mjs (npm run test:regras, roda no emulador).
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /progresso/{uid} {
+      function dono() {
+        return request.auth != null
+          && request.auth.uid == uid
+          && request.auth.token.firebase.sign_in_provider == 'google.com';
+      }
+
+      function formato() {
+        let d = request.resource.data;
+        return d.keys().hasOnly(['v', 'licoes', 'ultima', 'dia', 'gravacoesHoje', 'atualizadoEm'])
+          && d.keys().hasAll(['v', 'licoes', 'ultima', 'dia', 'gravacoesHoje', 'atualizadoEm'])
+          && d.v == 1
+          && d.licoes is map && d.licoes.size() <= 1000
+          && (d.ultima == null
+              || (d.ultima is map
+                  && d.ultima.keys().hasOnly(['id', 'em'])
+                  && d.ultima.id is string && d.ultima.id.size() <= 20
+                  && d.ultima.em is string && d.ultima.em.size() <= 30))
+          && d.atualizadoEm == request.time
+          && d.dia == request.time.date()
+          && d.gravacoesHoje is int && d.gravacoesHoje <= 200;
+      }
+
+      function dentroDoLimite() {
+        let d = request.resource.data;
+        let antes = resource.data;
+        return request.time > antes.atualizadoEm + duration.value(10, 's')
+          && (antes.dia == d.dia
+                ? d.gravacoesHoje == antes.gravacoesHoje + 1
+                : d.gravacoesHoje == 1);
+      }
+
+      allow get, delete: if dono();
+      allow create: if dono() && formato() && request.resource.data.gravacoesHoje == 1;
+      allow update: if dono() && formato() && dentroDoLimite();
+    }
+
+    // qualquer outro caminho é negado
+    match /{documento=**} {
+      allow read, write: if false;
+    }
+  }
+}

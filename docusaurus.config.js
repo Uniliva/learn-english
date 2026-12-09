@@ -39,6 +39,23 @@ const config = {
 
   i18n: {defaultLocale: 'pt-BR', locales: ['pt-BR']},
 
+  customFields: {
+    // Configuração web do Firebase (login opcional com Google + progresso na conta).
+    // Estes valores são PÚBLICOS: identificam o projeto, não dão acesso a nada.
+    // Quem protege os dados são as regras em firestore.rules e as restrições da chave
+    // no Google Cloud (só aceita os domínios do site). Nunca coloque aqui chave secreta.
+    firebase: {
+      apiKey: 'AIzaSyAeMNWXtikB9hno7nksDofZrvcZVoIZwb4',
+      authDomain: 'learn-english-ebea4.firebaseapp.com',
+      projectId: 'learn-english-ebea4',
+      storageBucket: 'learn-english-ebea4.firebasestorage.app',
+      messagingSenderId: '641119257394',
+      appId: '1:641119257394:web:f1adb22161e44d5733cd2b',
+    },
+    // FIREBASE_EMULADOR=1 npm start: usa os emuladores locais (npm run emuladores) em vez do projeto real
+    firebaseEmulador: process.env.FIREBASE_EMULADOR === '1',
+  },
+
   plugins: [progressoLicoes],
 
   presets: [
@@ -71,6 +88,7 @@ const config = {
           {type: 'docSidebar', sidebarId: 'trilhas', position: 'left', label: 'Trilhas extras'},
           {type: 'docSidebar', sidebarId: 'referencia', position: 'left', label: 'Referência'},
           {type: 'custom-leitura', position: 'right'},
+          {type: 'custom-conta', position: 'right'},
           {href: 'https://github.com/Uniliva/learn-english', label: 'GitHub', position: 'right'},
         ],
       },

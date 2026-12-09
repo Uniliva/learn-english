@@ -4,3 +4,8 @@ build/
 .cache-loader/
 .DS_Store
 __pycache__/
+
+# Firebase CLI
+firebase-debug.log
+firestore-debug.log
+.firebase/
