@@ -24,7 +24,7 @@
     "react-dom": "^19.0.0"
   },
   "engines": {
-    "node": ">=20.0"
+    "node": ">=24.12"
   },
   "devDependencies": {
     "@firebase/rules-unit-testing": "6.0.0",
