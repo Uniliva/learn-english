@@ -121,3 +121,38 @@ export function proximoId(ids, estado) {
 }
 
 export const totalConcluido = (ids, estado) => ids.filter((id) => estado.licoes[id]).length;
+
+/**
+ * Junção de três vias usada na sincronização com a conta.
+ * `base` = ids das lições concluídas na última sincronização bem-sucedida deste aparelho.
+ * - concluída aqui ou em outro aparelho depois da base: fica;
+ * - desmarcada aqui (estava na base e na conta, não está mais aqui): sai;
+ * - desmarcada em outro aparelho (estava na base, não está mais na conta): sai daqui também.
+ * Sem base (primeiro login), vira a união simples: nada se perde.
+ * Datas: a mais antiga de cada lição; "continuar": a visita mais recente.
+ */
+export function mesclar(local, remoto, base = []) {
+  const x = normalizar(local);
+  const y = normalizar(remoto);
+  const naBase = new Set(base);
+  const licoes = {};
+  for (const id of new Set([...Object.keys(x.licoes), ...Object.keys(y.licoes)])) {
+    const aqui = x.licoes[id];
+    const la = y.licoes[id];
+    if (naBase.has(id) && (!aqui || !la)) continue; // alguém desmarcou depois da última sincronização
+    const datas = [aqui, la].filter(Boolean).sort((a, b) => Date.parse(a) - Date.parse(b));
+    licoes[id] = datas[0];
+  }
+  const ultima = [x.ultima, y.ultima].filter(Boolean).sort((a, b) => Date.parse(b.em) - Date.parse(a.em))[0] || null;
+  return normalizar({v: VERSAO, licoes, ultima});
+}
+
+/** Dois progressos têm as mesmas lições e a mesma última visita? */
+export function iguais(a, b) {
+  const x = normalizar(a);
+  const y = normalizar(b);
+  const ka = Object.keys(x.licoes);
+  if (ka.length !== Object.keys(y.licoes).length) return false;
+  if (ka.some((id) => x.licoes[id] !== y.licoes[id])) return false;
+  return JSON.stringify(x.ultima) === JSON.stringify(y.ultima);
+}

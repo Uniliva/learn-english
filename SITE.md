@@ -50,3 +50,27 @@ Depois:
 3. Quando o certificado sair (de minutos a algumas horas), marque **Enforce HTTPS**.
 
 Para conferir se o DNS já propagou: `dig english.uniii.com.br +short` deve mostrar `uniliva.github.io.`
+
+## 🔐 Progresso e login com Google
+
+- O progresso (lições concluídas e "continuar de onde parei") fica no navegador (`src/progresso/armazem.js`). As regras puras estão em `src/progresso/nucleo.mjs`, com testes em `tests/progresso.test.mjs` (`npm test`).
+- O login é **opcional** e usa o Firebase (projeto `learn-english-ebea4`): Authentication com Google e Cloud Firestore em `southamerica-east1`. O código fica em `src/progresso/conta.js` e o botão em `src/components/BotaoConta.js`. O SDK só é baixado quando o aluno vai entrar.
+- A configuração web do Firebase em `docusaurus.config.js` é **pública**. Não existe nenhum segredo no repositório nem no GitHub.
+- As regras do banco ficam em `firestore.rules`: cada conta só acessa `progresso/{uid}`, com formato fixo e limite de 1 gravação a cada 10 s e 200 por dia. Os testes estão em `tests/regras.test.mjs` e rodam no emulador com `npm run test:regras` (precisa de Java).
+
+### Publicar as regras do Firestore
+
+As regras **não** são publicadas pelo GitHub Actions, de propósito: assim não fica nenhuma credencial guardada lá. Rode no seu computador:
+
+```bash
+npx firebase login                              # só na primeira vez, abre o navegador
+npm run test:regras                             # as regras precisam passar nos testes
+npx firebase deploy --only firestore:rules
+```
+
+### Testar o login no seu computador sem tocar no projeto real
+
+```bash
+npm run emuladores                              # terminal 1: Auth e Firestore locais
+FIREBASE_EMULADOR=1 npm start                   # terminal 2: o site usa os emuladores
+```
