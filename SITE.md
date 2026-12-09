@@ -28,7 +28,7 @@ npm start          # abre em http://localhost:3000 e atualiza enquanto você edi
 npm run build      # gera a versão final em build/, igual ao que vai para o ar
 ```
 
-Precisa de Node 20 ou mais novo.
+Precisa de Node 24.12 ou mais novo.
 
 ## ✅ Configuração única (só uma vez)
 
