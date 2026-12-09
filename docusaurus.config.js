@@ -89,6 +89,7 @@ const config = {
             items: [
               {label: 'Plano do curso', to: '/docs/plano'},
               {label: 'Índice', to: '/docs/indice'},
+              {label: 'Privacidade', to: '/privacidade'},
             ],
           },
         ],
