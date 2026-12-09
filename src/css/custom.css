@@ -350,3 +350,30 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+
+/* progresso: botão "Concluir" no fim da lição */
+.concluir-licao {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  margin-top: 2.5rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 12px;
+}
+.concluir-licao--feita { border-color: var(--ifm-color-success); background: var(--ifm-color-success-contrast-background); }
+.concluir-licao__texto { margin: 0; }
+
+/* progresso: ✓ na barra lateral (lição concluída, ou módulo/nível com tudo concluído) */
+.item-concluido > .menu__link::after,
+.item-concluido > .menu__list-item-collapsible > .menu__link::after {
+  content: '✓' / 'concluída';
+  margin-left: 0.4rem;
+  color: var(--ifm-color-success);
+  font-weight: 700;
+}
+
+/* progresso: contagem embaixo do botão "Continuar" na home */
+.continuar-estudo__contagem { order: 1; flex-basis: 100%; margin: 0; font-size: 0.9rem; color: var(--ifm-color-emphasis-700); }

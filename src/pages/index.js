@@ -2,6 +2,7 @@ import React from 'react';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
+import ContinuarEstudo from '@site/src/components/ContinuarEstudo';
 import styles from './index.module.css';
 
 const PRIMEIRA_LICAO = '/docs/curso/nivel-0-arrancada/modulo-01-primeiro-contato/licao-01-hi-im-rafa';
@@ -43,9 +44,7 @@ export default function Home() {
               negociar salário. Cada lição é uma cena de 15 minutos, e cada nível é uma temporada.
             </p>
             <div className={styles.botoes}>
-              <Link className="button button--primary button--lg" to={PRIMEIRA_LICAO}>
-                Começar pela lição 1
-              </Link>
+              <ContinuarEstudo className="button button--primary button--lg" primeiraLicao={PRIMEIRA_LICAO} />
               <Link className="button button--outline button--secondary button--lg" to="/docs/como-estudar">
                 Como estudar
               </Link>

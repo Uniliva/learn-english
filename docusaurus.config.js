@@ -1,6 +1,7 @@
 // @ts-check
 import {themes as prismThemes} from 'prism-react-renderer';
 import rehypeLicao from './src/plugins/rehype-licao.mjs';
+import progressoLicoes from './src/plugins/progresso-licoes.mjs';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -37,6 +38,8 @@ const config = {
   ],
 
   i18n: {defaultLocale: 'pt-BR', locales: ['pt-BR']},
+
+  plugins: [progressoLicoes],
 
   presets: [
     [

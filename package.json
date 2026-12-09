@@ -8,7 +8,8 @@
     "build": "docusaurus build",
     "serve": "docusaurus serve",
     "clear": "docusaurus clear",
-    "indice": "python3 scripts/curso.py indice"
+    "indice": "python3 scripts/curso.py indice",
+    "test": "node --test tests/progresso.test.mjs"
   },
   "dependencies": {
     "@docusaurus/core": "3.10.2",

@@ -30,6 +30,8 @@ jobs:
         run: python3 scripts/curso.py indice
       - name: Instalar dependências
         run: npm ci
+      - name: Testes
+        run: npm test
       - name: Gerar o site
         run: npm run build
       - uses: actions/upload-pages-artifact@v3
