@@ -254,8 +254,18 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 
 ## [Nível 4: Intermediário avançado (B2)](curso/nivel-4-intermediario-avancado/index.md)
 
-- ⚪ [Módulo 01: Foi feito](curso/nivel-4-intermediario-avancado/modulo-01-foi-feito/index.md)
-- ⚪ [Módulo 02: Ele disse que...](curso/nivel-4-intermediario-avancado/modulo-02-ele-disse-que/index.md)
+- 🟢 [Módulo 01: Foi feito](curso/nivel-4-intermediario-avancado/modulo-01-foi-feito/index.md)
+  - 🟢 [The bug was found on a Friday](curso/nivel-4-intermediario-avancado/modulo-01-foi-feito/licao-01-the-bug-was-found-on-a-friday.md)
+  - 🟢 [How is it made?](curso/nivel-4-intermediario-avancado/modulo-01-foi-feito/licao-02-how-is-it-made.md)
+  - 🟢 [It's being tested right now](curso/nivel-4-intermediario-avancado/modulo-01-foi-feito/licao-03-its-being-tested.md)
+  - 🟢 [It will be announced on Thursday](curso/nivel-4-intermediario-avancado/modulo-01-foi-feito/licao-04-it-will-be-announced.md)
+  - 🟢 [Revisão: Foi feito](curso/nivel-4-intermediario-avancado/modulo-01-foi-feito/revisao.md)
+- 🟢 [Módulo 02: Ele disse que...](curso/nivel-4-intermediario-avancado/modulo-02-ele-disse-que/index.md)
+  - 🟢 [Ronan said Maya was leaving](curso/nivel-4-intermediario-avancado/modulo-02-ele-disse-que/licao-01-ronan-said-maya-was-leaving.md)
+  - 🟢 [I never said that! I told him...](curso/nivel-4-intermediario-avancado/modulo-02-ele-disse-que/licao-02-say-or-tell.md)
+  - 🟢 [She asked me if I was happy here](curso/nivel-4-intermediario-avancado/modulo-02-ele-disse-que/licao-03-she-asked-me-if.md)
+  - 🟢 [She promised to come back](curso/nivel-4-intermediario-avancado/modulo-02-ele-disse-que/licao-04-she-promised-to-come-back.md)
+  - 🟢 [Revisão: Ele disse que...](curso/nivel-4-intermediario-avancado/modulo-02-ele-disse-que/revisao.md)
 - ⚪ [Módulo 03: Tempos perfeitos](curso/nivel-4-intermediario-avancado/modulo-03-tempos-perfeitos/index.md)
 - ⚪ [Módulo 04: Arrependimentos](curso/nivel-4-intermediario-avancado/modulo-04-arrependimentos/index.md)
 - ⚪ [Módulo 05: Quem dera](curso/nivel-4-intermediario-avancado/modulo-05-quem-dera/index.md)
@@ -294,4 +304,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 190 prontas, 0 em rascunho.
+**Lições:** 200 prontas, 0 em rascunho.

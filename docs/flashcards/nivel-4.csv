@@ -1,0 +1,113 @@
+frente;verso;tags
+A config file was changed.;Um arquivo de configuração foi alterado.;n4 m01 l01
+The problem was found at five.;O problema foi encontrado às cinco.;n4 m01 l01
+The system was restored in forty minutes.;O sistema foi restabelecido em quarenta minutos.;n4 m01 l01
+The customers were contacted.;Os clientes foram contatados.;n4 m01 l01
+No money was lost.;Nenhum dinheiro foi perdido.;n4 m01 l01
+It was stopped by a test.;Foi interrompido por um teste.;n4 m01 l01
+❌ The file changed by me.;✅ The file was changed by me.;n4 m01 l01 erro-classico
+❌ The money was losed.;✅ The money was lost.;n4 m01 l01 erro-classico
+The system went down.;O sistema caiu. (ativa, não passiva);n4 m01 l01
+in your own words;com suas próprias palavras;n4 m01 l01
+by you, I'm told;por você, pelo que me disseram;n4 m01 l01
+the chair of the board;o/a presidente do conselho;n4 m01 l01
+How is it made?;Como isso é feito?;n4 m01 l02
+The incident is reported in the channel.;O incidente é reportado no canal.;n4 m01 l02
+Customers are informed within thirty minutes.;Os clientes são informados em até trinta minutos.;n4 m01 l02
+Nobody is blamed.;Ninguém é culpado.;n4 m01 l02
+It's reviewed by the whole team.;É revisado pelo time todo.;n4 m01 l02
+It's baked for five minutes.;É assado por cinco minutos.;n4 m01 l02
+It's rolled while it's hot.;É enrolado ainda quente.;n4 m01 l02
+It's called bolo de rolo.;Se chama bolo de rolo.;n4 m01 l02
+❌ How do you call this in English?;✅ What's this called in English?;n4 m01 l02 erro-classico
+It's made with guava paste.;É feito com goiabada.;n4 m01 l02
+English is spoken here.;Fala-se inglês aqui.;n4 m01 l02
+That's why it takes all afternoon.;Por isso leva a tarde toda.;n4 m01 l02
+It's being tested right now.;Está sendo testado agora.;n4 m01 l03
+Payments are being sent to the new provider.;Pagamentos estão sendo enviados ao novo provedor.;n4 m01 l03
+Twelve hundred payments have been processed so far.;Mil e duzentos pagamentos foram processados até agora.;n4 m01 l03
+Has anything been broken yet?;Alguma coisa já foi quebrada?;n4 m01 l03
+Have they been told?;Eles foram avisados?;n4 m01 l03
+The card had been cancelled.;O cartão tinha sido cancelado.;n4 m01 l03
+Some decisions have been made.;Algumas decisões foram tomadas.;n4 m01 l03
+❌ The payments are been sent.;✅ The payments are being sent.;n4 m01 l03 erro-classico
+❌ It has being fixed.;✅ It has been fixed.;n4 m01 l03 erro-classico
+being x been;sendo (em andamento) x sido (concluído);n4 m01 l03
+You won't notice a thing.;Você não vai notar nada.;n4 m01 l03
+I love boring.;Eu amo quando é chato (sem surpresas).;n4 m01 l03
+It will be announced on Thursday.;Vai ser anunciado na quinta.;n4 m01 l04
+It's going to be adopted by the whole company.;Vai ser adotado pela empresa inteira.;n4 m01 l04
+It should be reviewed every six months.;Deve ser revisado a cada seis meses.;n4 m01 l04
+It must be kept secret.;Tem que ser mantido em segredo.;n4 m01 l04
+It can be done.;Pode ser feito. / Dá para fazer.;n4 m01 l04
+You're being promoted.;Você está sendo promovido.;n4 m01 l04
+I got promoted!;Fui promovido!;n4 m01 l04
+Will I get paid more?;Vou ganhar mais?;n4 m01 l04
+❌ It will announced.;✅ It will be announced.;n4 m01 l04 erro-classico
+❌ It must to be kept secret.;✅ It must be kept secret.;n4 m01 l04 erro-classico
+By whom?;Por quem?;n4 m01 l04
+Your salary will be reviewed. Upwards.;Seu salário vai ser revisto. Para cima.;n4 m01 l04
+The pilot was completed last week.;O piloto foi concluído na semana passada.;n4 m01 revisao
+No errors were found.;Nenhum erro foi encontrado.;n4 m01 revisao
+It's being adopted by every team.;Está sendo adotado por todos os times.;n4 m01 revisao
+We're delighted to announce that...;Temos o prazer de anunciar que...;n4 m01 revisao
+Rafa has been promoted.;O Rafa foi promovido.;n4 m01 revisao
+A bigger problem was prevented.;Um problema maior foi evitado.;n4 m01 revisao
+Well deserved!;Muito merecido!;n4 m01 revisao
+The budget had already been approved.;O orçamento já tinha sido aprovado.;n4 m01 revisao
+He said Maya was leaving.;Ele disse que a Maya estava saindo.;n4 m02 l01
+She said she couldn't come.;Ela disse que não poderia vir.;n4 m02 l01
+She said she'd be away for a while.;Ela disse que ia ficar fora por um tempo.;n4 m02 l01
+He said the budget had been approved.;Ele disse que o orçamento tinha sido aprovado.;n4 m02 l01
+She said she'd seen Maya.;Ela disse que tinha visto a Maya.;n4 m02 l01
+❌ He said me that...;✅ He said that... / He told me that...;n4 m02 l01 erro-classico
+❌ She said she will be away.;✅ She said she would be away.;n4 m02 l01 erro-classico
+I overheard Ronan.;Ouvi o Ronan sem querer.;n4 m02 l01
+"he said, she said";disse me disse;n4 m02 l01
+tomorrow → the next day;amanhã → no dia seguinte (no discurso indireto);n4 m02 l01
+Nobody has actually talked to her.;Ninguém falou com ela de fato.;n4 m02 l01
+No reason!;Por nada!;n4 m02 l01
+What did you tell him?;O que você disse a ele?;n4 m02 l02
+What did he say to you?;O que ele te disse?;n4 m02 l02
+I never said that.;Eu nunca disse isso.;n4 m02 l02
+Tell me the truth.;Me conta a verdade.;n4 m02 l02
+❌ Say me the truth.;✅ Tell me the truth.;n4 m02 l02 erro-classico
+❌ She told that she was tired.;✅ She said (that) she was tired.;n4 m02 l02 erro-classico
+tell a lie / tell a joke / tell the time;mentir / contar uma piada / dizer as horas;n4 m02 l02
+say sorry / say goodbye;pedir desculpa / se despedir;n4 m02 l02
+It's confidential.;É confidencial.;n4 m02 l02
+I've already said too much.;Já falei demais.;n4 m02 l02
+He should know better.;Ele deveria ter mais juízo.;n4 m02 l02
+Moved, not cut.;Remanejado, não cortado.;n4 m02 l02
+She asked me if I was happy here.;Ela me perguntou se eu estava feliz aqui.;n4 m02 l03
+She asked me what I would change.;Ela me perguntou o que eu mudaria.;n4 m02 l03
+She asked me whether I'd ever thought about it.;Ela me perguntou se eu já tinha pensado nisso.;n4 m02 l03
+I asked her why she was asking.;Perguntei por que ela estava perguntando.;n4 m02 l03
+She told me to wait until Thursday.;Ela me disse para esperar até quinta.;n4 m02 l03
+She asked me not to tell anyone.;Ela me pediu para não contar a ninguém.;n4 m02 l03
+❌ She asked me what did I want.;✅ She asked me what I wanted.;n4 m02 l03 erro-classico
+❌ She asked me to don't tell.;✅ She asked me not to tell.;n4 m02 l03 erro-classico
+a one-to-one;uma reunião individual (gestor + pessoa);n4 m02 l03
+You've been there for ages.;Vocês estão aí há séculos.;n4 m02 l03
+We guessed.;A gente adivinhou.;n4 m02 l03
+That's a bad sign.;Isso é mau sinal.;n4 m02 l03
+She promised to come back.;Ela prometeu voltar.;n4 m02 l04
+He denied telling anyone.;Ele negou ter contado a alguém.;n4 m02 l04
+He admitted telling Marta.;Ele admitiu ter contado à Marta.;n4 m02 l04
+Ronan apologised for starting the rumour.;O Ronan pediu desculpas por começar o boato.;n4 m02 l04
+She warned us not to break production.;Ela nos avisou para não quebrar a produção.;n4 m02 l04
+Priya agreed to be acting team lead.;A Priya aceitou ser líder interina.;n4 m02 l04
+I refuse to answer that question.;Eu me recuso a responder essa pergunta.;n4 m02 l04
+Owen insisted that he'd said "moved".;O Owen insistiu que tinha dito "remanejado".;n4 m02 l04
+❌ He denied to tell anyone.;✅ He denied telling anyone.;n4 m02 l04 erro-classico
+❌ She explained me the plan.;✅ She explained the plan to me.;n4 m02 l04 erro-classico
+a sabbatical;uma licença sabática;n4 m02 l04
+acting team lead;líder de time interino(a);n4 m02 l04
+A rumour spread through the office.;Um boato se espalhou pelo escritório.;n4 m02 revisao
+It was overheard by Rafa.;Foi ouvido (sem querer) pelo Rafa.;n4 m02 revisao
+He refused to say where.;Ele se recusou a dizer onde.;n4 m02 revisao
+the root cause;a causa raiz;n4 m02 revisao
+Rumours must be checked before they're repeated.;Boatos devem ser checados antes de serem repetidos.;n4 m02 revisao
+Best post-mortem of the year.;Melhor post-mortem do ano.;n4 m02 revisao
+It's about forty per cent done.;Está mais ou menos quarenta por cento feito.;n4 m02 revisao
+How am I going to explain this?;Como é que eu vou explicar isso?;n4 m02 revisao
