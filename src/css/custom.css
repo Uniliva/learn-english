@@ -213,6 +213,45 @@ a.menu__link[href*='/nivel-5-']:not([href*='/modulo-'])::before { background: va
 }
 .bloco--lembra { border-left: 5px solid var(--nivel); }
 
+/* lembra?: cada pergunta numa linha, resposta atrás do olho */
+.bloco--lembra { padding-bottom: 0.9rem; }
+.bloco--lembra > h2 { margin-bottom: 0.5rem; }
+.bloco--lembra ol { margin: 0; padding-left: 1.4rem; }
+.bloco--lembra li.lembra { margin: 0 0 0.35rem; line-height: 1.5; }
+.bloco--lembra li.lembra:last-child { margin-bottom: 0; }
+.lembra__botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  position: relative;
+  width: 2rem;
+  height: 1.6rem;
+  margin: -0.2rem 0.1rem 0;
+  border-radius: 999px;
+  border: 1px solid var(--linha);
+  color: var(--ifm-color-primary);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.lembra__botao:hover { border-color: var(--ifm-color-primary); }
+/* o checkbox fica invisível mas continua focável pelo teclado */
+.lembra__toggle {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.lembra__botao:has(.lembra__toggle:focus-visible) { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; }
+.lembra__icone { width: 1.1rem; height: 1.1rem; pointer-events: none; }
+.lembra__icone--aberto { display: none; }
+.lembra__toggle:checked ~ .lembra__icone--fechado { display: none; }
+.lembra__toggle:checked ~ .lembra__icone--aberto { display: inline; }
+.lembra__botao:has(.lembra__toggle:checked) { background: var(--ifm-color-primary); border-color: var(--ifm-color-primary); color: var(--papel); }
+.lembra__resposta { display: none; font-weight: 600; color: var(--ifm-color-primary); }
+.lembra:has(.lembra__toggle:checked) .lembra__resposta { display: inline; }
+
 /* a cena: roteiro com falas */
 .bloco--cena {
   padding: 1.4rem 1.5rem 0.8rem;

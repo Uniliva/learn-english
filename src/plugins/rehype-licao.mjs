@@ -3,7 +3,9 @@
 // - nas lições e revisões, transforma cada seção "## 🎬 Cena", "## 🧠 Gramática de bolso"...
 //   num bloco <section> com estilo próprio;
 // - nas lições, quebra de linha simples vira <br>;
-// - na cena, marca cada fala ("**Maya:** ...") e cada rubrica (*texto em itálico*).
+// - na cena, marca cada fala ("**Maya:** ...") e cada rubrica (*texto em itálico*);
+// - no 🔁 Lembra?, cada pergunta fica numa linha só, com a resposta escondida atrás
+//   de um botão de olho (sem JavaScript: um checkbox e CSS).
 // O Markdown continua igual e legível no GitHub.
 
 const BLOCOS = [
@@ -54,6 +56,74 @@ function marcarFalas(filhos) {
   }
 }
 
+// Ícones de olho (fechado = resposta escondida, aberto = resposta à mostra).
+const svg = (classe, filhos) => ({
+  type: 'element',
+  tagName: 'svg',
+  properties: {
+    className: ['lembra__icone', classe],
+    viewBox: '0 0 24 24',
+    width: 20,
+    height: 20,
+    fill: 'none',
+    stroke: 'currentColor',
+    strokeWidth: 2,
+    strokeLinecap: 'round',
+    strokeLinejoin: 'round',
+    ariaHidden: 'true',
+    focusable: 'false',
+  },
+  children: filhos.map(([tagName, properties]) => ({type: 'element', tagName, properties, children: []})),
+});
+const olhoAberto = () =>
+  svg('lembra__icone--aberto', [
+    ['path', {d: 'M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z'}],
+    ['circle', {cx: 12, cy: 12, r: 3}],
+  ]);
+const olhoFechado = () =>
+  svg('lembra__icone--fechado', [
+    ['path', {d: 'M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94'}],
+    ['path', {d: 'M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19'}],
+    ['path', {d: 'M14.12 14.12a3 3 0 1 1-4.24-4.24'}],
+    ['line', {x1: 1, y1: 1, x2: 23, y2: 23}],
+  ]);
+
+const vazio = (c) => c.type === 'text' && !c.value.trim();
+
+// "1. Pergunta?\n   <details><summary>Resposta</summary>...</details>" vira
+// <li class="lembra"><span>Pergunta?</span> <label>[olho]</label> <span>resposta</span></li>
+function compactarLembra(secao) {
+  for (const lista of secao.children) {
+    if (!ehElemento(lista, 'ol') && !ehElemento(lista, 'ul')) continue;
+    for (const li of lista.children) {
+      if (!ehElemento(li, 'li')) continue;
+      const det = li.children.find((c) => ehElemento(c, 'details'));
+      if (!det) continue;
+      const pergunta = li.children
+        .filter((c) => c !== det && !vazio(c))
+        .flatMap((c) => (ehElemento(c, 'p') ? c.children : [c]));
+      const resposta = det.children.filter((c) => !ehElemento(c, 'summary') && !vazio(c));
+      li.properties = {...li.properties, className: ['lembra']};
+      li.children = [
+        {type: 'element', tagName: 'span', properties: {className: ['lembra__pergunta']}, children: pergunta},
+        {type: 'text', value: ' '},
+        {
+          type: 'element',
+          tagName: 'label',
+          properties: {className: ['lembra__botao'], title: 'Mostrar/esconder a resposta'},
+          children: [
+            {type: 'element', tagName: 'input', properties: {type: 'checkbox', className: ['lembra__toggle'], ariaLabel: 'Mostrar resposta'}, children: []},
+            olhoFechado(),
+            olhoAberto(),
+          ],
+        },
+        {type: 'text', value: ' '},
+        {type: 'element', tagName: 'span', properties: {className: ['lembra__resposta']}, children: resposta},
+      ];
+    }
+  }
+}
+
 // Nas lições, quebra de linha simples vira quebra de linha de verdade
 // (opções a/b/c e diálogos dos exercícios ficam cada um na sua linha).
 function quebrasDeLinha(no) {
@@ -97,6 +167,7 @@ export default function rehypeLicao() {
       }
       for (const s of novos) {
         if (s.properties?.className?.includes('bloco--cena')) marcarFalas(s.children);
+        if (s.properties?.className?.includes('bloco--lembra')) compactarLembra(s);
         if (s.tagName === 'section') {
           for (const h of s.children) {
             if (ehElemento(h, 'h3') && texto(h).trim().startsWith('🚫')) {
