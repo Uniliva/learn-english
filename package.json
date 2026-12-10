@@ -9,7 +9,7 @@
     "serve": "docusaurus serve",
     "clear": "docusaurus clear",
     "indice": "python3 scripts/curso.py indice",
-    "test": "node --test tests/progresso.test.mjs",
+    "test": "node --test tests/progresso.test.mjs tests/flashcards.test.mjs",
     "test:regras": "firebase emulators:exec --only firestore --project demo-learn-english \"node --test tests/regras.test.mjs\"",
     "emuladores": "firebase emulators:start --only auth,firestore --project learn-english-ebea4"
   },

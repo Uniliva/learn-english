@@ -71,11 +71,68 @@ Nova trilha extra: crie a pasta em `docs/trilhas/` com um `index.md` igual ao da
 - [ ] 5 a 8 exercícios variados, com respostas em `<details>`
 - [ ] Missão pequena e concreta
 - [ ] Falas da cena separadas por linha em branco
-- [ ] Cards adicionados em `docs/flashcards/nivel-N.csv`
+- [ ] Cards na seção `## 🃏 Flashcards` (tabela) e/ou em `docs/flashcards/nivel-N.csv`
 - [ ] Link da lição no `index.md` do módulo
 - [ ] Anotou no diário de continuidade o que aconteceu na história
 - [ ] Rodou `python3 scripts/curso.py indice`
 - [ ] (Opcional) Conferiu no site com `npm start`
+
+## 🃏 Flashcards no site
+
+Toda lição, revisão, página de módulo e chefão ganha um baralho interativo no site: o cartão vira com clique, toque ou espaço, ← → navegam, dá para marcar **Sei** / **Ainda não**, embaralhar, revisar só os que errou, trocar o lado (português na frente) e ouvir a pronúncia. O que o aluno marcou fica no navegador (`localStorage`, chave `flashcards:v1`), pela frente do cartão: marcar numa lição vale no módulo e no chefão também.
+
+Ninguém precisa reescrever as lições: os cartões são montados no build (`src/flashcards/extrair.mjs`, testes em `tests/flashcards.test.mjs`).
+
+### Forma recomendada: seção `## 🃏 Flashcards` com tabela
+
+```markdown
+## 🃏 Flashcards
+
+| Frente | Verso | Exemplo |
+|---|---|---|
+| Nice to meet you. | Prazer em te conhecer. | Hi, I'm Rafa. Nice to meet you. |
+| See you! | Até mais! | |
+
+Os cards desta lição também estão em [flashcards/nivel-0.csv](../../../flashcards/nivel-0.csv).
+```
+
+- Vale qualquer título `##` que tenha a palavra **Flashcards** (com ou sem 🃏).
+- A tabela precisa das colunas **Frente** e **Verso** (ou **Inglês** e **Português**); **Exemplo** é opcional. Frente em inglês, verso em português.
+- No site, o componente entra logo abaixo do título e **as tabelas dessa seção somem** (viraram cartões). O resto da seção, como a linha do CSV, continua aparecendo.
+
+### Bloco rápido ```` ```flashcards ````
+
+Em qualquer página (lição, trilha, referência), uma linha por cartão: `frente | verso | exemplo opcional`. Linhas vazias e linhas começando com `#` são ignoradas. O bloco nunca aparece como código.
+
+````markdown
+```flashcards
+hello | olá | Hello, I'm Rafa.
+bye | tchau
+```
+````
+
+Se a página não tem seção Flashcards, o baralho entra no fim, com o título "🃏 Flashcards".
+
+### O que entra sozinho
+
+1. **Seção Flashcards e blocos** da própria página (têm prioridade).
+2. **CSV do nível** (`docs/flashcards/nivel-N.csv`), pelas tags que batem com o frontmatter: lição pega `nN mMM lLL`; revisão e `index.md` do módulo pegam `nN mMM`; chefão pega `nN`.
+3. **Vocabulário da lição**: a tabela da seção `## 🔍 ...` com uma coluna **Inglês** e uma de significado (**O que significa**, **Português**, **Significado**...). A pronúncia aproximada aparece no verso.
+4. **Módulo e revisão** juntam também a seção Flashcards, os blocos e o vocabulário de todas as lições da pasta; o **chefão** junta as lições do nível inteiro.
+
+Frentes repetidas entram uma vez só (sem diferenciar maiúsculas, pontuação, acentos e notas entre parênteses). Vale a primeira, na ordem acima; exemplo e pronúncia que faltarem são completados pelos repetidos. Página sem nenhum cartão não mostra nada.
+
+### Desligar numa página
+
+```yaml
+---
+flashcards: false
+---
+```
+
+Com `flashcards: false`, a página não ganha baralho e também não entrega os cartões dela para o módulo ou o chefão.
+
+**No `npm start`:** os cartões que vêm de outro arquivo (CSV, lições do módulo) só atualizam quando a própria página muda ou quando você reinicia o `npm start`. O `npm run build` sempre pega tudo (o plugin `src/plugins/flashcards-cache.mjs` refaz o cache quando algum cartão muda).
 
 ## Língua das explicações
 

@@ -9,3 +9,6 @@ __pycache__/
 firebase-debug.log
 firestore-debug.log
 .firebase/
+
+# prints de conferência
+telas-*/

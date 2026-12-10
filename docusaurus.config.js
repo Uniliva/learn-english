@@ -2,6 +2,8 @@
 import {themes as prismThemes} from 'prism-react-renderer';
 import rehypeLicao from './src/plugins/rehype-licao.mjs';
 import progressoLicoes from './src/plugins/progresso-licoes.mjs';
+import rehypeFlashcards from './src/plugins/rehype-flashcards.mjs';
+import flashcardsCache from './src/plugins/flashcards-cache.mjs';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -56,7 +58,7 @@ const config = {
     firebaseEmulador: process.env.FIREBASE_EMULADOR === '1',
   },
 
-  plugins: [progressoLicoes],
+  plugins: [progressoLicoes, flashcardsCache],
 
   presets: [
     [
@@ -65,7 +67,8 @@ const config = {
       ({
         docs: {
           sidebarPath: './sidebars.js',
-          rehypePlugins: [rehypeLicao],
+          // rehypeFlashcards antes: o rehypeLicao embrulha a seção dos cartões como as outras
+          rehypePlugins: [rehypeFlashcards, rehypeLicao],
           editUrl: 'https://github.com/Uniliva/learn-english/edit/main/',
         },
         blog: false,

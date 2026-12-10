@@ -75,4 +75,12 @@ criado: {{data}}
 
 ## 🃏 Flashcards
 
-<!-- Adicione os cards desta lição em flashcards/nivel-{{nivel}}.csv -->
+<!-- Esta tabela vira cartões interativos no site (some a tabela, fica o componente).
+     O vocabulário do 🔍 e os cards do CSV do nível entram sozinhos; aqui vai o que faltar.
+     Exemplo é opcional. Veja CONTRIBUINDO.md, seção Flashcards. -->
+
+| Frente | Verso | Exemplo |
+|---|---|---|
+|  |  |  |
+
+Os cards desta lição também estão em [flashcards/nivel-{{nivel}}.csv](../../../flashcards/nivel-{{nivel}}.csv).
