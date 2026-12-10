@@ -302,8 +302,19 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [Slow down. Pause. Look at them.](curso/nivel-4-intermediario-avancado/modulo-08-a-apresentacao/licao-03-slow-down-and-pause.md)
   - 🟢 [That's a great question](curso/nivel-4-intermediario-avancado/modulo-08-a-apresentacao/licao-04-thats-a-great-question.md)
   - 🟢 [Revisão: A apresentação](curso/nivel-4-intermediario-avancado/modulo-08-a-apresentacao/revisao.md)
-- ⚪ [Módulo 09: Notícias e debate](curso/nivel-4-intermediario-avancado/modulo-09-noticias-e-debate/index.md)
-- ⚪ [Módulo 10: Burocracia](curso/nivel-4-intermediario-avancado/modulo-10-burocracia/index.md)
+- 🟢 [Módulo 09: Notícias e debate](curso/nivel-4-intermediario-avancado/modulo-09-noticias-e-debate/index.md)
+  - 🟢 [Apparently, AI will write all the code](curso/nivel-4-intermediario-avancado/modulo-09-noticias-e-debate/licao-01-apparently.md)
+  - 🟢 [It tends to be good at tests](curso/nivel-4-intermediario-avancado/modulo-09-noticias-e-debate/licao-02-it-tends-to.md)
+  - 🟢 [I firmly believe... / I'm inclined to think...](curso/nivel-4-intermediario-avancado/modulo-09-noticias-e-debate/licao-03-i-firmly-believe.md)
+  - 🟢 [On the one hand... on the other hand...](curso/nivel-4-intermediario-avancado/modulo-09-noticias-e-debate/licao-04-on-the-one-hand.md)
+  - 🟢 [Revisão: Notícias e debate](curso/nivel-4-intermediario-avancado/modulo-09-noticias-e-debate/revisao.md)
+- 🟢 [Módulo 10: Burocracia](curso/nivel-4-intermediario-avancado/modulo-10-burocracia/index.md)
+  - 🟢 [Dear Sir or Madam](curso/nivel-4-intermediario-avancado/modulo-10-burocracia/licao-01-dear-sir-or-madam.md)
+  - 🟢 [I would be grateful if you could...](curso/nivel-4-intermediario-avancado/modulo-10-burocracia/licao-02-formal-or-informal.md)
+  - 🟢 [Could you tell me whether...?](curso/nivel-4-intermediario-avancado/modulo-10-burocracia/licao-03-could-you-tell-me-whether.md)
+  - 🟢 [Further to your e-mail...](curso/nivel-4-intermediario-avancado/modulo-10-burocracia/licao-04-further-to-your-email.md)
+  - 🟢 [Revisão: Burocracia](curso/nivel-4-intermediario-avancado/modulo-10-burocracia/revisao.md)
+- 👾 [Chefão do nível](curso/nivel-4-intermediario-avancado/chefao.md)
 
 ## [Nível 5: Fluência (C1)](curso/nivel-5-fluencia/index.md)
 
@@ -334,4 +345,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 230 prontas, 0 em rascunho.
+**Lições:** 240 prontas, 0 em rascunho.

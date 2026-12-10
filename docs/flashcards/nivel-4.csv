@@ -447,3 +447,115 @@ Kind regards,;Atenciosamente,;n4 m08 revisao
 We'll all be out of a job.;Vamos todos ficar sem emprego.;n4 m08 revisao
 Apparently, ...;Pelo jeito... / Dizem que...;n4 m08 revisao
 Somebody has to tell it what to build.;Alguém tem que dizer a ela o que construir.;n4 m08 revisao
+Apparently, AI will write all the code.;Dizem que a IA vai escrever todo o código.;n4 m09 l01
+According to whom?;Segundo quem?;n4 m09 l01
+According to a study, ...;Segundo um estudo, ...;n4 m09 l01
+It seems that lots of experts agree.;Parece que muitos especialistas concordam.;n4 m09 l01
+Reportedly, some were even slower.;Segundo relatos, alguns foram até mais lentos.;n4 m09 l01
+I've heard that...;Ouvi dizer que...;n4 m09 l01
+It's said to be good at small apps.;Dizem que é bom em apps pequenos.;n4 m09 l01
+❌ According to me, ...;✅ In my opinion, ...;n4 m09 l01 erro-classico
+Where did you read that?;Onde você leu isso?;n4 m09 l01
+It's in all the headlines.;Está em todas as manchetes.;n4 m09 l01
+finding out what was true;descobrir o que era verdade;n4 m09 l01
+Rematch. With sources.;Revanche. Com fontes.;n4 m09 l01
+It tends to be good at tests.;Costuma ser bom em testes.;n4 m09 l02
+It's likely to invent things.;É provável que invente coisas.;n4 m09 l02
+It's unlikely to know our rules.;É improvável que conheça nossas regras.;n4 m09 l02
+In most cases, ...;Na maioria dos casos, ...;n4 m09 l02
+useful to some extent;útil até certo ponto;n4 m09 l02
+There's a good chance it'll make mistakes.;É bem provável que cometa erros.;n4 m09 l02
+I'd say it saved me three hours.;Eu diria que me economizou três horas.;n4 m09 l02
+❌ It tends being slow.;✅ It tends to be slow.;n4 m09 l02 erro-classico
+🤔 Probably it will rain. (menos natural);✅ It will probably rain. / It's likely to rain.;n4 m09 l02
+No opinions, only data.;Nada de opiniões, só dados.;n4 m09 l02
+It sounds confident, even when it's wrong.;Parece confiante, mesmo quando está errado.;n4 m09 l02
+a good assistant, a bad boss;um bom assistente, um mau chefe;n4 m09 l02
+I firmly believe that...;Acredito firmemente que...;n4 m09 l03
+I'm absolutely convinced that...;Estou absolutamente convencido de que...;n4 m09 l03
+There's no doubt that...;Não há dúvida de que...;n4 m09 l03
+I'm completely against it.;Sou completamente contra.;n4 m09 l03
+I'm inclined to think...;Tendo a achar que...;n4 m09 l03
+I'd argue that...;Eu diria (defenderia) que...;n4 m09 l03
+It could be argued that...;Pode-se argumentar que...;n4 m09 l03
+I'm not entirely convinced.;Não estou totalmente convencido.;n4 m09 l03
+I might be wrong, but...;Posso estar errado, mas...;n4 m09 l03
+Where do you stand?;Qual é a sua posição?;n4 m09 l03
+❌ I'm totally agree.;✅ I totally agree.;n4 m09 l03 erro-classico
+friend or foe;amigo ou inimigo;n4 m09 l03
+On the one hand... On the other hand...;Por um lado... Por outro lado...;n4 m09 l04
+Supporters argue that...;Os defensores argumentam que...;n4 m09 l04
+Critics argue that...;Os críticos argumentam que...;n4 m09 l04
+While it's true that it makes mistakes, so do we.;Embora seja verdade que comete erros, nós também cometemos.;n4 m09 l04
+Admittedly, ...;É verdade que... / Admito que...;n4 m09 l04
+Having said that, ...;Dito isso, ...;n4 m09 l04
+To play devil's advocate, ...;Fazendo o papel de advogado do diabo, ...;n4 m09 l04
+All things considered, I'd argue that...;Pensando bem em tudo, eu diria que...;n4 m09 l04
+That's a fair point.;É um ponto válido.;n4 m09 l04
+❌ In one hand... in the other hand...;✅ On the one hand... on the other hand...;n4 m09 l04 erro-classico
+Nobody won. Everybody learned something.;Ninguém ganhou. Todo mundo aprendeu algo.;n4 m09 l04
+Then who gets the biscuits?;Então quem fica com os biscoitos?;n4 m09 l04
+The evidence tends to be less dramatic.;As evidências costumam ser menos dramáticas.;n4 m09 revisao
+She has letters to prove it.;Ela tem cartas para provar.;n4 m09 revisao
+somewhere in the middle;em algum lugar no meio-termo;n4 m09 revisao
+Biscuits not included.;Biscoitos não inclusos.;n4 m09 revisao
+Your permission expires on 31 May.;Sua autorização expira em 31 de maio.;n4 m09 revisao
+Applications must be submitted online.;Os pedidos devem ser enviados online.;n4 m09 revisao
+Processing times may vary.;Os prazos de análise podem variar.;n4 m09 revisao
+Bureaucracy is my speciality.;Burocracia é a minha especialidade.;n4 m09 revisao
+Dear Sir or Madam,;Prezado(a) Senhor(a),;n4 m10 l01
+Yours faithfully,;Atenciosamente, (sem saber o nome);n4 m10 l01
+Yours sincerely,;Atenciosamente, (sabendo o nome);n4 m10 l01
+Kind regards,;Atenciosamente, (e-mail);n4 m10 l01
+I am writing to enquire about...;Escrevo para me informar sobre...;n4 m10 l01
+I look forward to hearing from you.;Aguardo seu retorno.;n4 m10 l01
+❌ Dear Sirs,;✅ Dear Sir or Madam,;n4 m10 l01 erro-classico
+❌ Waiting for your answer.;✅ I look forward to hearing from you.;n4 m10 l01 erro-classico
+renewal of permission to remain;renovação da autorização de residência;n4 m10 l01
+reference number;número de referência;n4 m10 l01
+civil servants;servidores públicos;n4 m10 l01
+No contractions in formal letters.;Sem contrações em cartas formais.;n4 m10 l01
+I would be grateful if you could provide the letter.;Eu agradeceria se você pudesse fornecer a carta.;n4 m10 l02
+Please find attached...;Segue em anexo...;n4 m10 l02
+Please let me know if you require further information.;Por favor, me avise se precisar de mais informações.;n4 m10 l02
+I apologise for any inconvenience.;Peço desculpas por qualquer inconveniente.;n4 m10 l02
+I am writing to request...;Escrevo para solicitar...;n4 m10 l02
+need → require;precisar → exigir / necessitar (formal);n4 m10 l02
+ask for → request;pedir → solicitar (formal);n4 m10 l02
+about → regarding;sobre → a respeito de (formal);n4 m10 l02
+❌ Can you assist the meeting?;✅ Can you attend the meeting?;n4 m10 l02 erro-classico
+❌ Please find attach...;✅ Please find attached...;n4 m10 l02 erro-classico
+proof of address;comprovante de residência;n4 m10 l02
+Need a massive favour.;Preciso de um favorzão.;n4 m10 l02
+Could you tell me whether I can remain?;Poderia me dizer se eu posso permanecer?;n4 m10 l03
+I was wondering if it would be possible to...;Será que seria possível...? / Eu queria saber se seria possível...;n4 m10 l03
+Could you let me know which document I should carry?;Poderia me informar que documento devo levar?;n4 m10 l03
+Do you know when it opens?;Você sabe quando abre?;n4 m10 l03
+Could you tell me where the office is?;Poderia me dizer onde fica o escritório?;n4 m10 l03
+❌ Could you tell me where is the office?;✅ Could you tell me where the office is?;n4 m10 l03 erro-classico
+❌ Do you know when does it open?;✅ Do you know when it opens?;n4 m10 l03 erro-classico
+while the application is pending;enquanto o pedido está pendente;n4 m10 l03
+The application was submitted.;O pedido foi enviado.;n4 m10 l03
+in civilian clothes;à paisana;n4 m10 l03
+the helpline;a central de atendimento;n4 m10 l03
+Wrap it.;Embrulha. (suaviza o pedido);n4 m10 l03
+Please be advised that...;Informamos que...;n4 m10 l04
+We regret to inform you that...;Lamentamos informar que...;n4 m10 l04
+We are pleased to inform you that...;Temos o prazer de informar que...;n4 m10 l04
+Further to your e-mail of 18 May, ...;Em referência ao seu e-mail de 18 de maio, ...;n4 m10 l04
+Could you confirm receipt?;Poderia confirmar o recebimento?;n4 m10 l04
+I would also like to thank you for...;Também gostaria de agradecer por...;n4 m10 l04
+Your permission has been granted.;Sua autorização foi concedida.;n4 m10 l04
+valid until 31 May;válida até 31 de maio;n4 m10 l04
+provided (that)...;desde que...;n4 m10 l04
+❌ Following attached the document.;✅ Please find attached the document.;n4 m10 l04 erro-classico
+❌ I stay waiting for your answer.;✅ I look forward to your reply.;n4 m10 l04 erro-classico
+❌ Can you confirm the reception?;✅ Could you confirm receipt?;n4 m10 l04 erro-classico
+for a further two years;por mais dois anos;n4 m10 revisao
+for your records;para os seus registros;n4 m10 revisao
+on such short notice;em tão pouco tempo (de aviso);n4 m10 revisao
+I am pleased to inform you that...;Tenho o prazer de informar que...;n4 m10 revisao
+GOT IT!!!;CONSEGUI!!!;n4 m10 revisao
+Come and visit before.;Venha visitar antes.;n4 m10 revisao
+for emergencies;para emergências;n4 m10 revisao
+London first.;Londres primeiro.;n4 m10 revisao
