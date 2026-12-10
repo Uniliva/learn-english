@@ -66,6 +66,8 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 - **Margaret Doyle:** presidente do conselho (chair of the board) da Brightloop, mora em Londres. Não costuma comer sobremesa e comeu três fatias do bolo de rolo. Quer conhecer o Rafa (N3 M07).
 - **Mr. Doherty:** Frank Doherty, vizinho do último andar, uns 80 anos, viúvo, suspensórios. Vê tudo da janela. Guarda a chave reserva da Mrs. Kowalski na lata de biscoitos (N3 M08).
 - **Dessie:** dançarino do tea dance do Shelbourne, com ciúmes do Garda Brennan (N3 M08).
+- **Marta Ruiz:** desenvolvedora front-end de Sevilha, 26 anos, entrou na Brightloop em 13 de setembro. Fala rápido e alto, cumprimenta com dois beijinhos, almoçava às 15h e não se conforma com o sanduíche das 12h30. Rafa é o "buddy" dela (N3 M09).
+- **Bridget:** enfermeira que cantava músicas antigas em irlandês para a avó da Saoirse no hospital. Foi por causa dela que a Saoirse virou enfermeira (N3 M10).
 
 ---
 

@@ -232,8 +232,18 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [She must have left in a hurry](curso/nivel-3-intermediario/modulo-08-deve-ser/licao-03-she-must-have-left-in-a-hurry.md)
   - 🟢 [She looks as if she's twenty](curso/nivel-3-intermediario/modulo-08-deve-ser/licao-04-she-looks-as-if.md)
   - 🟢 [Revisão: Deve ser...](curso/nivel-3-intermediario/modulo-08-deve-ser/revisao.md)
-- ⚪ [Módulo 09: Choque cultural](curso/nivel-3-intermediario/modulo-09-choque-cultural/index.md)
-- ⚪ [Módulo 10: Primeiro date](curso/nivel-3-intermediario/modulo-10-primeiro-date/index.md)
+- 🟢 [Módulo 09: Choque cultural](curso/nivel-3-intermediario/modulo-09-choque-cultural/index.md)
+  - 🟢 [In Recife, we used to say 'opa!'](curso/nivel-3-intermediario/modulo-09-choque-cultural/licao-01-i-used-to-say-opa.md)
+  - 🟢 [I'm not used to thanking the bus driver](curso/nivel-3-intermediario/modulo-09-choque-cultural/licao-02-im-not-used-to-it.md)
+  - 🟢 [You'll get used to it](curso/nivel-3-intermediario/modulo-09-choque-cultural/licao-03-youll-get-used-to-it.md)
+  - 🟢 [Two kisses or a handshake?](curso/nivel-3-intermediario/modulo-09-choque-cultural/licao-04-two-kisses-or-a-handshake.md)
+  - 🟢 [Revisão: Choque cultural](curso/nivel-3-intermediario/modulo-09-choque-cultural/revisao.md)
+- 🟢 [Módulo 10: Primeiro date](curso/nivel-3-intermediario/modulo-10-primeiro-date/index.md)
+  - 🟢 [Lovely evening, isn't it?](curso/nivel-3-intermediario/modulo-10-primeiro-date/licao-01-lovely-evening-isnt-it.md)
+  - 🟢 [So, what do you think of Dublin?](curso/nivel-3-intermediario/modulo-10-primeiro-date/licao-02-what-do-you-think-of-dublin.md)
+  - 🟢 [So do I! Neither do I!](curso/nivel-3-intermediario/modulo-10-primeiro-date/licao-03-so-do-i.md)
+  - 🟢 [You'll text me, won't you?](curso/nivel-3-intermediario/modulo-10-primeiro-date/licao-04-youll-text-me-wont-you.md)
+  - 🟢 [Revisão: Primeiro date](curso/nivel-3-intermediario/modulo-10-primeiro-date/revisao.md)
 - ⚪ [Módulo 11: Reuniões](curso/nivel-3-intermediario/modulo-11-reunioes/index.md)
 
 ## [Nível 4: Intermediário avançado (B2)](curso/nivel-4-intermediario-avancado/index.md)
@@ -278,4 +288,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 175 prontas, 0 em rascunho.
+**Lições:** 185 prontas, 0 em rascunho.
