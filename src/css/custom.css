@@ -201,6 +201,30 @@ a.menu__link[href*='/nivel-5-']:not([href*='/modulo-'])::before { background: va
 
 /* blocos da lição */
 .bloco { margin: 2.4rem 0; }
+
+/* linha divisória entre as seções da lição */
+.markdown hr.divisor {
+  position: relative;
+  height: 1px;
+  margin: 2.6rem 1.5rem;
+  border: 0;
+  overflow: visible;
+  background: linear-gradient(to right, transparent, var(--nivel) 30%, var(--nivel) 70%, transparent);
+  opacity: 0.55;
+}
+.markdown hr.divisor::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  transform: translate(-50%, -50%) rotate(45deg);
+  background: var(--nivel);
+  box-shadow: 0 0 0 5px var(--ifm-background-color);
+}
+.markdown hr.divisor + .bloco { margin-top: 0; }
+.markdown .bloco:has(+ hr.divisor) { margin-bottom: 0; }
 .bloco > h2 { font-size: 1.35rem; margin: 0 0 0.9rem; }
 
 .bloco--lembra,

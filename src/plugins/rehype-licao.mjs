@@ -5,7 +5,8 @@
 // - nas lições, quebra de linha simples vira <br>;
 // - na cena, marca cada fala ("**Maya:** ...") e cada rubrica (*texto em itálico*);
 // - no 🔁 Lembra?, cada pergunta fica numa linha só, com a resposta escondida atrás
-//   de um botão de olho (sem JavaScript: um checkbox e CSS).
+//   de um botão de olho (sem JavaScript: um checkbox e CSS);
+// - nas lições, uma linha divisória (<hr class="divisor">) separa uma seção da outra.
 // O Markdown continua igual e legível no GitHub.
 
 const BLOCOS = [
@@ -181,7 +182,17 @@ export default function rehypeLicao() {
       if (meta && novos.indexOf(meta) < novos.findIndex((n) => n.tagName === 'section')) {
         meta.properties = {...meta.properties, className: ['licao-meta']};
       }
-      arvore.children = novos;
+      // linha divisória entre uma seção e a seguinte
+      const comDivisores = [];
+      let jaTeveSecao = false;
+      for (const n of novos) {
+        if (n.tagName === 'section') {
+          if (jaTeveSecao) comDivisores.push({type: 'element', tagName: 'hr', properties: {className: ['divisor']}, children: []});
+          jaTeveSecao = true;
+        }
+        comDivisores.push(n);
+      }
+      arvore.children = comDivisores;
       quebrasDeLinha(arvore);
     }
 
