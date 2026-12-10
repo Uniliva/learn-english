@@ -278,8 +278,18 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [What would you have done if I hadn't texted?](curso/nivel-4-intermediario-avancado/modulo-04-arrependimentos/licao-03-what-would-you-have-done.md)
   - 🟢 [If it hadn't been for you](curso/nivel-4-intermediario-avancado/modulo-04-arrependimentos/licao-04-if-it-hadnt-been-for-you.md)
   - 🟢 [Revisão: Arrependimentos](curso/nivel-4-intermediario-avancado/modulo-04-arrependimentos/revisao.md)
-- ⚪ [Módulo 05: Quem dera](curso/nivel-4-intermediario-avancado/modulo-05-quem-dera/index.md)
-- ⚪ [Módulo 06: Falando como nativo](curso/nivel-4-intermediario-avancado/modulo-06-como-nativo/index.md)
+- 🟢 [Módulo 05: Quem dera](curso/nivel-4-intermediario-avancado/modulo-05-quem-dera/index.md)
+  - 🟢 [I wish you could stay](curso/nivel-4-intermediario-avancado/modulo-05-quem-dera/licao-01-i-wish-you-could-stay.md)
+  - 🟢 [I wish I had told her](curso/nivel-4-intermediario-avancado/modulo-05-quem-dera/licao-02-i-wish-i-had-told-her.md)
+  - 🟢 [I wish it would stop raining](curso/nivel-4-intermediario-avancado/modulo-05-quem-dera/licao-03-i-wish-it-would-stop-raining.md)
+  - 🟢 [It's time you got up](curso/nivel-4-intermediario-avancado/modulo-05-quem-dera/licao-04-its-time-you-got-up.md)
+  - 🟢 [Revisão: Quem dera](curso/nivel-4-intermediario-avancado/modulo-05-quem-dera/revisao.md)
+- 🟢 [Módulo 06: Falando como nativo](curso/nivel-4-intermediario-avancado/modulo-06-como-nativo/index.md)
+  - 🟢 [Make a list, do the dishes](curso/nivel-4-intermediario-avancado/modulo-06-como-nativo/licao-01-make-or-do.md)
+  - 🟢 [Take a break. Have a seat.](curso/nivel-4-intermediario-avancado/modulo-06-como-nativo/licao-02-take-a-break.md)
+  - 🟢 [We're not calling it off!](curso/nivel-4-intermediario-avancado/modulo-06-como-nativo/licao-03-we-are-not-calling-it-off.md)
+  - 🟢 [It grew on me](curso/nivel-4-intermediario-avancado/modulo-06-como-nativo/licao-04-it-grew-on-me.md)
+  - 🟢 [Revisão: Falando como nativo](curso/nivel-4-intermediario-avancado/modulo-06-como-nativo/revisao.md)
 - ⚪ [Módulo 07: Conectando ideias](curso/nivel-4-intermediario-avancado/modulo-07-conectando-ideias/index.md)
 - ⚪ [Módulo 08: A apresentação](curso/nivel-4-intermediario-avancado/modulo-08-a-apresentacao/index.md)
 - ⚪ [Módulo 09: Notícias e debate](curso/nivel-4-intermediario-avancado/modulo-09-noticias-e-debate/index.md)
@@ -314,4 +324,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 210 prontas, 0 em rascunho.
+**Lições:** 220 prontas, 0 em rascunho.

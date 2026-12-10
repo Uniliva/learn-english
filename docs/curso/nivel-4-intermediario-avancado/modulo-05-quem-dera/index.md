@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Quem dera
 nivel: 4
 modulo: 05
-status: planejado
+status: pronto
 ---
 
 # Módulo 05: Quem dera
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: I wish you could stay](licao-01-i-wish-you-could-stay.md)
+- [Lição 02: I wish I had told her](licao-02-i-wish-i-had-told-her.md)
+- [Lição 03: I wish it would stop raining](licao-03-i-wish-it-would-stop-raining.md)
+- [Lição 04: It's time you got up](licao-04-its-time-you-got-up.md)
+- [Revisão do módulo](revisao.md)
