@@ -111,3 +111,115 @@ Rumours must be checked before they're repeated.;Boatos devem ser checados antes
 Best post-mortem of the year.;Melhor post-mortem do ano.;n4 m02 revisao
 It's about forty per cent done.;Está mais ou menos quarenta por cento feito.;n4 m02 revisao
 How am I going to explain this?;Como é que eu vou explicar isso?;n4 m02 revisao
+I've been working on it for three weeks.;Estou trabalhando nisso há três semanas.;n4 m03 l01
+How long have you been waiting?;Há quanto tempo você está esperando?;n4 m03 l01
+I've been trying to fix it alone.;Estou tentando resolver sozinho.;n4 m03 l01
+I haven't been sleeping well.;Não tenho dormido bem.;n4 m03 l01
+I've written forty tests.;Escrevi quarenta testes. (resultado);n4 m03 l01
+❌ I'm working here since February.;✅ I've been working here since February.;n4 m03 l01 erro-classico
+❌ I've been knowing him for years.;✅ I've known him for years.;n4 m03 l01 erro-classico
+Are we on track?;Estamos dentro do prazo?;n4 m03 l01
+We're behind schedule.;Estamos atrasados (no cronograma).;n4 m03 l01
+I thought I could catch up.;Achei que conseguiria recuperar o atraso.;n4 m03 l01
+You don't let people drown alone.;Você não deixa ninguém se afogar sozinho.;n4 m03 l01
+That's not a suggestion.;Isso não é uma sugestão.;n4 m03 l01
+Have you been baking?;Você andou assando alguma coisa?;n4 m03 l02
+You're soaked. Have you been cycling?;Você está encharcado. Andou de bicicleta?;n4 m03 l02
+It's been raining all day.;Choveu o dia todo. (e continua);n4 m03 l02
+Have you been crying?;Você andou chorando?;n4 m03 l02
+Who's been eating my crisps?;Quem andou comendo minhas batatinhas?;n4 m03 l02
+Someone's been sleeping in my bed!;Alguém andou dormindo na minha cama!;n4 m03 l02
+❌ It rains all day today.;✅ It's been raining all day.;n4 m03 l02 erro-classico
+I've been baking. x I've baked a cake.;Andei assando. (atividade) x Fiz um bolo. (resultado);n4 m03 l02
+Don't change the subject.;Não muda de assunto.;n4 m03 l02
+attempt number six;tentativa número seis;n4 m03 l02
+There's flour on the ceiling.;Tem farinha no teto.;n4 m03 l02
+I've been stress-eating.;Ando comendo por estresse.;n4 m03 l02
+By the time I realised, I had already built half of it.;Quando percebi, eu já tinha construído metade.;n4 m03 l03
+I had assumed that.;Eu tinha presumido isso.;n4 m03 l03
+They had already changed the format.;Eles já tinham mudado o formato.;n4 m03 l03
+It turned out that a contractor had created it.;Acabou que um terceirizado tinha criado.;n4 m03 l03
+Everybody had forgotten about it.;Todo mundo tinha esquecido dele.;n4 m03 l03
+The e-mail had gone to an old address.;O e-mail tinha ido para um endereço antigo.;n4 m03 l03
+❌ Yesterday I had gone to the cinema.;✅ Yesterday I went to the cinema.;n4 m03 l03 erro-classico
+❌ By the time I arrived, the meeting finished.;✅ By the time I arrived, the meeting had finished.;n4 m03 l03 erro-classico
+In hindsight...;Olhando para trás... / Em retrospecto...;n4 m03 l03
+Put like that...;Dito desse jeito...;n4 m03 l03
+No blame.;Sem culpados.;n4 m03 l03
+a contractor;um prestador de serviço terceirizado;n4 m03 l03
+It won't be fully ready on the 17th.;Não vai ficar totalmente pronto no dia 17.;n4 m03 l04
+We had been expecting one database.;A gente estava esperando um banco de dados só.;n4 m03 l04
+I had been building it on the wrong assumption.;Eu vinha construindo com uma premissa errada.;n4 m03 l04
+Half of it had to be rewritten.;Metade teve que ser reescrita.;n4 m03 l04
+That part is on me.;Essa parte é responsabilidade minha.;n4 m03 l04
+I'll flag a problem as soon as I see it.;Vou sinalizar um problema assim que eu vir.;n4 m03 l04
+Thank you for owning that.;Obrigada por assumir isso.;n4 m03 l04
+What we can deliver is...;O que conseguimos entregar é...;n4 m03 l04
+❌ I was working on it for two weeks when...;✅ I had been working on it for two weeks when...;n4 m03 l04 erro-classico
+😬 The provider messed up.;🙂 The provider had changed the format.;n4 m03 l04
+my leaving present;meu presente de despedida;n4 m03 l04
+Bad news doesn't get better with age.;Notícia ruim não melhora com o tempo.;n4 m03 l04
+The table has been working since Wednesday.;A tabela está funcionando desde quarta.;n4 m03 revisao
+We've been testing the numbers all week.;Estamos testando os números a semana toda.;n4 m03 revisao
+It had been storing amounts in cents.;Estava armazenando os valores em centavos.;n4 m03 revisao
+He's been very proud of himself since.;Ele está muito orgulhoso de si desde então.;n4 m03 revisao
+Two days before the deadline;Dois dias antes do prazo;n4 m03 revisao
+You had just asked her to repeat.;Você tinha acabado de pedir para ela repetir.;n4 m03 revisao
+You'd been awake since five.;Você estava acordado desde as cinco.;n4 m03 revisao
+What if I hadn't answered that e-mail?;E se eu não tivesse respondido aquele e-mail?;n4 m03 revisao
+If he hadn't overslept, I wouldn't have called him.;Se ele não tivesse perdido a hora, eu não teria ligado para ele.;n4 m04 l01
+If I had known, I would have come.;Se eu soubesse (tivesse sabido), teria vindo.;n4 m04 l01
+I'd have had a German flatmate.;Eu teria tido um colega de apartamento alemão.;n4 m04 l01
+It would have stayed down for hours.;Teria ficado fora do ar por horas.;n4 m04 l01
+I wouldn't have met you if...;Eu não teria te conhecido se...;n4 m04 l01
+❌ If I would have known...;✅ If I had known...;n4 m04 l01 erro-classico
+❌ I would of called.;✅ I would have called.;n4 m04 l01 erro-classico
+If I'd known, I'd have called. ('d = ?);1º 'd = had, 2º 'd = would;n4 m04 l01
+He overslept.;Ele perdeu a hora.;n4 m04 l01
+He's competitive.;Ele é competitivo.;n4 m04 l01
+Cheers! / Sláinte!;Saúde! (brinde);n4 m04 l01
+the butterfly effect;o efeito borboleta;n4 m04 l01
+If you hadn't gone, you wouldn't be a senior now.;Se você não tivesse ido, não seria sênior agora.;n4 m04 l02
+If I hadn't come back, I wouldn't be your grandmother.;Se eu não tivesse voltado, não seria sua avó.;n4 m04 l02
+If you weren't so stubborn, you'd have asked for help.;Se você não fosse tão teimoso, teria pedido ajuda.;n4 m04 l02
+If I were twenty again, I would have stayed longer.;Se eu tivesse vinte anos de novo, teria ficado mais.;n4 m04 l02
+❌ ...I wouldn't have been a senior now.;✅ ...I wouldn't be a senior now.;n4 m04 l02 erro-classico
+now / today → would + verbo;agora / hoje → would + verbo;n4 m04 l02
+last year → would have + particípio;ano passado → would have + particípio;n4 m04 l02
+stubborn;teimoso;n4 m04 l02
+Very strict.;Muito rígida.;n4 m04 l02
+Bad deal.;Mau negócio.;n4 m04 l02
+This is getting emotional.;Isso está ficando emocionante.;n4 m04 l02
+I will complain to the manager.;Vou reclamar com o gerente.;n4 m04 l02
+What would you have done if I hadn't texted you?;O que você teria feito se eu não tivesse te mandado mensagem?;n4 m04 l03
+Would you have come if...?;Você teria vindo se...?;n4 m04 l03
+Yes, I would. / No, I wouldn't.;Sim, teria. / Não, não teria.;n4 m04 l03
+I could have gone by train.;Eu poderia ter ido de trem.;n4 m04 l03
+I might have texted you.;Talvez eu tivesse te mandado mensagem.;n4 m04 l03
+If you'd asked me in September, I'd have said no.;Se você tivesse me perguntado em setembro, eu teria dito não.;n4 m04 l03
+❌ What did you would do...?;✅ What would you have done...?;n4 m04 l03 erro-classico
+It went live at 10 a.m.;Entrou no ar às 10h.;n4 m04 l03
+Eventually.;Uma hora. / Mais cedo ou mais tarde.;n4 m04 l03
+They want to meet you.;Eles querem te conhecer.;n4 m04 l03
+mulled wine;vinho quente (com especiarias);n4 m04 l03
+St Stephen's Day;26 de dezembro (feriado na Irlanda);n4 m04 l03
+If it hadn't been for you, I wouldn't be here.;Se não fosse por você, eu não estaria aqui.;n4 m04 l04
+If it weren't for you, this team wouldn't be a team.;Se não fosse por você, este time não seria um time.;n4 m04 l04
+If you hadn't taken a chance on me...;Se você não tivesse apostado em mim...;n4 m04 l04
+I'm glad I didn't hang up.;Ainda bem que eu não desliguei.;n4 m04 l04
+Thank goodness you didn't choose Tom.;Graças a Deus você não escolheu o Tom.;n4 m04 l04
+❌ If it wasn't you, I would have failed.;✅ If it hadn't been for you, I would have failed.;n4 m04 l04 erro-classico
+Safe travels.;Boa viagem.;n4 m04 l04
+Come back in one piece.;Volte inteira.;n4 m04 l04
+someone to look after him;alguém para cuidar dele;n4 m04 l04
+He's just in the wrong time zone.;Ele só está no fuso horário errado.;n4 m04 l04
+a leaving card;um cartão de despedida;n4 m04 l04
+Speech!;Discurso!;n4 m04 l04
+You think it's the end of the world. It isn't.;Você acha que é o fim do mundo. Não é.;n4 m04 revisao
+If I'd asked for help, I wouldn't have drowned alone.;Se eu tivesse pedido ajuda, não teria me afogado sozinho.;n4 m04 revisao
+Grandma is always right.;A vovó sempre tem razão.;n4 m04 revisao
+I'm glad I said yes to Dublin.;Ainda bem que eu disse sim a Dublin.;n4 m04 revisao
+If you'd told me a year ago, I wouldn't have believed you.;Se você tivesse me dito há um ano, eu não teria acreditado.;n4 m04 revisao
+See you in the mirror.;Te vejo no espelho.;n4 m04 revisao
+the arrivals hall;o saguão de desembarque;n4 m04 revisao
+I didn't have to complain to the manager.;Não precisei reclamar com o gerente.;n4 m04 revisao

@@ -266,8 +266,18 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [She asked me if I was happy here](curso/nivel-4-intermediario-avancado/modulo-02-ele-disse-que/licao-03-she-asked-me-if.md)
   - 🟢 [She promised to come back](curso/nivel-4-intermediario-avancado/modulo-02-ele-disse-que/licao-04-she-promised-to-come-back.md)
   - 🟢 [Revisão: Ele disse que...](curso/nivel-4-intermediario-avancado/modulo-02-ele-disse-que/revisao.md)
-- ⚪ [Módulo 03: Tempos perfeitos](curso/nivel-4-intermediario-avancado/modulo-03-tempos-perfeitos/index.md)
-- ⚪ [Módulo 04: Arrependimentos](curso/nivel-4-intermediario-avancado/modulo-04-arrependimentos/index.md)
+- 🟢 [Módulo 03: Tempos perfeitos](curso/nivel-4-intermediario-avancado/modulo-03-tempos-perfeitos/index.md)
+  - 🟢 [I've been working on it for three weeks](curso/nivel-4-intermediario-avancado/modulo-03-tempos-perfeitos/licao-01-ive-been-working-on-it.md)
+  - 🟢 [Have you been baking?](curso/nivel-4-intermediario-avancado/modulo-03-tempos-perfeitos/licao-02-have-you-been-baking.md)
+  - 🟢 [By the time I realised, I had already built half of it](curso/nivel-4-intermediario-avancado/modulo-03-tempos-perfeitos/licao-03-i-had-already-built-it.md)
+  - 🟢 [We had been expecting one database](curso/nivel-4-intermediario-avancado/modulo-03-tempos-perfeitos/licao-04-we-had-been-expecting.md)
+  - 🟢 [Revisão: Tempos perfeitos](curso/nivel-4-intermediario-avancado/modulo-03-tempos-perfeitos/revisao.md)
+- 🟢 [Módulo 04: Arrependimentos](curso/nivel-4-intermediario-avancado/modulo-04-arrependimentos/index.md)
+  - 🟢 [If I hadn't overslept...](curso/nivel-4-intermediario-avancado/modulo-04-arrependimentos/licao-01-if-i-hadnt-overslept.md)
+  - 🟢 [If you hadn't gone, you wouldn't be here now](curso/nivel-4-intermediario-avancado/modulo-04-arrependimentos/licao-02-i-wouldnt-be-here-now.md)
+  - 🟢 [What would you have done if I hadn't texted?](curso/nivel-4-intermediario-avancado/modulo-04-arrependimentos/licao-03-what-would-you-have-done.md)
+  - 🟢 [If it hadn't been for you](curso/nivel-4-intermediario-avancado/modulo-04-arrependimentos/licao-04-if-it-hadnt-been-for-you.md)
+  - 🟢 [Revisão: Arrependimentos](curso/nivel-4-intermediario-avancado/modulo-04-arrependimentos/revisao.md)
 - ⚪ [Módulo 05: Quem dera](curso/nivel-4-intermediario-avancado/modulo-05-quem-dera/index.md)
 - ⚪ [Módulo 06: Falando como nativo](curso/nivel-4-intermediario-avancado/modulo-06-como-nativo/index.md)
 - ⚪ [Módulo 07: Conectando ideias](curso/nivel-4-intermediario-avancado/modulo-07-conectando-ideias/index.md)
@@ -304,4 +314,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 200 prontas, 0 em rascunho.
+**Lições:** 210 prontas, 0 em rascunho.
