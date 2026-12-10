@@ -244,7 +244,13 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [So do I! Neither do I!](curso/nivel-3-intermediario/modulo-10-primeiro-date/licao-03-so-do-i.md)
   - 🟢 [You'll text me, won't you?](curso/nivel-3-intermediario/modulo-10-primeiro-date/licao-04-youll-text-me-wont-you.md)
   - 🟢 [Revisão: Primeiro date](curso/nivel-3-intermediario/modulo-10-primeiro-date/revisao.md)
-- ⚪ [Módulo 11: Reuniões](curso/nivel-3-intermediario/modulo-11-reunioes/index.md)
+- 🟢 [Módulo 11: Reuniões](curso/nivel-3-intermediario/modulo-11-reunioes/index.md)
+  - 🟢 [I'm not sure that's a good idea](curso/nivel-3-intermediario/modulo-11-reunioes/licao-01-im-not-sure-thats-a-good-idea.md)
+  - 🟢 [Sorry to interrupt, but...](curso/nivel-3-intermediario/modulo-11-reunioes/licao-02-sorry-to-interrupt.md)
+  - 🟢 [What if we tried a pilot first?](curso/nivel-3-intermediario/modulo-11-reunioes/licao-03-what-if-we-tried-a-pilot.md)
+  - 🟢 [So what you're saying is...](curso/nivel-3-intermediario/modulo-11-reunioes/licao-04-so-what-youre-saying-is.md)
+  - 🟢 [Revisão: Reuniões](curso/nivel-3-intermediario/modulo-11-reunioes/revisao.md)
+- 👾 [Chefão do nível](curso/nivel-3-intermediario/chefao.md)
 
 ## [Nível 4: Intermediário avançado (B2)](curso/nivel-4-intermediario-avancado/index.md)
 
@@ -288,4 +294,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 185 prontas, 0 em rascunho.
+**Lições:** 190 prontas, 0 em rascunho.
