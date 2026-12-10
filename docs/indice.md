@@ -290,8 +290,18 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [We're not calling it off!](curso/nivel-4-intermediario-avancado/modulo-06-como-nativo/licao-03-we-are-not-calling-it-off.md)
   - 🟢 [It grew on me](curso/nivel-4-intermediario-avancado/modulo-06-como-nativo/licao-04-it-grew-on-me.md)
   - 🟢 [Revisão: Falando como nativo](curso/nivel-4-intermediario-avancado/modulo-06-como-nativo/revisao.md)
-- ⚪ [Módulo 07: Conectando ideias](curso/nivel-4-intermediario-avancado/modulo-07-conectando-ideias/index.md)
-- ⚪ [Módulo 08: A apresentação](curso/nivel-4-intermediario-avancado/modulo-08-a-apresentacao/index.md)
+- 🟢 [Módulo 07: Conectando ideias](curso/nivel-4-intermediario-avancado/modulo-07-conectando-ideias/index.md)
+  - 🟢 [Although it was undocumented...](curso/nivel-4-intermediario-avancado/modulo-07-conectando-ideias/licao-01-although-it-was-late.md)
+  - 🟢 [Despite the delay](curso/nivel-4-intermediario-avancado/modulo-07-conectando-ideias/licao-02-despite-the-delay.md)
+  - 🟢 [However... whereas...](curso/nivel-4-intermediario-avancado/modulo-07-conectando-ideias/licao-03-however-whereas.md)
+  - 🟢 [Therefore, you'll present it](curso/nivel-4-intermediario-avancado/modulo-07-conectando-ideias/licao-04-therefore.md)
+  - 🟢 [Revisão: Conectando ideias](curso/nivel-4-intermediario-avancado/modulo-07-conectando-ideias/revisao.md)
+- 🟢 [Módulo 08: A apresentação](curso/nivel-4-intermediario-avancado/modulo-08-a-apresentacao/index.md)
+  - 🟢 [Today I'm going to talk about...](curso/nivel-4-intermediario-avancado/modulo-08-a-apresentacao/licao-01-today-im-going-to-talk-about.md)
+  - 🟢 [What saved us was a test](curso/nivel-4-intermediario-avancado/modulo-08-a-apresentacao/licao-02-what-saved-us-was.md)
+  - 🟢 [Slow down. Pause. Look at them.](curso/nivel-4-intermediario-avancado/modulo-08-a-apresentacao/licao-03-slow-down-and-pause.md)
+  - 🟢 [That's a great question](curso/nivel-4-intermediario-avancado/modulo-08-a-apresentacao/licao-04-thats-a-great-question.md)
+  - 🟢 [Revisão: A apresentação](curso/nivel-4-intermediario-avancado/modulo-08-a-apresentacao/revisao.md)
 - ⚪ [Módulo 09: Notícias e debate](curso/nivel-4-intermediario-avancado/modulo-09-noticias-e-debate/index.md)
 - ⚪ [Módulo 10: Burocracia](curso/nivel-4-intermediario-avancado/modulo-10-burocracia/index.md)
 
@@ -324,4 +334,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 220 prontas, 0 em rascunho.
+**Lições:** 230 prontas, 0 em rascunho.

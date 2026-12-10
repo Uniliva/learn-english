@@ -335,3 +335,115 @@ One day, you'll laugh first.;Um dia, você vai rir primeiro.;n4 m06 revisao
 The report is due on the 25th.;O relatório tem que ser entregue no dia 25.;n4 m06 revisao
 Copy me in.;Me coloca em cópia.;n4 m06 revisao
 with a red pen;com uma caneta vermelha;n4 m06 revisao
+Although the database was undocumented, we delivered on time.;Embora o banco não estivesse documentado, entregamos no prazo.;n4 m07 l01
+Even though I worked at night, the first version was wrong.;Mesmo trabalhando à noite, a primeira versão estava errada.;n4 m07 l01
+It was a bit loud, though.;Mas estava meio alto.;n4 m07 l01
+❌ Although it was late, but we finished.;✅ Although it was late, we finished.;n4 m07 l01 erro-classico
+❌ Although the delay, ...;✅ Although there was a delay, ...;n4 m07 l01 erro-classico
+Either "although" or "but". Never both.;Ou "although" ou "but". Nunca os dois.;n4 m07 l01
+with Maya in copy;com a Maya em cópia;n4 m07 l01
+Show the contrast.;Mostre o contraste.;n4 m07 l01
+How did she find the time?;Como ela arranjou tempo?;n4 m07 l01
+Thirty-four comments to go.;Faltam trinta e quatro comentários.;n4 m07 l01
+choppy writing;texto "picotado", sem fluidez;n4 m07 l01
+smoother;mais fluido;n4 m07 l01
+Despite the delay, we delivered phase one.;Apesar do atraso, entregamos a fase um.;n4 m07 l02
+In spite of the problems, the team kept going.;Apesar dos problemas, o time seguiu em frente.;n4 m07 l02
+Despite having three data sources...;Apesar de ter três fontes de dados...;n4 m07 l02
+Despite the fact that we had three sources...;Apesar do fato de termos três fontes...;n4 m07 l02
+Despite being tired, she finished.;Apesar de estar cansada, ela terminou.;n4 m07 l02
+❌ Despite of the rain...;✅ Despite the rain... / In spite of the rain...;n4 m07 l02 erro-classico
+❌ Despite it was raining...;✅ Although it was raining...;n4 m07 l02 erro-classico
+The team managed to redesign it.;O time conseguiu redesenhar.;n4 m07 l02
+To keep us humble.;Para a gente não ficar convencido.;n4 m07 l02
+the small budget;o orçamento pequeno;n4 m07 l02
+He did it out of spite.;Ele fez isso por despeito.;n4 m07 l02
+a very sad sandwich;um sanduíche muito triste;n4 m07 l02
+Option A is cheaper, whereas option B is faster.;A opção A é mais barata, enquanto a B é mais rápida.;n4 m07 l03
+However, the licence costs €40,000 a year.;Porém, a licença custa €40.000 por ano.;n4 m07 l03
+Nevertheless, we recommend option A.;Mesmo assim, recomendamos a opção A.;n4 m07 l03
+On the other hand, it would take three months.;Por outro lado, levaria três meses.;n4 m07 l03
+❌ On the other side, ...;✅ On the other hand, ...;n4 m07 l03 erro-classico
+❌ It's faster, however it's expensive.;✅ It's faster. However, it's expensive.;n4 m07 l03 erro-classico
+It reads like a shopping list.;Parece uma lista de compras (ao ler).;n4 m07 l03
+build it in-house;fazer internamente;n4 m07 l03
+The Wi-Fi here runs on hope.;O Wi-Fi aqui funciona na base da esperança.;n4 m07 l03
+a twisted ankle;um tornozelo torcido;n4 m07 l03
+a trade-off;uma troca (ganha de um lado, perde do outro);n4 m07 l03
+licence (noun, UK) / license (verb);licença (substantivo) / licenciar (verbo);n4 m07 l03
+Therefore, any solution must connect all three.;Portanto, qualquer solução deve conectar as três.;n4 m07 l04
+As a result, the total cost would be high.;Como resultado, o custo total seria alto.;n4 m07 l04
+Due to the small size of our team...;Devido ao tamanho pequeno do nosso time...;n4 m07 l04
+Because of this report, the board stopped asking.;Por causa deste relatório, o conselho parou de perguntar.;n4 m07 l04
+Since Maya is away, Priya will lead it.;Já que a Maya está fora, a Priya vai liderar.;n4 m07 l04
+..., which is why we recommend it.;..., e é por isso que o recomendamos.;n4 m07 l04
+Consequently, I suggest you start today.;Consequentemente, sugiro que você comece hoje.;n4 m07 l04
+❌ Because of it was late...;✅ Because it was late... / Because of the time...;n4 m07 l04 erro-classico
+❌ It was late therefore we left.;✅ It was late, so we left. / It was late. Therefore, we left.;n4 m07 l04 erro-classico
+without a single comment;sem um único comentário;n4 m07 l04
+And that's why I have a request.;E é por isso que tenho um pedido.;n4 m07 l04
+the whole company;a empresa inteira;n4 m07 l04
+The data turned out to be spread across three sources.;Acabou que os dados estavam espalhados em três fontes.;n4 m07 revisao
+The charts, however, are still in progress.;Os gráficos, porém, ainda estão em andamento.;n4 m07 revisao
+Despite this delay, the team is confident.;Apesar desse atraso, o time está confiante.;n4 m07 revisao
+Maintenance matters more than speed.;A manutenção importa mais que a velocidade.;n4 m07 revisao
+A presentation isn't a report read aloud.;Uma apresentação não é um relatório lido em voz alta.;n4 m07 revisao
+It's a terrible title.;É um título horrível.;n4 m07 revisao
+You've got a coach.;Você tem um treinador.;n4 m07 revisao
+making a room listen;fazer uma sala inteira prestar atenção;n4 m07 revisao
+Today I'm going to talk about...;Hoje vou falar sobre...;n4 m08 l01
+First, ... After that, ... Finally, ...;Primeiro, ... Depois disso, ... Por fim, ...;n4 m08 l01
+Let's move on to...;Vamos passar para...;n4 m08 l01
+That brings me to my second point.;Isso me leva ao meu segundo ponto.;n4 m08 l01
+As I mentioned earlier, ...;Como mencionei antes, ...;n4 m08 l01
+To sum up, ...;Resumindo, ...;n4 m08 l01
+I'm happy to take any questions.;Fico feliz em responder perguntas.;n4 m08 l01
+❌ I will present about the project.;✅ I'm going to talk about the project.;n4 m08 l01 erro-classico
+❌ Resuming, ...;✅ To sum up, ... / In short, ...;n4 m08 l01 erro-classico
+People need a map.;As pessoas precisam de um mapa.;n4 m08 l01
+the oldest rule in the book;a regra mais antiga que existe;n4 m08 l01
+Not more than ten (slides).;Não mais que dez (slides).;n4 m08 l01
+What saved us was a test.;O que nos salvou foi um teste.;n4 m08 l02
+It was a test that saved us.;Foi um teste que nos salvou.;n4 m08 l02
+It was Owen who spotted the mistake.;Foi o Owen que achou o erro.;n4 m08 l02
+What we need is a process, not a hero.;O que precisamos é de um processo, não de um herói.;n4 m08 l02
+We did test it. With real data.;A gente testou sim. Com dados reais.;n4 m08 l02
+The thing is, people don't remember slides.;A questão é que as pessoas não lembram de slides.;n4 m08 l02
+❌ What saved us were a test.;✅ What saved us was a test.;n4 m08 l02 erro-classico
+❌ We did tested it.;✅ We did test it.;n4 m08 l02 erro-classico
+Where's the punch?;Cadê o impacto?;n4 m08 l02
+It's all flat.;Está tudo sem ênfase.;n4 m08 l02
+Say it before he asks.;Diga antes que ele pergunte.;n4 m08 l02
+a sticky note;um post-it;n4 m08 l02
+Slow down. Pause. Look at the person.;Vá devagar. Pause. Olhe para a pessoa.;n4 m08 l03
+The silence is working for you.;O silêncio está a seu favor.;n4 m08 l03
+When I'm nervous, I speak fast.;Quando fico nervoso, falo rápido.;n4 m08 l03
+You're speaking like the bus timetable.;Você está falando como a tabela do ônibus.;n4 m08 l03
+I didn't get a word.;Não entendi uma palavra.;n4 m08 l03
+Punch the contrast.;Dê força ao contraste.;n4 m08 l03
+How many of you have ever...?;Quantos de vocês já...?;n4 m08 l03
+Wake them up.;Acorde-os.;n4 m08 l03
+for moral support;para dar apoio moral;n4 m08 l03
+content words x function words;palavras de conteúdo (fortes) x palavras gramaticais (fracas);n4 m08 l03
+Forty minutes. Two thousand payments. One line of code.;Quarenta minutos. Dois mil pagamentos. Uma linha de código.;n4 m08 l03
+That's your opening.;Essa é a sua abertura.;n4 m08 l03
+That's a great question.;Ótima pergunta.;n4 m08 l04
+I'm glad you asked.;Que bom que você perguntou.;n4 m08 l04
+If I understand correctly, you're asking whether...;Se entendi bem, você está perguntando se...;n4 m08 l04
+I'm afraid I don't know the exact answer.;Infelizmente não sei a resposta exata.;n4 m08 l04
+I'll get back to you on that by Monday.;Te dou um retorno sobre isso até segunda.;n4 m08 l04
+Does that answer your question?;Isso responde à sua pergunta?;n4 m08 l04
+Let me think about that for a second.;Deixa eu pensar nisso um segundo.;n4 m08 l04
+❌ I will give you a return.;✅ I'll get back to you.;n4 m08 l04 erro-classico
+If you could go back, what would you do differently?;Se pudesse voltar, o que faria diferente?;n4 m08 l04
+Help yourselves.;Sirvam-se.;n4 m08 l04
+We have ten minutes for questions.;Temos dez minutos para perguntas.;n4 m08 l04
+a walking boot;uma bota ortopédica;n4 m08 l04
+As promised, I'm getting back to you.;Como prometido, estou dando um retorno.;n4 m08 revisao
+I'd be happy to have a call.;Ficaria feliz em fazer uma ligação.;n4 m08 revisao
+a follow-up that actually follows up;um retorno que realmente retorna;n4 m08 revisao
+Would you consider presenting it in London?;Você consideraria apresentar em Londres?;n4 m08 revisao
+Kind regards,;Atenciosamente,;n4 m08 revisao
+We'll all be out of a job.;Vamos todos ficar sem emprego.;n4 m08 revisao
+Apparently, ...;Pelo jeito... / Dizem que...;n4 m08 revisao
+Somebody has to tell it what to build.;Alguém tem que dizer a ela o que construir.;n4 m08 revisao
