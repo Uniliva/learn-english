@@ -25,4 +25,4 @@ cefr: B1
 
 ## Ao terminar este nível
 
-Faça o chefão (`chefao.md`). Se acertar 80% ou mais, siga para o próximo nível. Se não, volte às revisões dos módulos em que errou mais.
+Faça o [chefão do Nível 3](chefao.md). Se acertar 80% ou mais, siga para o próximo nível. Se não, volte às revisões dos módulos em que errou mais.

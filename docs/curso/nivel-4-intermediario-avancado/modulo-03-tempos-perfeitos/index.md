@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Tempos perfeitos
 nivel: 4
 modulo: 03
-status: planejado
+status: pronto
 ---
 
 # Módulo 03: Tempos perfeitos
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: I've been working on it for three weeks](licao-01-ive-been-working-on-it.md)
+- [Lição 02: Have you been baking?](licao-02-have-you-been-baking.md)
+- [Lição 03: By the time I realised, I had already built half of it](licao-03-i-had-already-built-it.md)
+- [Lição 04: We had been expecting one database](licao-04-we-had-been-expecting.md)
+- [Revisão do módulo](revisao.md)

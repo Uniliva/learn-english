@@ -1,0 +1,561 @@
+frente;verso;tags
+A config file was changed.;Um arquivo de configuração foi alterado.;n4 m01 l01
+The problem was found at five.;O problema foi encontrado às cinco.;n4 m01 l01
+The system was restored in forty minutes.;O sistema foi restabelecido em quarenta minutos.;n4 m01 l01
+The customers were contacted.;Os clientes foram contatados.;n4 m01 l01
+No money was lost.;Nenhum dinheiro foi perdido.;n4 m01 l01
+It was stopped by a test.;Foi interrompido por um teste.;n4 m01 l01
+❌ The file changed by me.;✅ The file was changed by me.;n4 m01 l01 erro-classico
+❌ The money was losed.;✅ The money was lost.;n4 m01 l01 erro-classico
+The system went down.;O sistema caiu. (ativa, não passiva);n4 m01 l01
+in your own words;com suas próprias palavras;n4 m01 l01
+by you, I'm told;por você, pelo que me disseram;n4 m01 l01
+the chair of the board;o/a presidente do conselho;n4 m01 l01
+How is it made?;Como isso é feito?;n4 m01 l02
+The incident is reported in the channel.;O incidente é reportado no canal.;n4 m01 l02
+Customers are informed within thirty minutes.;Os clientes são informados em até trinta minutos.;n4 m01 l02
+Nobody is blamed.;Ninguém é culpado.;n4 m01 l02
+It's reviewed by the whole team.;É revisado pelo time todo.;n4 m01 l02
+It's baked for five minutes.;É assado por cinco minutos.;n4 m01 l02
+It's rolled while it's hot.;É enrolado ainda quente.;n4 m01 l02
+It's called bolo de rolo.;Se chama bolo de rolo.;n4 m01 l02
+❌ How do you call this in English?;✅ What's this called in English?;n4 m01 l02 erro-classico
+It's made with guava paste.;É feito com goiabada.;n4 m01 l02
+English is spoken here.;Fala-se inglês aqui.;n4 m01 l02
+That's why it takes all afternoon.;Por isso leva a tarde toda.;n4 m01 l02
+It's being tested right now.;Está sendo testado agora.;n4 m01 l03
+Payments are being sent to the new provider.;Pagamentos estão sendo enviados ao novo provedor.;n4 m01 l03
+Twelve hundred payments have been processed so far.;Mil e duzentos pagamentos foram processados até agora.;n4 m01 l03
+Has anything been broken yet?;Alguma coisa já foi quebrada?;n4 m01 l03
+Have they been told?;Eles foram avisados?;n4 m01 l03
+The card had been cancelled.;O cartão tinha sido cancelado.;n4 m01 l03
+Some decisions have been made.;Algumas decisões foram tomadas.;n4 m01 l03
+❌ The payments are been sent.;✅ The payments are being sent.;n4 m01 l03 erro-classico
+❌ It has being fixed.;✅ It has been fixed.;n4 m01 l03 erro-classico
+being x been;sendo (em andamento) x sido (concluído);n4 m01 l03
+You won't notice a thing.;Você não vai notar nada.;n4 m01 l03
+I love boring.;Eu amo quando é chato (sem surpresas).;n4 m01 l03
+It will be announced on Thursday.;Vai ser anunciado na quinta.;n4 m01 l04
+It's going to be adopted by the whole company.;Vai ser adotado pela empresa inteira.;n4 m01 l04
+It should be reviewed every six months.;Deve ser revisado a cada seis meses.;n4 m01 l04
+It must be kept secret.;Tem que ser mantido em segredo.;n4 m01 l04
+It can be done.;Pode ser feito. / Dá para fazer.;n4 m01 l04
+You're being promoted.;Você está sendo promovido.;n4 m01 l04
+I got promoted!;Fui promovido!;n4 m01 l04
+Will I get paid more?;Vou ganhar mais?;n4 m01 l04
+❌ It will announced.;✅ It will be announced.;n4 m01 l04 erro-classico
+❌ It must to be kept secret.;✅ It must be kept secret.;n4 m01 l04 erro-classico
+By whom?;Por quem?;n4 m01 l04
+Your salary will be reviewed. Upwards.;Seu salário vai ser revisto. Para cima.;n4 m01 l04
+The pilot was completed last week.;O piloto foi concluído na semana passada.;n4 m01 revisao
+No errors were found.;Nenhum erro foi encontrado.;n4 m01 revisao
+It's being adopted by every team.;Está sendo adotado por todos os times.;n4 m01 revisao
+We're delighted to announce that...;Temos o prazer de anunciar que...;n4 m01 revisao
+Rafa has been promoted.;O Rafa foi promovido.;n4 m01 revisao
+A bigger problem was prevented.;Um problema maior foi evitado.;n4 m01 revisao
+Well deserved!;Muito merecido!;n4 m01 revisao
+The budget had already been approved.;O orçamento já tinha sido aprovado.;n4 m01 revisao
+He said Maya was leaving.;Ele disse que a Maya estava saindo.;n4 m02 l01
+She said she couldn't come.;Ela disse que não poderia vir.;n4 m02 l01
+She said she'd be away for a while.;Ela disse que ia ficar fora por um tempo.;n4 m02 l01
+He said the budget had been approved.;Ele disse que o orçamento tinha sido aprovado.;n4 m02 l01
+She said she'd seen Maya.;Ela disse que tinha visto a Maya.;n4 m02 l01
+❌ He said me that...;✅ He said that... / He told me that...;n4 m02 l01 erro-classico
+❌ She said she will be away.;✅ She said she would be away.;n4 m02 l01 erro-classico
+I overheard Ronan.;Ouvi o Ronan sem querer.;n4 m02 l01
+"he said, she said";disse me disse;n4 m02 l01
+tomorrow → the next day;amanhã → no dia seguinte (no discurso indireto);n4 m02 l01
+Nobody has actually talked to her.;Ninguém falou com ela de fato.;n4 m02 l01
+No reason!;Por nada!;n4 m02 l01
+What did you tell him?;O que você disse a ele?;n4 m02 l02
+What did he say to you?;O que ele te disse?;n4 m02 l02
+I never said that.;Eu nunca disse isso.;n4 m02 l02
+Tell me the truth.;Me conta a verdade.;n4 m02 l02
+❌ Say me the truth.;✅ Tell me the truth.;n4 m02 l02 erro-classico
+❌ She told that she was tired.;✅ She said (that) she was tired.;n4 m02 l02 erro-classico
+tell a lie / tell a joke / tell the time;mentir / contar uma piada / dizer as horas;n4 m02 l02
+say sorry / say goodbye;pedir desculpa / se despedir;n4 m02 l02
+It's confidential.;É confidencial.;n4 m02 l02
+I've already said too much.;Já falei demais.;n4 m02 l02
+He should know better.;Ele deveria ter mais juízo.;n4 m02 l02
+Moved, not cut.;Remanejado, não cortado.;n4 m02 l02
+She asked me if I was happy here.;Ela me perguntou se eu estava feliz aqui.;n4 m02 l03
+She asked me what I would change.;Ela me perguntou o que eu mudaria.;n4 m02 l03
+She asked me whether I'd ever thought about it.;Ela me perguntou se eu já tinha pensado nisso.;n4 m02 l03
+I asked her why she was asking.;Perguntei por que ela estava perguntando.;n4 m02 l03
+She told me to wait until Thursday.;Ela me disse para esperar até quinta.;n4 m02 l03
+She asked me not to tell anyone.;Ela me pediu para não contar a ninguém.;n4 m02 l03
+❌ She asked me what did I want.;✅ She asked me what I wanted.;n4 m02 l03 erro-classico
+❌ She asked me to don't tell.;✅ She asked me not to tell.;n4 m02 l03 erro-classico
+a one-to-one;uma reunião individual (gestor + pessoa);n4 m02 l03
+You've been there for ages.;Vocês estão aí há séculos.;n4 m02 l03
+We guessed.;A gente adivinhou.;n4 m02 l03
+That's a bad sign.;Isso é mau sinal.;n4 m02 l03
+She promised to come back.;Ela prometeu voltar.;n4 m02 l04
+He denied telling anyone.;Ele negou ter contado a alguém.;n4 m02 l04
+He admitted telling Marta.;Ele admitiu ter contado à Marta.;n4 m02 l04
+Ronan apologised for starting the rumour.;O Ronan pediu desculpas por começar o boato.;n4 m02 l04
+She warned us not to break production.;Ela nos avisou para não quebrar a produção.;n4 m02 l04
+Priya agreed to be acting team lead.;A Priya aceitou ser líder interina.;n4 m02 l04
+I refuse to answer that question.;Eu me recuso a responder essa pergunta.;n4 m02 l04
+Owen insisted that he'd said "moved".;O Owen insistiu que tinha dito "remanejado".;n4 m02 l04
+❌ He denied to tell anyone.;✅ He denied telling anyone.;n4 m02 l04 erro-classico
+❌ She explained me the plan.;✅ She explained the plan to me.;n4 m02 l04 erro-classico
+a sabbatical;uma licença sabática;n4 m02 l04
+acting team lead;líder de time interino(a);n4 m02 l04
+A rumour spread through the office.;Um boato se espalhou pelo escritório.;n4 m02 revisao
+It was overheard by Rafa.;Foi ouvido (sem querer) pelo Rafa.;n4 m02 revisao
+He refused to say where.;Ele se recusou a dizer onde.;n4 m02 revisao
+the root cause;a causa raiz;n4 m02 revisao
+Rumours must be checked before they're repeated.;Boatos devem ser checados antes de serem repetidos.;n4 m02 revisao
+Best post-mortem of the year.;Melhor post-mortem do ano.;n4 m02 revisao
+It's about forty per cent done.;Está mais ou menos quarenta por cento feito.;n4 m02 revisao
+How am I going to explain this?;Como é que eu vou explicar isso?;n4 m02 revisao
+I've been working on it for three weeks.;Estou trabalhando nisso há três semanas.;n4 m03 l01
+How long have you been waiting?;Há quanto tempo você está esperando?;n4 m03 l01
+I've been trying to fix it alone.;Estou tentando resolver sozinho.;n4 m03 l01
+I haven't been sleeping well.;Não tenho dormido bem.;n4 m03 l01
+I've written forty tests.;Escrevi quarenta testes. (resultado);n4 m03 l01
+❌ I'm working here since February.;✅ I've been working here since February.;n4 m03 l01 erro-classico
+❌ I've been knowing him for years.;✅ I've known him for years.;n4 m03 l01 erro-classico
+Are we on track?;Estamos dentro do prazo?;n4 m03 l01
+We're behind schedule.;Estamos atrasados (no cronograma).;n4 m03 l01
+I thought I could catch up.;Achei que conseguiria recuperar o atraso.;n4 m03 l01
+You don't let people drown alone.;Você não deixa ninguém se afogar sozinho.;n4 m03 l01
+That's not a suggestion.;Isso não é uma sugestão.;n4 m03 l01
+Have you been baking?;Você andou assando alguma coisa?;n4 m03 l02
+You're soaked. Have you been cycling?;Você está encharcado. Andou de bicicleta?;n4 m03 l02
+It's been raining all day.;Choveu o dia todo. (e continua);n4 m03 l02
+Have you been crying?;Você andou chorando?;n4 m03 l02
+Who's been eating my crisps?;Quem andou comendo minhas batatinhas?;n4 m03 l02
+Someone's been sleeping in my bed!;Alguém andou dormindo na minha cama!;n4 m03 l02
+❌ It rains all day today.;✅ It's been raining all day.;n4 m03 l02 erro-classico
+I've been baking. x I've baked a cake.;Andei assando. (atividade) x Fiz um bolo. (resultado);n4 m03 l02
+Don't change the subject.;Não muda de assunto.;n4 m03 l02
+attempt number six;tentativa número seis;n4 m03 l02
+There's flour on the ceiling.;Tem farinha no teto.;n4 m03 l02
+I've been stress-eating.;Ando comendo por estresse.;n4 m03 l02
+By the time I realised, I had already built half of it.;Quando percebi, eu já tinha construído metade.;n4 m03 l03
+I had assumed that.;Eu tinha presumido isso.;n4 m03 l03
+They had already changed the format.;Eles já tinham mudado o formato.;n4 m03 l03
+It turned out that a contractor had created it.;Acabou que um terceirizado tinha criado.;n4 m03 l03
+Everybody had forgotten about it.;Todo mundo tinha esquecido dele.;n4 m03 l03
+The e-mail had gone to an old address.;O e-mail tinha ido para um endereço antigo.;n4 m03 l03
+❌ Yesterday I had gone to the cinema.;✅ Yesterday I went to the cinema.;n4 m03 l03 erro-classico
+❌ By the time I arrived, the meeting finished.;✅ By the time I arrived, the meeting had finished.;n4 m03 l03 erro-classico
+In hindsight...;Olhando para trás... / Em retrospecto...;n4 m03 l03
+Put like that...;Dito desse jeito...;n4 m03 l03
+No blame.;Sem culpados.;n4 m03 l03
+a contractor;um prestador de serviço terceirizado;n4 m03 l03
+It won't be fully ready on the 17th.;Não vai ficar totalmente pronto no dia 17.;n4 m03 l04
+We had been expecting one database.;A gente estava esperando um banco de dados só.;n4 m03 l04
+I had been building it on the wrong assumption.;Eu vinha construindo com uma premissa errada.;n4 m03 l04
+Half of it had to be rewritten.;Metade teve que ser reescrita.;n4 m03 l04
+That part is on me.;Essa parte é responsabilidade minha.;n4 m03 l04
+I'll flag a problem as soon as I see it.;Vou sinalizar um problema assim que eu vir.;n4 m03 l04
+Thank you for owning that.;Obrigada por assumir isso.;n4 m03 l04
+What we can deliver is...;O que conseguimos entregar é...;n4 m03 l04
+❌ I was working on it for two weeks when...;✅ I had been working on it for two weeks when...;n4 m03 l04 erro-classico
+😬 The provider messed up.;🙂 The provider had changed the format.;n4 m03 l04
+my leaving present;meu presente de despedida;n4 m03 l04
+Bad news doesn't get better with age.;Notícia ruim não melhora com o tempo.;n4 m03 l04
+The table has been working since Wednesday.;A tabela está funcionando desde quarta.;n4 m03 revisao
+We've been testing the numbers all week.;Estamos testando os números a semana toda.;n4 m03 revisao
+It had been storing amounts in cents.;Estava armazenando os valores em centavos.;n4 m03 revisao
+He's been very proud of himself since.;Ele está muito orgulhoso de si desde então.;n4 m03 revisao
+Two days before the deadline;Dois dias antes do prazo;n4 m03 revisao
+You had just asked her to repeat.;Você tinha acabado de pedir para ela repetir.;n4 m03 revisao
+You'd been awake since five.;Você estava acordado desde as cinco.;n4 m03 revisao
+What if I hadn't answered that e-mail?;E se eu não tivesse respondido aquele e-mail?;n4 m03 revisao
+If he hadn't overslept, I wouldn't have called him.;Se ele não tivesse perdido a hora, eu não teria ligado para ele.;n4 m04 l01
+If I had known, I would have come.;Se eu soubesse (tivesse sabido), teria vindo.;n4 m04 l01
+I'd have had a German flatmate.;Eu teria tido um colega de apartamento alemão.;n4 m04 l01
+It would have stayed down for hours.;Teria ficado fora do ar por horas.;n4 m04 l01
+I wouldn't have met you if...;Eu não teria te conhecido se...;n4 m04 l01
+❌ If I would have known...;✅ If I had known...;n4 m04 l01 erro-classico
+❌ I would of called.;✅ I would have called.;n4 m04 l01 erro-classico
+If I'd known, I'd have called. ('d = ?);1º 'd = had, 2º 'd = would;n4 m04 l01
+He overslept.;Ele perdeu a hora.;n4 m04 l01
+He's competitive.;Ele é competitivo.;n4 m04 l01
+Cheers! / Sláinte!;Saúde! (brinde);n4 m04 l01
+the butterfly effect;o efeito borboleta;n4 m04 l01
+If you hadn't gone, you wouldn't be a senior now.;Se você não tivesse ido, não seria sênior agora.;n4 m04 l02
+If I hadn't come back, I wouldn't be your grandmother.;Se eu não tivesse voltado, não seria sua avó.;n4 m04 l02
+If you weren't so stubborn, you'd have asked for help.;Se você não fosse tão teimoso, teria pedido ajuda.;n4 m04 l02
+If I were twenty again, I would have stayed longer.;Se eu tivesse vinte anos de novo, teria ficado mais.;n4 m04 l02
+❌ ...I wouldn't have been a senior now.;✅ ...I wouldn't be a senior now.;n4 m04 l02 erro-classico
+now / today → would + verbo;agora / hoje → would + verbo;n4 m04 l02
+last year → would have + particípio;ano passado → would have + particípio;n4 m04 l02
+stubborn;teimoso;n4 m04 l02
+Very strict.;Muito rígida.;n4 m04 l02
+Bad deal.;Mau negócio.;n4 m04 l02
+This is getting emotional.;Isso está ficando emocionante.;n4 m04 l02
+I will complain to the manager.;Vou reclamar com o gerente.;n4 m04 l02
+What would you have done if I hadn't texted you?;O que você teria feito se eu não tivesse te mandado mensagem?;n4 m04 l03
+Would you have come if...?;Você teria vindo se...?;n4 m04 l03
+Yes, I would. / No, I wouldn't.;Sim, teria. / Não, não teria.;n4 m04 l03
+I could have gone by train.;Eu poderia ter ido de trem.;n4 m04 l03
+I might have texted you.;Talvez eu tivesse te mandado mensagem.;n4 m04 l03
+If you'd asked me in September, I'd have said no.;Se você tivesse me perguntado em setembro, eu teria dito não.;n4 m04 l03
+❌ What did you would do...?;✅ What would you have done...?;n4 m04 l03 erro-classico
+It went live at 10 a.m.;Entrou no ar às 10h.;n4 m04 l03
+Eventually.;Uma hora. / Mais cedo ou mais tarde.;n4 m04 l03
+They want to meet you.;Eles querem te conhecer.;n4 m04 l03
+mulled wine;vinho quente (com especiarias);n4 m04 l03
+St Stephen's Day;26 de dezembro (feriado na Irlanda);n4 m04 l03
+If it hadn't been for you, I wouldn't be here.;Se não fosse por você, eu não estaria aqui.;n4 m04 l04
+If it weren't for you, this team wouldn't be a team.;Se não fosse por você, este time não seria um time.;n4 m04 l04
+If you hadn't taken a chance on me...;Se você não tivesse apostado em mim...;n4 m04 l04
+I'm glad I didn't hang up.;Ainda bem que eu não desliguei.;n4 m04 l04
+Thank goodness you didn't choose Tom.;Graças a Deus você não escolheu o Tom.;n4 m04 l04
+❌ If it wasn't you, I would have failed.;✅ If it hadn't been for you, I would have failed.;n4 m04 l04 erro-classico
+Safe travels.;Boa viagem.;n4 m04 l04
+Come back in one piece.;Volte inteira.;n4 m04 l04
+someone to look after him;alguém para cuidar dele;n4 m04 l04
+He's just in the wrong time zone.;Ele só está no fuso horário errado.;n4 m04 l04
+a leaving card;um cartão de despedida;n4 m04 l04
+Speech!;Discurso!;n4 m04 l04
+You think it's the end of the world. It isn't.;Você acha que é o fim do mundo. Não é.;n4 m04 revisao
+If I'd asked for help, I wouldn't have drowned alone.;Se eu tivesse pedido ajuda, não teria me afogado sozinho.;n4 m04 revisao
+Grandma is always right.;A vovó sempre tem razão.;n4 m04 revisao
+I'm glad I said yes to Dublin.;Ainda bem que eu disse sim a Dublin.;n4 m04 revisao
+If you'd told me a year ago, I wouldn't have believed you.;Se você tivesse me dito há um ano, eu não teria acreditado.;n4 m04 revisao
+See you in the mirror.;Te vejo no espelho.;n4 m04 revisao
+the arrivals hall;o saguão de desembarque;n4 m04 revisao
+I didn't have to complain to the manager.;Não precisei reclamar com o gerente.;n4 m04 revisao
+I wish you could stay.;Queria que você pudesse ficar.;n4 m05 l01
+I wish I could.;Eu bem que queria.;n4 m05 l01
+I wish Recife were closer.;Quem dera Recife fosse mais perto.;n4 m05 l01
+I wish I didn't have to go back.;Queria não ter que voltar.;n4 m05 l01
+I wish I lived here.;Quem dera eu morasse aqui.;n4 m05 l01
+I hope she comes to Recife.;Espero que ela vá a Recife.;n4 m05 l01
+❌ I wish you can stay.;✅ I wish you could stay.;n4 m05 l01 erro-classico
+❌ I wish you have a good trip.;✅ I hope you have a good trip.;n4 m05 l01 erro-classico
+leftovers;as sobras (de comida);n4 m05 l01
+a fortnight;duas semanas (quinze dias);n4 m05 l01
+That was madness.;Aquilo foi uma loucura.;n4 m05 l01
+I approve.;Eu aprovo.;n4 m05 l01
+I wish I had told her.;Queria ter contado a ela.;n4 m05 l02
+I wish I hadn't worked on the 29th.;Queria não ter trabalhado no dia 29.;n4 m05 l02
+If only I had taken that day off!;Se ao menos eu tivesse tirado aquele dia de folga!;n4 m05 l02
+If only I hadn't been such a coward.;Se ao menos eu não tivesse sido tão covarde.;n4 m05 l02
+I wish I'd been brave for ten seconds.;Queria ter tido coragem por dez segundos.;n4 m05 l02
+❌ I wish I told her yesterday.;✅ I wish I had told her yesterday.;n4 m05 l02 erro-classico
+❌ I wish I would have gone.;✅ I wish I had gone.;n4 m05 l02 erro-classico
+almost as good as mine;quase tão bom quanto o meu;n4 m05 l02
+the secret ingredient;o ingrediente secreto;n4 m05 l02
+She turned around and waved.;Ela se virou e acenou.;n4 m05 l02
+Before I change my mind.;Antes que eu mude de ideia.;n4 m05 l02
+That was the worst goodbye I've ever seen.;Foi a pior despedida que eu já vi.;n4 m05 l02
+I wish it would stop raining.;Queria que parasse de chover.;n4 m05 l03
+I wish the sun would come out.;Queria que o sol aparecesse.;n4 m05 l03
+I wish you wouldn't play at 2 a.m.;Queria que você não tocasse às 2 da manhã.;n4 m05 l03
+I wish people would update their tickets.;Queria que as pessoas atualizassem os tickets.;n4 m05 l03
+If only Grandma would call!;Se ao menos a vovó ligasse!;n4 m05 l03
+❌ I wish I would be taller.;✅ I wish I were taller.;n4 m05 l03 erro-classico
+❌ I wish it would be summer.;✅ I wish it were summer.;n4 m05 l03 erro-classico
+January blues;a tristeza de janeiro;n4 m05 l03
+staring out of the window;olhando fixamente pela janela;n4 m05 l03
+They've been talking every day since.;Estão conversando todo dia desde então.;n4 m05 l03
+You need a plan.;Você precisa de um plano.;n4 m05 l03
+like a Victorian widow;como uma viúva vitoriana (exagero dramático);n4 m05 l03
+It's time you got up.;Está na hora de você levantar.;n4 m05 l04
+It's high time somebody said something.;Já passou da hora de alguém dizer alguma coisa.;n4 m05 l04
+It's time to go.;Está na hora de ir.;n4 m05 l04
+I'd rather stay in bed.;Prefiro ficar na cama.;n4 m05 l04
+I'd rather cook feijoada than eat sandwiches alone.;Prefiro fazer feijoada a comer sanduíche sozinho.;n4 m05 l04
+I'd rather you didn't tell anyone.;Preferia que você não contasse a ninguém.;n4 m05 l04
+❌ I'd rather to stay.;✅ I'd rather stay.;n4 m05 l04 erro-classico
+❌ I prefer coffee than tea.;✅ I prefer coffee to tea.;n4 m05 l04 erro-classico
+❌ It's time you go to bed.;✅ It's time you went to bed.;n4 m05 l04 erro-classico
+You'll find an excuse.;Você vai arranjar uma desculpa.;n4 m05 l04
+The beans need to soak all night.;O feijão precisa ficar de molho a noite toda.;n4 m05 l04
+a backup plan;um plano B;n4 m05 l04
+I wish you'd been here today.;Queria que você tivesse estado aqui hoje.;n4 m05 revisao
+She'd rather not tell anyone.;Ela prefere não contar a ninguém.;n4 m05 revisao
+It's time I stopped saying "if only".;Está na hora de eu parar de dizer "se ao menos".;n4 m05 revisao
+I'd rather have lunch here than be sad alone.;Prefiro almoçar aqui a ficar triste sozinho.;n4 m05 revisao
+It's none of your business.;Não é da sua conta.;n4 m05 revisao
+You're having me on.;Você está me zoando. (Irlanda/UK);n4 m05 revisao
+You got my joke!;Você entendeu a minha piada!;n4 m05 revisao
+a gig;um show (de banda);n4 m05 revisao
+make a decision;tomar uma decisão;n4 m06 l01
+make a mistake;cometer um erro;n4 m06 l01
+make a list;fazer uma lista;n4 m06 l01
+make money;ganhar dinheiro;n4 m06 l01
+make the bed;arrumar a cama;n4 m06 l01
+do the dishes;lavar a louça;n4 m06 l01
+do me a favour;me fazer um favor;n4 m06 l01
+do your best;fazer o seu melhor;n4 m06 l01
+do the sound check;fazer a passagem de som;n4 m06 l01
+❌ I need to do a decision.;✅ I need to make a decision.;n4 m06 l01 erro-classico
+❌ Can you make me a favour?;✅ Can you do me a favour?;n4 m06 l01 erro-classico
+I make dinner, and then I do the dishes.;Eu faço o jantar e depois lavo a louça.;n4 m06 l01
+Have a seat.;Sente-se.;n4 m06 l02
+Take a deep breath.;Respire fundo.;n4 m06 l02
+Take your time.;Não tenha pressa.;n4 m06 l02
+Take the afternoon off.;Tire a tarde de folga.;n4 m06 l02
+have a look (at);dar uma olhada (em);n4 m06 l02
+have a go (at);tentar (fazer algo);n4 m06 l02
+have a word with someone;dar uma palavrinha com alguém;n4 m06 l02
+Having the time of my life!;Vivendo os melhores dias da minha vida!;n4 m06 l02
+Take care of yourselves.;Cuidem-se.;n4 m06 l02
+❌ I take breakfast at seven.;✅ I have breakfast at seven.;n4 m06 l02 erro-classico
+❌ Let's take a beer.;✅ Let's have a beer.;n4 m06 l02 erro-classico
+I'll take your word for it.;Vou acreditar em você.;n4 m06 l02
+We're not calling it off!;Não vamos cancelar!;n4 m06 l03
+He wants to put the gig off.;Ele quer adiar o show.;n4 m06 l03
+He turned us down.;Ele nos recusou.;n4 m06 l03
+Let's sort it out.;Vamos resolver isso.;n4 m06 l03
+Let's figure it out.;Vamos descobrir / resolver isso.;n4 m06 l03
+The van broke down.;A van quebrou.;n4 m06 l03
+I've run out of money.;Meu dinheiro acabou.;n4 m06 l03
+You came up with that!;Você teve essa ideia!;n4 m06 l03
+I'm looking forward to seeing you.;Estou ansioso para te ver.;n4 m06 l03
+Don't give up!;Não desista!;n4 m06 l03
+❌ Let's call off it.;✅ Let's call it off.;n4 m06 l03 erro-classico
+❌ I'm looking forward to see you.;✅ I'm looking forward to seeing you.;n4 m06 l03 erro-classico
+It grew on me.;Fui gostando com o tempo.;n4 m06 l04
+Everybody cracked up.;Todo mundo caiu na gargalhada.;n4 m06 l04
+Did you get the joke?;Você entendeu a piada?;n4 m06 l04
+His career took off.;A carreira dele decolou (fez sucesso).;n4 m06 l04
+The plane took off.;O avião decolou.;n4 m06 l04
+He picked up the accent.;Ele pegou o sotaque (aprendeu sem estudar).;n4 m06 l04
+I'll pick you up at eight.;Eu te busco às oito.;n4 m06 l04
+The milk has gone off.;O leite estragou.;n4 m06 l04
+The alarm went off.;O alarme disparou.;n4 m06 l04
+This song goes out to my grandma.;Esta música vai para a minha avó.;n4 m06 l04
+❌ I didn't take the joke.;✅ I didn't get the joke.;n4 m06 l04 erro-classico
+a pun;um trocadilho;n4 m06 l04
+I laughed late. Very late.;Eu ri atrasado. Muito atrasado.;n4 m06 revisao
+I make decisions, mistakes and feijoada.;Eu tomo decisões, cometo erros e faço feijoada.;n4 m06 revisao
+He goes off on a story.;Ele se empolga contando uma história.;n4 m06 revisao
+I see what you did there.;Entendi o que você fez aí. (a piada);n4 m06 revisao
+One day, you'll laugh first.;Um dia, você vai rir primeiro.;n4 m06 revisao
+The report is due on the 25th.;O relatório tem que ser entregue no dia 25.;n4 m06 revisao
+Copy me in.;Me coloca em cópia.;n4 m06 revisao
+with a red pen;com uma caneta vermelha;n4 m06 revisao
+Although the database was undocumented, we delivered on time.;Embora o banco não estivesse documentado, entregamos no prazo.;n4 m07 l01
+Even though I worked at night, the first version was wrong.;Mesmo trabalhando à noite, a primeira versão estava errada.;n4 m07 l01
+It was a bit loud, though.;Mas estava meio alto.;n4 m07 l01
+❌ Although it was late, but we finished.;✅ Although it was late, we finished.;n4 m07 l01 erro-classico
+❌ Although the delay, ...;✅ Although there was a delay, ...;n4 m07 l01 erro-classico
+Either "although" or "but". Never both.;Ou "although" ou "but". Nunca os dois.;n4 m07 l01
+with Maya in copy;com a Maya em cópia;n4 m07 l01
+Show the contrast.;Mostre o contraste.;n4 m07 l01
+How did she find the time?;Como ela arranjou tempo?;n4 m07 l01
+Thirty-four comments to go.;Faltam trinta e quatro comentários.;n4 m07 l01
+choppy writing;texto "picotado", sem fluidez;n4 m07 l01
+smoother;mais fluido;n4 m07 l01
+Despite the delay, we delivered phase one.;Apesar do atraso, entregamos a fase um.;n4 m07 l02
+In spite of the problems, the team kept going.;Apesar dos problemas, o time seguiu em frente.;n4 m07 l02
+Despite having three data sources...;Apesar de ter três fontes de dados...;n4 m07 l02
+Despite the fact that we had three sources...;Apesar do fato de termos três fontes...;n4 m07 l02
+Despite being tired, she finished.;Apesar de estar cansada, ela terminou.;n4 m07 l02
+❌ Despite of the rain...;✅ Despite the rain... / In spite of the rain...;n4 m07 l02 erro-classico
+❌ Despite it was raining...;✅ Although it was raining...;n4 m07 l02 erro-classico
+The team managed to redesign it.;O time conseguiu redesenhar.;n4 m07 l02
+To keep us humble.;Para a gente não ficar convencido.;n4 m07 l02
+the small budget;o orçamento pequeno;n4 m07 l02
+He did it out of spite.;Ele fez isso por despeito.;n4 m07 l02
+a very sad sandwich;um sanduíche muito triste;n4 m07 l02
+Option A is cheaper, whereas option B is faster.;A opção A é mais barata, enquanto a B é mais rápida.;n4 m07 l03
+However, the licence costs €40,000 a year.;Porém, a licença custa €40.000 por ano.;n4 m07 l03
+Nevertheless, we recommend option A.;Mesmo assim, recomendamos a opção A.;n4 m07 l03
+On the other hand, it would take three months.;Por outro lado, levaria três meses.;n4 m07 l03
+❌ On the other side, ...;✅ On the other hand, ...;n4 m07 l03 erro-classico
+❌ It's faster, however it's expensive.;✅ It's faster. However, it's expensive.;n4 m07 l03 erro-classico
+It reads like a shopping list.;Parece uma lista de compras (ao ler).;n4 m07 l03
+build it in-house;fazer internamente;n4 m07 l03
+The Wi-Fi here runs on hope.;O Wi-Fi aqui funciona na base da esperança.;n4 m07 l03
+a twisted ankle;um tornozelo torcido;n4 m07 l03
+a trade-off;uma troca (ganha de um lado, perde do outro);n4 m07 l03
+licence (noun, UK) / license (verb);licença (substantivo) / licenciar (verbo);n4 m07 l03
+Therefore, any solution must connect all three.;Portanto, qualquer solução deve conectar as três.;n4 m07 l04
+As a result, the total cost would be high.;Como resultado, o custo total seria alto.;n4 m07 l04
+Due to the small size of our team...;Devido ao tamanho pequeno do nosso time...;n4 m07 l04
+Because of this report, the board stopped asking.;Por causa deste relatório, o conselho parou de perguntar.;n4 m07 l04
+Since Maya is away, Priya will lead it.;Já que a Maya está fora, a Priya vai liderar.;n4 m07 l04
+..., which is why we recommend it.;..., e é por isso que o recomendamos.;n4 m07 l04
+Consequently, I suggest you start today.;Consequentemente, sugiro que você comece hoje.;n4 m07 l04
+❌ Because of it was late...;✅ Because it was late... / Because of the time...;n4 m07 l04 erro-classico
+❌ It was late therefore we left.;✅ It was late, so we left. / It was late. Therefore, we left.;n4 m07 l04 erro-classico
+without a single comment;sem um único comentário;n4 m07 l04
+And that's why I have a request.;E é por isso que tenho um pedido.;n4 m07 l04
+the whole company;a empresa inteira;n4 m07 l04
+The data turned out to be spread across three sources.;Acabou que os dados estavam espalhados em três fontes.;n4 m07 revisao
+The charts, however, are still in progress.;Os gráficos, porém, ainda estão em andamento.;n4 m07 revisao
+Despite this delay, the team is confident.;Apesar desse atraso, o time está confiante.;n4 m07 revisao
+Maintenance matters more than speed.;A manutenção importa mais que a velocidade.;n4 m07 revisao
+A presentation isn't a report read aloud.;Uma apresentação não é um relatório lido em voz alta.;n4 m07 revisao
+It's a terrible title.;É um título horrível.;n4 m07 revisao
+You've got a coach.;Você tem um treinador.;n4 m07 revisao
+making a room listen;fazer uma sala inteira prestar atenção;n4 m07 revisao
+Today I'm going to talk about...;Hoje vou falar sobre...;n4 m08 l01
+First, ... After that, ... Finally, ...;Primeiro, ... Depois disso, ... Por fim, ...;n4 m08 l01
+Let's move on to...;Vamos passar para...;n4 m08 l01
+That brings me to my second point.;Isso me leva ao meu segundo ponto.;n4 m08 l01
+As I mentioned earlier, ...;Como mencionei antes, ...;n4 m08 l01
+To sum up, ...;Resumindo, ...;n4 m08 l01
+I'm happy to take any questions.;Fico feliz em responder perguntas.;n4 m08 l01
+❌ I will present about the project.;✅ I'm going to talk about the project.;n4 m08 l01 erro-classico
+❌ Resuming, ...;✅ To sum up, ... / In short, ...;n4 m08 l01 erro-classico
+People need a map.;As pessoas precisam de um mapa.;n4 m08 l01
+the oldest rule in the book;a regra mais antiga que existe;n4 m08 l01
+Not more than ten (slides).;Não mais que dez (slides).;n4 m08 l01
+What saved us was a test.;O que nos salvou foi um teste.;n4 m08 l02
+It was a test that saved us.;Foi um teste que nos salvou.;n4 m08 l02
+It was Owen who spotted the mistake.;Foi o Owen que achou o erro.;n4 m08 l02
+What we need is a process, not a hero.;O que precisamos é de um processo, não de um herói.;n4 m08 l02
+We did test it. With real data.;A gente testou sim. Com dados reais.;n4 m08 l02
+The thing is, people don't remember slides.;A questão é que as pessoas não lembram de slides.;n4 m08 l02
+❌ What saved us were a test.;✅ What saved us was a test.;n4 m08 l02 erro-classico
+❌ We did tested it.;✅ We did test it.;n4 m08 l02 erro-classico
+Where's the punch?;Cadê o impacto?;n4 m08 l02
+It's all flat.;Está tudo sem ênfase.;n4 m08 l02
+Say it before he asks.;Diga antes que ele pergunte.;n4 m08 l02
+a sticky note;um post-it;n4 m08 l02
+Slow down. Pause. Look at the person.;Vá devagar. Pause. Olhe para a pessoa.;n4 m08 l03
+The silence is working for you.;O silêncio está a seu favor.;n4 m08 l03
+When I'm nervous, I speak fast.;Quando fico nervoso, falo rápido.;n4 m08 l03
+You're speaking like the bus timetable.;Você está falando como a tabela do ônibus.;n4 m08 l03
+I didn't get a word.;Não entendi uma palavra.;n4 m08 l03
+Punch the contrast.;Dê força ao contraste.;n4 m08 l03
+How many of you have ever...?;Quantos de vocês já...?;n4 m08 l03
+Wake them up.;Acorde-os.;n4 m08 l03
+for moral support;para dar apoio moral;n4 m08 l03
+content words x function words;palavras de conteúdo (fortes) x palavras gramaticais (fracas);n4 m08 l03
+Forty minutes. Two thousand payments. One line of code.;Quarenta minutos. Dois mil pagamentos. Uma linha de código.;n4 m08 l03
+That's your opening.;Essa é a sua abertura.;n4 m08 l03
+That's a great question.;Ótima pergunta.;n4 m08 l04
+I'm glad you asked.;Que bom que você perguntou.;n4 m08 l04
+If I understand correctly, you're asking whether...;Se entendi bem, você está perguntando se...;n4 m08 l04
+I'm afraid I don't know the exact answer.;Infelizmente não sei a resposta exata.;n4 m08 l04
+I'll get back to you on that by Monday.;Te dou um retorno sobre isso até segunda.;n4 m08 l04
+Does that answer your question?;Isso responde à sua pergunta?;n4 m08 l04
+Let me think about that for a second.;Deixa eu pensar nisso um segundo.;n4 m08 l04
+❌ I will give you a return.;✅ I'll get back to you.;n4 m08 l04 erro-classico
+If you could go back, what would you do differently?;Se pudesse voltar, o que faria diferente?;n4 m08 l04
+Help yourselves.;Sirvam-se.;n4 m08 l04
+We have ten minutes for questions.;Temos dez minutos para perguntas.;n4 m08 l04
+a walking boot;uma bota ortopédica;n4 m08 l04
+As promised, I'm getting back to you.;Como prometido, estou dando um retorno.;n4 m08 revisao
+I'd be happy to have a call.;Ficaria feliz em fazer uma ligação.;n4 m08 revisao
+a follow-up that actually follows up;um retorno que realmente retorna;n4 m08 revisao
+Would you consider presenting it in London?;Você consideraria apresentar em Londres?;n4 m08 revisao
+Kind regards,;Atenciosamente,;n4 m08 revisao
+We'll all be out of a job.;Vamos todos ficar sem emprego.;n4 m08 revisao
+Apparently, ...;Pelo jeito... / Dizem que...;n4 m08 revisao
+Somebody has to tell it what to build.;Alguém tem que dizer a ela o que construir.;n4 m08 revisao
+Apparently, AI will write all the code.;Dizem que a IA vai escrever todo o código.;n4 m09 l01
+According to whom?;Segundo quem?;n4 m09 l01
+According to a study, ...;Segundo um estudo, ...;n4 m09 l01
+It seems that lots of experts agree.;Parece que muitos especialistas concordam.;n4 m09 l01
+Reportedly, some were even slower.;Segundo relatos, alguns foram até mais lentos.;n4 m09 l01
+I've heard that...;Ouvi dizer que...;n4 m09 l01
+It's said to be good at small apps.;Dizem que é bom em apps pequenos.;n4 m09 l01
+❌ According to me, ...;✅ In my opinion, ...;n4 m09 l01 erro-classico
+Where did you read that?;Onde você leu isso?;n4 m09 l01
+It's in all the headlines.;Está em todas as manchetes.;n4 m09 l01
+finding out what was true;descobrir o que era verdade;n4 m09 l01
+Rematch. With sources.;Revanche. Com fontes.;n4 m09 l01
+It tends to be good at tests.;Costuma ser bom em testes.;n4 m09 l02
+It's likely to invent things.;É provável que invente coisas.;n4 m09 l02
+It's unlikely to know our rules.;É improvável que conheça nossas regras.;n4 m09 l02
+In most cases, ...;Na maioria dos casos, ...;n4 m09 l02
+useful to some extent;útil até certo ponto;n4 m09 l02
+There's a good chance it'll make mistakes.;É bem provável que cometa erros.;n4 m09 l02
+I'd say it saved me three hours.;Eu diria que me economizou três horas.;n4 m09 l02
+❌ It tends being slow.;✅ It tends to be slow.;n4 m09 l02 erro-classico
+🤔 Probably it will rain. (menos natural);✅ It will probably rain. / It's likely to rain.;n4 m09 l02
+No opinions, only data.;Nada de opiniões, só dados.;n4 m09 l02
+It sounds confident, even when it's wrong.;Parece confiante, mesmo quando está errado.;n4 m09 l02
+a good assistant, a bad boss;um bom assistente, um mau chefe;n4 m09 l02
+I firmly believe that...;Acredito firmemente que...;n4 m09 l03
+I'm absolutely convinced that...;Estou absolutamente convencido de que...;n4 m09 l03
+There's no doubt that...;Não há dúvida de que...;n4 m09 l03
+I'm completely against it.;Sou completamente contra.;n4 m09 l03
+I'm inclined to think...;Tendo a achar que...;n4 m09 l03
+I'd argue that...;Eu diria (defenderia) que...;n4 m09 l03
+It could be argued that...;Pode-se argumentar que...;n4 m09 l03
+I'm not entirely convinced.;Não estou totalmente convencido.;n4 m09 l03
+I might be wrong, but...;Posso estar errado, mas...;n4 m09 l03
+Where do you stand?;Qual é a sua posição?;n4 m09 l03
+❌ I'm totally agree.;✅ I totally agree.;n4 m09 l03 erro-classico
+friend or foe;amigo ou inimigo;n4 m09 l03
+On the one hand... On the other hand...;Por um lado... Por outro lado...;n4 m09 l04
+Supporters argue that...;Os defensores argumentam que...;n4 m09 l04
+Critics argue that...;Os críticos argumentam que...;n4 m09 l04
+While it's true that it makes mistakes, so do we.;Embora seja verdade que comete erros, nós também cometemos.;n4 m09 l04
+Admittedly, ...;É verdade que... / Admito que...;n4 m09 l04
+Having said that, ...;Dito isso, ...;n4 m09 l04
+To play devil's advocate, ...;Fazendo o papel de advogado do diabo, ...;n4 m09 l04
+All things considered, I'd argue that...;Pensando bem em tudo, eu diria que...;n4 m09 l04
+That's a fair point.;É um ponto válido.;n4 m09 l04
+❌ In one hand... in the other hand...;✅ On the one hand... on the other hand...;n4 m09 l04 erro-classico
+Nobody won. Everybody learned something.;Ninguém ganhou. Todo mundo aprendeu algo.;n4 m09 l04
+Then who gets the biscuits?;Então quem fica com os biscoitos?;n4 m09 l04
+The evidence tends to be less dramatic.;As evidências costumam ser menos dramáticas.;n4 m09 revisao
+She has letters to prove it.;Ela tem cartas para provar.;n4 m09 revisao
+somewhere in the middle;em algum lugar no meio-termo;n4 m09 revisao
+Biscuits not included.;Biscoitos não inclusos.;n4 m09 revisao
+Your permission expires on 31 May.;Sua autorização expira em 31 de maio.;n4 m09 revisao
+Applications must be submitted online.;Os pedidos devem ser enviados online.;n4 m09 revisao
+Processing times may vary.;Os prazos de análise podem variar.;n4 m09 revisao
+Bureaucracy is my speciality.;Burocracia é a minha especialidade.;n4 m09 revisao
+Dear Sir or Madam,;Prezado(a) Senhor(a),;n4 m10 l01
+Yours faithfully,;Atenciosamente, (sem saber o nome);n4 m10 l01
+Yours sincerely,;Atenciosamente, (sabendo o nome);n4 m10 l01
+Kind regards,;Atenciosamente, (e-mail);n4 m10 l01
+I am writing to enquire about...;Escrevo para me informar sobre...;n4 m10 l01
+I look forward to hearing from you.;Aguardo seu retorno.;n4 m10 l01
+❌ Dear Sirs,;✅ Dear Sir or Madam,;n4 m10 l01 erro-classico
+❌ Waiting for your answer.;✅ I look forward to hearing from you.;n4 m10 l01 erro-classico
+renewal of permission to remain;renovação da autorização de residência;n4 m10 l01
+reference number;número de referência;n4 m10 l01
+civil servants;servidores públicos;n4 m10 l01
+No contractions in formal letters.;Sem contrações em cartas formais.;n4 m10 l01
+I would be grateful if you could provide the letter.;Eu agradeceria se você pudesse fornecer a carta.;n4 m10 l02
+Please find attached...;Segue em anexo...;n4 m10 l02
+Please let me know if you require further information.;Por favor, me avise se precisar de mais informações.;n4 m10 l02
+I apologise for any inconvenience.;Peço desculpas por qualquer inconveniente.;n4 m10 l02
+I am writing to request...;Escrevo para solicitar...;n4 m10 l02
+need → require;precisar → exigir / necessitar (formal);n4 m10 l02
+ask for → request;pedir → solicitar (formal);n4 m10 l02
+about → regarding;sobre → a respeito de (formal);n4 m10 l02
+❌ Can you assist the meeting?;✅ Can you attend the meeting?;n4 m10 l02 erro-classico
+❌ Please find attach...;✅ Please find attached...;n4 m10 l02 erro-classico
+proof of address;comprovante de residência;n4 m10 l02
+Need a massive favour.;Preciso de um favorzão.;n4 m10 l02
+Could you tell me whether I can remain?;Poderia me dizer se eu posso permanecer?;n4 m10 l03
+I was wondering if it would be possible to...;Será que seria possível...? / Eu queria saber se seria possível...;n4 m10 l03
+Could you let me know which document I should carry?;Poderia me informar que documento devo levar?;n4 m10 l03
+Do you know when it opens?;Você sabe quando abre?;n4 m10 l03
+Could you tell me where the office is?;Poderia me dizer onde fica o escritório?;n4 m10 l03
+❌ Could you tell me where is the office?;✅ Could you tell me where the office is?;n4 m10 l03 erro-classico
+❌ Do you know when does it open?;✅ Do you know when it opens?;n4 m10 l03 erro-classico
+while the application is pending;enquanto o pedido está pendente;n4 m10 l03
+The application was submitted.;O pedido foi enviado.;n4 m10 l03
+in civilian clothes;à paisana;n4 m10 l03
+the helpline;a central de atendimento;n4 m10 l03
+Wrap it.;Embrulha. (suaviza o pedido);n4 m10 l03
+Please be advised that...;Informamos que...;n4 m10 l04
+We regret to inform you that...;Lamentamos informar que...;n4 m10 l04
+We are pleased to inform you that...;Temos o prazer de informar que...;n4 m10 l04
+Further to your e-mail of 18 May, ...;Em referência ao seu e-mail de 18 de maio, ...;n4 m10 l04
+Could you confirm receipt?;Poderia confirmar o recebimento?;n4 m10 l04
+I would also like to thank you for...;Também gostaria de agradecer por...;n4 m10 l04
+Your permission has been granted.;Sua autorização foi concedida.;n4 m10 l04
+valid until 31 May;válida até 31 de maio;n4 m10 l04
+provided (that)...;desde que...;n4 m10 l04
+❌ Following attached the document.;✅ Please find attached the document.;n4 m10 l04 erro-classico
+❌ I stay waiting for your answer.;✅ I look forward to your reply.;n4 m10 l04 erro-classico
+❌ Can you confirm the reception?;✅ Could you confirm receipt?;n4 m10 l04 erro-classico
+for a further two years;por mais dois anos;n4 m10 revisao
+for your records;para os seus registros;n4 m10 revisao
+on such short notice;em tão pouco tempo (de aviso);n4 m10 revisao
+I am pleased to inform you that...;Tenho o prazer de informar que...;n4 m10 revisao
+GOT IT!!!;CONSEGUI!!!;n4 m10 revisao
+Come and visit before.;Venha visitar antes.;n4 m10 revisao
+for emergencies;para emergências;n4 m10 revisao
+London first.;Londres primeiro.;n4 m10 revisao

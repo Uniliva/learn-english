@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Conectando ideias
 nivel: 4
 modulo: 07
-status: planejado
+status: pronto
 ---
 
 # Módulo 07: Conectando ideias
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: Although it was undocumented...](licao-01-although-it-was-late.md)
+- [Lição 02: Despite the delay](licao-02-despite-the-delay.md)
+- [Lição 03: However... whereas...](licao-03-however-whereas.md)
+- [Lição 04: Therefore, you'll present it](licao-04-therefore.md)
+- [Revisão do módulo](revisao.md)
