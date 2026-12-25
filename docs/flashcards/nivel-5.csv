@@ -330,3 +330,115 @@ vulgar, but accurate;vulgar, mas preciso;n5 m06 revisao
 a panel debate;um debate com painel;n5 m06 revisao
 The very same.;Esse mesmo.;n5 m06 revisao
 They specifically asked for you.;Pediram você especificamente.;n5 m06 revisao
+My main argument is that...;Meu argumento principal é que...;n5 m07 l01
+This is supported by...;Isso é confirmado por...;n5 m07 l01
+Take X, for instance.;Pense em X, por exemplo.;n5 m07 l01
+This shows that...;Isso mostra que...;n5 m07 l01
+It follows that...;Daí se conclui que...;n5 m07 l01
+in the long run;a longo prazo;n5 m07 l01
+the motion;a moção (tema do debate);n5 m07 l01
+an opening statement;uma fala de abertura;n5 m07 l01
+That's not an argument. That's a tweet.;Isso não é um argumento. É um tuíte.;n5 m07 l01
+That's quotable.;Isso dá uma boa citação.;n5 m07 l01
+❌ This example proves that all...;✅ This example suggests (shows) that...;n5 m07 l01 erro-classico
+PEEL;Point, Evidence, Explanation, Link;n5 m07 l01
+Granted, ...;É verdade (concedo) que...;n5 m07 l02
+Admittedly, ...;É preciso admitir que...;n5 m07 l02
+I take your point, but...;Entendo seu ponto, mas...;n5 m07 l02
+That may be true, but...;Isso pode ser verdade, mas...;n5 m07 l02
+That argument overlooks...;Esse argumento ignora...;n5 m07 l02
+That doesn't hold up.;Isso não se sustenta.;n5 m07 l02
+The problem with that argument is that...;O problema desse argumento é que...;n5 m07 l02
+Even so, ...;Mesmo assim, ...;n5 m07 l02
+Money doesn't have an undo button.;Dinheiro não tem botão de desfazer.;n5 m07 l02
+Fair play.;Mandou bem. / Justo.;n5 m07 l02
+❌ Is granted that...;✅ Granted, ... / It's true that...;n5 m07 l02 erro-classico
+a straw man / steelmanning;espantalho / enfrentar a melhor versão do argumento;n5 m07 l02
+Where's the evidence for that?;Qual é a evidência disso?;n5 m07 l03
+Could you back that up?;Você pode comprovar isso?;n5 m07 l03
+That's a sweeping generalisation.;Isso é uma generalização exagerada.;n5 m07 l03
+survivorship bias;viés de sobrevivência;n5 m07 l03
+Correlation isn't causation.;Correlação não é causalidade.;n5 m07 l03
+a slippery slope argument;argumento da "ladeira escorregadia";n5 m07 l03
+Just because..., doesn't mean...;Só porque..., não significa que...;n5 m07 l03
+If I could just finish my point...;Se eu puder só terminar meu ponto...;n5 m07 l03
+not the other way around;e não o contrário;n5 m07 l03
+You got me there.;Aí você me pegou.;n5 m07 l03
+❌ Where are the evidences?;✅ Where's the evidence?;n5 m07 l03 erro-classico
+❌ Only because it's popular, it doesn't mean...;✅ Just because it's popular doesn't mean...;n5 m07 l03 erro-classico
+To sum up, ...;Resumindo, ...;n5 m07 l04
+In conclusion, ...;Em conclusão, ... (texto escrito);n5 m07 l04
+On balance, ...;Pesando tudo, ...;n5 m07 l04
+Ultimately, ...;No fim das contas, ...;n5 m07 l04
+What this debate is really about is...;Do que este debate realmente trata é...;n5 m07 l04
+The question we should be asking is...;A pergunta que deveríamos fazer é...;n5 m07 l04
+I've never said otherwise.;Nunca disse o contrário.;n5 m07 l04
+Move fast and fix things.;Ande rápido e conserte as coisas.;n5 m07 l04
+an opinion piece / an op-ed;um artigo de opinião;n5 m07 l04
+I'll be stealing that.;Vou roubar essa.;n5 m07 l04
+❌ Concluding, ...;✅ To conclude, / In conclusion, ...;n5 m07 l04 erro-classico
+❌ In the final of the accounts...;✅ Ultimately, / At the end of the day, ...;n5 m07 l04 erro-classico
+an outline;um esboço, um roteiro;n5 m07 revisao
+a target of 800 words;uma meta de 800 palavras;n5 m07 revisao
+The ideas are brilliant.;As ideias são brilhantes.;n5 m07 revisao
+Can you cut it in half?;Dá para cortar pela metade?;n5 m07 revisao
+Every word has to earn its place.;Cada palavra tem que merecer seu lugar.;n5 m07 revisao
+Most of my words are unemployed.;A maioria das minhas palavras está desempregada.;n5 m07 revisao
+it's one thousand six hundred words;tem mil e seiscentas palavras;n5 m07 revisao
+by Tuesday;até terça;n5 m07 revisao
+due to the fact that → because;devido ao fato de que → porque;n5 m08 l01
+in order to → to;a fim de → para;n5 m08 l01
+at this point in time → now;neste momento → agora;n5 m08 l01
+in the event that → if;no caso de → se;n5 m08 l01
+make a decision → decide;tomar uma decisão → decidir;n5 m08 l01
+a large number of → many;um grande número de → muitos;n5 m08 l01
+the end result → the result;o resultado final → o resultado;n5 m08 l01
+Every word has to earn its place.;Cada palavra tem que merecer seu lugar.;n5 m08 l01
+padding;enchimento, palavras inúteis;n5 m08 l01
+Short means respect.;Curto significa respeito.;n5 m08 l01
+❌ It is worth to mention that...;✅ (delete) / Notably, ...;n5 m08 l01 erro-classico
+❌ We'll make a reunion to make a decision.;✅ We'll meet to decide.;n5 m08 l01 erro-classico
+decide → decision;decidir → decisão;n5 m08 l02
+grow → growth;crescer → crescimento;n5 m08 l02
+fail → failure;falhar → falha;n5 m08 l02
+implement → implementation;implementar → implementação;n5 m08 l02
+available → availability;disponível → disponibilidade;n5 m08 l02
+the proposed expansion into Brazil;a proposta de expansão para o Brasil;n5 m08 l02
+an initial investment;um investimento inicial;n5 m08 l02
+a board paper;um documento para o conselho;n5 m08 l02
+It sounds like a blog post.;Parece um post de blog.;n5 m08 l02
+Nouns for concepts, verbs for actions.;Substantivos para conceitos, verbos para ações.;n5 m08 l02
+❌ the grow of the company;✅ the growth of the company;n5 m08 l02 erro-classico
+❌ the implementate of the system;✅ the implementation of the system;n5 m08 l02 erro-classico
+An article has been published.;Um artigo foi publicado. (formal);n5 m08 l03
+credit to the team;o mérito é do time;n5 m08 l03
+I'd love to hear what you think.;Adoraria saber o que vocês acham.;n5 m08 l03
+Sort of.;Mais ou menos.;n5 m08 l03
+You're right that...;Você tem razão em que...;n5 m08 l03
+The point isn't X, it's that Y.;A questão não é X, é que Y.;n5 m08 l03
+Don't feed the trolls.;Não alimente os trolls.;n5 m08 l03
+feel your face go hot;sentir o rosto esquentar;n5 m08 l03
+lecture someone about something;dar lição de moral sobre algo;n5 m08 l03
+the ten-minute rule;a regra dos dez minutos (antes de responder com raiva);n5 m08 l03
+😬 Mistakes were made.;🙂 We made mistakes. (voz ativa);n5 m08 l03
+😬 (memo) Guys!!! So proud!!!;🙂 Colleagues, ... has been published.;n5 m08 l03
+Engineer wins debate;Engenheiro venceu o debate (headline: presente = passado);n5 m08 l04
+Firm to open office in Recife;Empresa vai abrir escritório em Recife (to = futuro);n5 m08 l04
+Payments firm hit by outage;Empresa de pagamentos foi atingida por pane;n5 m08 l04
+slam (headline);criticar duramente;n5 m08 l04
+bid (headline);tentativa;n5 m08 l04
+row (headline);briga, discussão;n5 m08 l04
+vow (headline);prometer firmemente;n5 m08 l04
+You've gone viral.;Você viralizou.;n5 m08 l04
+Lost the debate, won a friend.;Perdi o debate, ganhei um amigo.;n5 m08 l04
+People couldn't stop reading.;As pessoas não conseguiam parar de ler.;n5 m08 l04
+clickbait;caça-cliques;n5 m08 l04
+❌ (e-mail) Team wins award, celebrates.;✅ Our team won an award, and we celebrated.;n5 m08 l04 erro-classico
+Nobody looked for someone to blame.;Ninguém procurou um culpado.;n5 m08 revisao
+Speed and safety aren't enemies.;Velocidade e segurança não são inimigas.;n5 m08 revisao
+breaking someone's day;estragar o dia de alguém;n5 m08 revisao
+true stories, told live, no notes;histórias reais, contadas ao vivo, sem anotações;n5 m08 revisao
+was meant to be someone else;era para ser outra pessoa;n5 m08 revisao
+the man himself;o próprio;n5 m08 revisao
+He looks at the audience for three long seconds.;Ele olha para a plateia por três longos segundos.;n5 m08 revisao
+I had just overslept.;Eu tinha acabado de perder a hora.;n5 m08 revisao

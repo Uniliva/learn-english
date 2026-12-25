@@ -354,8 +354,18 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [PUSH, not 'puxa'](curso/nivel-5-fluencia/modulo-06-humor/licao-03-push-not-pull.md)
   - 🟢 [It's a play on words](curso/nivel-5-fluencia/modulo-06-humor/licao-04-its-a-play-on-words.md)
   - 🟢 [Revisão: Humor](curso/nivel-5-fluencia/modulo-06-humor/revisao.md)
-- ⚪ [Módulo 07: Argumentação](curso/nivel-5-fluencia/modulo-07-argumentacao/index.md)
-- ⚪ [Módulo 08: Escrita avançada](curso/nivel-5-fluencia/modulo-08-escrita-avancada/index.md)
+- 🟢 [Módulo 07: Argumentação](curso/nivel-5-fluencia/modulo-07-argumentacao/index.md)
+  - 🟢 [My main argument is that...](curso/nivel-5-fluencia/modulo-07-argumentacao/licao-01-my-main-argument.md)
+  - 🟢 [Granted... however...](curso/nivel-5-fluencia/modulo-07-argumentacao/licao-02-granted-however.md)
+  - 🟢 [Where's the evidence for that?](curso/nivel-5-fluencia/modulo-07-argumentacao/licao-03-wheres-the-evidence.md)
+  - 🟢 [Ultimately, this isn't about speed](curso/nivel-5-fluencia/modulo-07-argumentacao/licao-04-ultimately.md)
+  - 🟢 [Revisão: Argumentação](curso/nivel-5-fluencia/modulo-07-argumentacao/revisao.md)
+- 🟢 [Módulo 08: Escrita avançada](curso/nivel-5-fluencia/modulo-08-escrita-avancada/index.md)
+  - 🟢 [Every word has to earn its place](curso/nivel-5-fluencia/modulo-08-escrita-avancada/licao-01-every-word-earns-its-place.md)
+  - 🟢 [The decision to expand](curso/nivel-5-fluencia/modulo-08-escrita-avancada/licao-02-the-decision-to-expand.md)
+  - 🟢 [Same news, three tones](curso/nivel-5-fluencia/modulo-08-escrita-avancada/licao-03-same-news-three-tones.md)
+  - 🟢 [Brazilian engineer wins debate](curso/nivel-5-fluencia/modulo-08-escrita-avancada/licao-04-engineer-wins-debate.md)
+  - 🟢 [Revisão: Escrita avançada](curso/nivel-5-fluencia/modulo-08-escrita-avancada/revisao.md)
 - ⚪ [Módulo 09: Storytelling](curso/nivel-5-fluencia/modulo-09-storytelling/index.md)
 - ⚪ [Módulo 10: A decisão](curso/nivel-5-fluencia/modulo-10-a-decisao/index.md)
 
@@ -380,4 +390,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 270 prontas, 0 em rascunho.
+**Lições:** 280 prontas, 0 em rascunho.

@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Escrita avançada
 nivel: 5
 modulo: 08
-status: planejado
+status: pronto
 ---
 
 # Módulo 08: Escrita avançada
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: Every word has to earn its place](licao-01-every-word-earns-its-place.md)
+- [Lição 02: The decision to expand](licao-02-the-decision-to-expand.md)
+- [Lição 03: Same news, three tones](licao-03-same-news-three-tones.md)
+- [Lição 04: Brazilian engineer wins debate](licao-04-engineer-wins-debate.md)
+- [Revisão do módulo](revisao.md)

@@ -77,6 +77,7 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 - **Aoibhinn e Gary:** a prima da Saoirse, de Belfast (30 anos em 29 de outubro do segundo ano), e o namorado dela, de East Belfast, que chama o Rafa de "big lad" (N5 M04).
 - **Larissa Andrade:** cofundadora e CEO da Capibaribe Pay, em Recife. Calma, precisa, sempre com um caderno; nunca promete o que não pode garantir (N5 M05).
 - **Shane Whelan:** fundador irlandês famoso de uma startup de crescimento rápido; diz que "processo é coisa de perdedor". Adversário do Rafa no debate da Liffey Tech Week (N5 M07).
+- **Orla Kenny:** jornalista de tecnologia, moderou o debate da Liffey Tech Week e edita a newsletter TechLiffey (40 mil leitores). Encomendou e editou o artigo "Move fast and fix things" (N5 M07, M08).
 - **Bridget:** enfermeira que cantava músicas antigas em irlandês para a avó da Saoirse no hospital. Foi por causa dela que a Saoirse virou enfermeira (N3 M10).
 
 ---
