@@ -71,6 +71,10 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 - **David Hughes:** cliente de Londres, da Harbourline Payments. Terno cinza, pergunta difícil sobre o regulador no Brightloop Day; convidou o Rafa para apresentar em Londres em junho (N4 M08).
 - **Deirdre Nolan:** do RH da Brightloop. Fez a carta do empregador para a renovação do visto do Rafa e esqueceu de assinar (N4 M10).
 - **Diego Lima:** primo do Rafa, de Recife (jogavam futebol na rua da avó). Cofundador da Capibaribe Pay, empresa de pagamentos em Recife; em junho, convida o Rafa para ser Head of Engineering (N2 M10, N4 chefão).
+- **Nadia Okafor:** engenheira-chefe da Harbourline Payments, em Londres. Fala muito rápido, tem um quadro cheio de setas atrás dela e lidera o lado de Londres do Project Bridge (N5 M03).
+- **João Ferreira:** dev jovem da equipe da Harbourline em Lisboa. Não entendia os idioms das reuniões; revisou com o Rafa o guia de "plain English" (N5 M03).
+- **Família Shah:** os pais da Priya (Mr. e Mrs. Shah), a avó e o irmão Arjun, 17 anos, que fala gíria de Londres e ganha do Rafa no FIFA. Moram no norte de Londres (N5 M04).
+- **Aoibhinn e Gary:** a prima da Saoirse, de Belfast (30 anos em 29 de outubro do segundo ano), e o namorado dela, de East Belfast, que chama o Rafa de "big lad" (N5 M04).
 - **Bridget:** enfermeira que cantava músicas antigas em irlandês para a avó da Saoirse no hospital. Foi por causa dela que a Saoirse virou enfermeira (N3 M10).
 
 ---

@@ -330,8 +330,18 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [You needn't have brought a cake](curso/nivel-5-fluencia/modulo-02-deveria-ter/licao-03-you-neednt-have.md)
   - 🟢 [It might have been worth...](curso/nivel-5-fluencia/modulo-02-deveria-ter/licao-04-it-might-have-been-worth.md)
   - 🟢 [Revisão: Deveria ter](curso/nivel-5-fluencia/modulo-02-deveria-ter/revisao.md)
-- ⚪ [Módulo 03: Idioms no trabalho](curso/nivel-5-fluencia/modulo-03-idioms-trabalho/index.md)
-- ⚪ [Módulo 04: Gírias e sotaques](curso/nivel-5-fluencia/modulo-04-girias/index.md)
+- 🟢 [Módulo 03: Idioms no trabalho](curso/nivel-5-fluencia/modulo-03-idioms-trabalho/index.md)
+  - 🟢 [Let's get the ball rolling](curso/nivel-5-fluencia/modulo-03-idioms-trabalho/licao-01-get-the-ball-rolling.md)
+  - 🟢 [Back to the drawing board](curso/nivel-5-fluencia/modulo-03-idioms-trabalho/licao-02-back-to-the-drawing-board.md)
+  - 🟢 [The ball is in your court](curso/nivel-5-fluencia/modulo-03-idioms-trabalho/licao-03-the-ball-is-in-your-court.md)
+  - 🟢 [We pulled it off!](curso/nivel-5-fluencia/modulo-03-idioms-trabalho/licao-04-we-pulled-it-off.md)
+  - 🟢 [Revisão: Idioms no trabalho](curso/nivel-5-fluencia/modulo-03-idioms-trabalho/revisao.md)
+- 🟢 [Módulo 04: Gírias e sotaques](curso/nivel-5-fluencia/modulo-04-girias/index.md)
+  - 🟢 [London: knackered, gutted, chuffed](curso/nivel-5-fluencia/modulo-04-girias/licao-01-london-innit.md)
+  - 🟢 [Belfast: bout ye?](curso/nivel-5-fluencia/modulo-04-girias/licao-02-belfast-bout-ye.md)
+  - 🟢 [New York: y'all, I'm down, my bad](curso/nivel-5-fluencia/modulo-04-girias/licao-03-new-york-yall.md)
+  - 🟢 [Whaddya wanna do?](curso/nivel-5-fluencia/modulo-04-girias/licao-04-whaddya-wanna-do.md)
+  - 🟢 [Revisão: Gírias e sotaques](curso/nivel-5-fluencia/modulo-04-girias/revisao.md)
 - ⚪ [Módulo 05: Negociação](curso/nivel-5-fluencia/modulo-05-negociacao/index.md)
 - ⚪ [Módulo 06: Humor](curso/nivel-5-fluencia/modulo-06-humor/index.md)
 - ⚪ [Módulo 07: Argumentação](curso/nivel-5-fluencia/modulo-07-argumentacao/index.md)
@@ -360,4 +370,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 250 prontas, 0 em rascunho.
+**Lições:** 260 prontas, 0 em rascunho.
