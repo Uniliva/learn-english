@@ -20,4 +20,4 @@ cefr: C2
 
 ## Ao terminar este nível
 
-Faça o chefão (`chefao.md`): a prova final do curso.
+Faça o [chefão do Nível 6](chefao.md): a prova final do curso.

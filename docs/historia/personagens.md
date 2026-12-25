@@ -9,7 +9,7 @@ Gosta de forró, café forte e de explicar tudo comparando com o Brasil.
 **Papel:** protagonista. Os erros de Rafa são os erros do aluno.
 
 ## Bia Lima
-Irmã mais nova de Rafa, fica no Brasil. Estudante de Design, sem papas na língua.
+Irmã mais nova de Rafa, fica no Brasil. Estudante de Design em São Paulo, sem papas na língua. Namora o Jake desde o Halloween do segundo ano; forma-se em 16 de dezembro do terceiro ano (discurso em inglês) e fica noiva do Jake na véspera de Natal, na casa da avó (N6 M06).
 Conversa com Rafa por áudio e mensagem, sempre em português misturado com inglês.
 **Papel:** faz as perguntas que o aluno faria ("mas por que é *does* e não *do*?"). Aparece muito na seção 🧠 Gramática de bolso.
 
@@ -58,7 +58,7 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 - **Michael:** marinheiro irlandês, marido falecido da Mrs. Kowalski. Conheceu Halina no Rio em 1979 e escreveu para ela todo mês por sete anos. Morreu há 11 anos; a poltrona dele agora é do Biscuit aos sábados (N3 M01, N3 M03).
 - **Fiona Gallagher:** CTO da Brightloop. Uns 50 anos, cabelo grisalho curto, óculos de armação vermelha, vai de bicicleta. Calma na crise, defende a cultura *blameless* e diz "My door is open" (a porta dela, num prédio de 1890, literalmente não fecha) (N3 M04).
 - **Liam:** 25 anos, neto da Nora de Cork. Instrutor de surfe em Bundoran no verão irlandês e em Boa Viagem, Recife, no inverno. Loiro, bronzeado demais para a Irlanda (N0 M07, N3 M06).
-- **Saoirse:** (pronuncia "sír-xa") de Galway, enfermeira, plantões de 12 horas. Cabelo escuro cacheado, ri de tudo, odeia frio e mesmo assim surfa. Conheceu Rafa na primeira aula de surfe em Bundoran (N3 M06). Namora o Rafa desde setembro do primeiro ano. Candidatou-se a um cargo de um ano num projeto de pesquisa em saúde global em Recife, a partir de setembro do terceiro ano, e estuda português (N5 M10).
+- **Saoirse:** (pronuncia "sír-xa") de Galway, enfermeira, plantões de 12 horas. Cabelo escuro cacheado, ri de tudo, odeia frio e mesmo assim surfa. Conheceu Rafa na primeira aula de surfe em Bundoran (N3 M06). Namora o Rafa desde setembro do primeiro ano. Candidatou-se a um cargo de um ano num projeto de pesquisa em saúde global em Recife, a partir de setembro do terceiro ano, e estuda português (N5 M10). Chega a Recife em 2 de setembro do terceiro ano; aprende o "vamos ver"; recebe da avó a lata azul vazia, para encher com as próprias cartas (N6 M05, M06).
 
 - **Ronan:** de Vendas na Brightloop. Mesa ao lado da cozinha, formiga, tem uma gaveta só de biscoitos. Pergunta sobre reembolsos em todo all-hands (N3 M04, M07).
 - **Owen:** de Finanças na Brightloop. Cardigã e óculos; usa a mesma caneca há dez anos como lancheira (sanduíche de cheddar com picles). Não come bolo. Testemunha-chave do caso do bolo (N3 M07).
@@ -79,8 +79,9 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 - **Shane Whelan:** fundador irlandês famoso de uma startup de crescimento rápido; diz que "processo é coisa de perdedor". Adversário do Rafa no debate da Liffey Tech Week (N5 M07).
 - **Orla Kenny:** jornalista de tecnologia, moderou o debate da Liffey Tech Week e edita a newsletter TechLiffey (40 mil leitores). Encomendou e editou o artigo "Move fast and fix things" (N5 M07, M08).
 - **Thiago:** dev de 23 anos, de Caruaru, o mais novo do time da Capibaribe Pay; entusiasmado, escreve inglês "grande demais" e cai nos falsos amigos (N6 M01); apresenta o novo onboarding à Brightloop e vira voluntário do clube de inglês em Afogados (N6 M04).
-- **Dona Ana:** professora de inglês do Rafa na Escola Estadual em Afogados, Recife. 63 anos no N6, coque grisalho, caneta vermelha. Leu o podcast (N2 chefão) e pôs a frase do e-mail do Rafa na parede da sala. Aposenta-se em dezembro do terceiro ano, depois de 41 anos (N6 M04).
-- **Yasmin:** aluna de 15 anos da Dona Ana, da primeira fila; curiosa e corajosa (N6 M04).
+- **Dona Ana:** professora de inglês do Rafa na Escola Estadual em Afogados, Recife. 63 anos no N6, coque grisalho, caneta vermelha. Leu o podcast (N2 chefão) e pôs a frase do e-mail do Rafa na parede da sala. Aposenta-se em dezembro do terceiro ano, depois de 41 anos, e dá o cartaz ao Rafa ("Your wall now") (N6 M04, M06). Novo cartaz: "And then they have to teach."
+- **Yasmin:** aluna de 15 anos da Dona Ana, da primeira fila; curiosa e corajosa (N6 M04). Aos 16, já ensina no clube de inglês de Afogados (N6 chefão).
+- **Kauã:** aluno tímido do clube de inglês de Afogados (N6 chefão).
 - **Camila Barros:** líder de QA da Capibaribe Pay, 35 anos, de Olinda. Precisa, seca, acha todos os bugs; "English is a dance" (N6 M01, M02).
 - **Helen Marsh:** investidora de risco de Londres, óculos prateados, famosa por fazer a pergunta que destrói apresentações (N6 M02).
 - **Bridget:** enfermeira que cantava músicas antigas em irlandês para a avó da Saoirse no hospital. Foi por causa dela que a Saoirse virou enfermeira (N3 M10).

@@ -406,8 +406,19 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [Let me put it another way](curso/nivel-6-alem/modulo-04-ensinar/licao-03-let-me-put-it-another-way.md)
   - 🟢 [The more you speak](curso/nivel-6-alem/modulo-04-ensinar/licao-04-the-more-you-speak.md)
   - 🟢 [Revisão: Ensinar](curso/nivel-6-alem/modulo-04-ensinar/revisao.md)
-- ⚪ [Módulo 05: Entre culturas](curso/nivel-6-alem/modulo-05-entre-culturas/index.md)
-- ⚪ [Módulo 06: Domingo](curso/nivel-6-alem/modulo-06-domingo/index.md)
+- 🟢 [Módulo 05: Entre culturas](curso/nivel-6-alem/modulo-05-entre-culturas/index.md)
+  - 🟢 [That's a brave idea](curso/nivel-6-alem/modulo-05-entre-culturas/licao-01-a-brave-idea.md)
+  - 🟢 [I'll have a small bit](curso/nivel-6-alem/modulo-05-entre-culturas/licao-02-ill-have-a-small-bit.md)
+  - 🟢 [On the same page](curso/nivel-6-alem/modulo-05-entre-culturas/licao-03-on-the-same-page.md)
+  - 🟢 [What she means is...](curso/nivel-6-alem/modulo-05-entre-culturas/licao-04-what-she-means-is.md)
+  - 🟢 [Revisão: Entre culturas](curso/nivel-6-alem/modulo-05-entre-culturas/revisao.md)
+- 🟢 [Módulo 06: Domingo](curso/nivel-6-alem/modulo-06-domingo/index.md)
+  - 🟢 [One message, many voices](curso/nivel-6-alem/modulo-06-domingo/licao-01-one-message-many-voices.md)
+  - 🟢 [Suppose she says no](curso/nivel-6-alem/modulo-06-domingo/licao-02-suppose-she-says-no.md)
+  - 🟢 [Here's to...](curso/nivel-6-alem/modulo-06-domingo/licao-03-heres-to.md)
+  - 🟢 [Sunday](curso/nivel-6-alem/modulo-06-domingo/licao-04-sunday.md)
+  - 🟢 [Revisão: Domingo](curso/nivel-6-alem/modulo-06-domingo/revisao.md)
+- 👾 [Chefão do nível](curso/nivel-6-alem/chefao.md)
 
 ## Trilhas extras
 
@@ -421,4 +432,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 310 prontas, 0 em rascunho.
+**Lições:** 320 prontas, 0 em rascunho.
