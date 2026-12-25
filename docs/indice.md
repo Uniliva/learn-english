@@ -342,8 +342,18 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [New York: y'all, I'm down, my bad](curso/nivel-5-fluencia/modulo-04-girias/licao-03-new-york-yall.md)
   - 🟢 [Whaddya wanna do?](curso/nivel-5-fluencia/modulo-04-girias/licao-04-whaddya-wanna-do.md)
   - 🟢 [Revisão: Gírias e sotaques](curso/nivel-5-fluencia/modulo-04-girias/revisao.md)
-- ⚪ [Módulo 05: Negociação](curso/nivel-5-fluencia/modulo-05-negociacao/index.md)
-- ⚪ [Módulo 06: Humor](curso/nivel-5-fluencia/modulo-06-humor/index.md)
+- 🟢 [Módulo 05: Negociação](curso/nivel-5-fluencia/modulo-05-negociacao/index.md)
+  - 🟢 [I was hoping for something closer to...](curso/nivel-5-fluencia/modulo-05-negociacao/licao-01-i-was-hoping-for.md)
+  - 🟢 [We'd be willing to, provided that...](curso/nivel-5-fluencia/modulo-05-negociacao/licao-02-provided-that.md)
+  - 🟢 [Could we meet halfway?](curso/nivel-5-fluencia/modulo-05-negociacao/licao-03-meet-halfway.md)
+  - 🟢 [Let me sleep on it](curso/nivel-5-fluencia/modulo-05-negociacao/licao-04-sleep-on-it.md)
+  - 🟢 [Revisão: Negociação](curso/nivel-5-fluencia/modulo-05-negociacao/revisao.md)
+- 🟢 [Módulo 06: Humor](curso/nivel-5-fluencia/modulo-06-humor/index.md)
+  - 🟢 [I'm a bit nervous](curso/nivel-5-fluencia/modulo-06-humor/licao-01-a-bit-nervous.md)
+  - 🟢 [Oh, great. Another sunny day.](curso/nivel-5-fluencia/modulo-06-humor/licao-02-oh-great-another-sunny-day.md)
+  - 🟢 [PUSH, not 'puxa'](curso/nivel-5-fluencia/modulo-06-humor/licao-03-push-not-pull.md)
+  - 🟢 [It's a play on words](curso/nivel-5-fluencia/modulo-06-humor/licao-04-its-a-play-on-words.md)
+  - 🟢 [Revisão: Humor](curso/nivel-5-fluencia/modulo-06-humor/revisao.md)
 - ⚪ [Módulo 07: Argumentação](curso/nivel-5-fluencia/modulo-07-argumentacao/index.md)
 - ⚪ [Módulo 08: Escrita avançada](curso/nivel-5-fluencia/modulo-08-escrita-avancada/index.md)
 - ⚪ [Módulo 09: Storytelling](curso/nivel-5-fluencia/modulo-09-storytelling/index.md)
@@ -370,4 +380,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 260 prontas, 0 em rascunho.
+**Lições:** 270 prontas, 0 em rascunho.

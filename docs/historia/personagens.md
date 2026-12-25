@@ -67,7 +67,7 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 - **Mr. Doherty:** Frank Doherty, vizinho do último andar, uns 80 anos, viúvo, suspensórios. Vê tudo da janela. Guarda a chave reserva da Mrs. Kowalski na lata de biscoitos (N3 M08).
 - **Dessie:** dançarino do tea dance do Shelbourne, com ciúmes do Garda Brennan (N3 M08).
 - **Marta Ruiz:** desenvolvedora front-end de Sevilha, 26 anos, entrou na Brightloop em 13 de setembro. Fala rápido e alto, cumprimenta com dois beijinhos, almoçava às 15h e não se conforma com o sanduíche das 12h30. Rafa é o "buddy" dela (N3 M09).
-- **Mick:** dono do pub em frente ao flat, onde o The Immersion tocou pela primeira vez. Marcou uma quiz night no mesmo dia do show de 10 anos e topou juntar os dois (N4 M06).
+- **Mick:** dono do pub em frente ao flat, onde o The Immersion tocou pela primeira vez. Marcou uma quiz night no mesmo dia do show de 10 anos e topou juntar os dois (N4 M06). Organiza um open mic de comédia no pub e ofereceu ao Rafa um horário fixo por mês (N5 M06).
 - **David Hughes:** cliente de Londres, da Harbourline Payments. Terno cinza, pergunta difícil sobre o regulador no Brightloop Day; convidou o Rafa para apresentar em Londres em junho (N4 M08).
 - **Deirdre Nolan:** do RH da Brightloop. Fez a carta do empregador para a renovação do visto do Rafa e esqueceu de assinar (N4 M10).
 - **Diego Lima:** primo do Rafa, de Recife (jogavam futebol na rua da avó). Cofundador da Capibaribe Pay, empresa de pagamentos em Recife; em junho, convida o Rafa para ser Head of Engineering (N2 M10, N4 chefão).
@@ -75,6 +75,8 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 - **João Ferreira:** dev jovem da equipe da Harbourline em Lisboa. Não entendia os idioms das reuniões; revisou com o Rafa o guia de "plain English" (N5 M03).
 - **Família Shah:** os pais da Priya (Mr. e Mrs. Shah), a avó e o irmão Arjun, 17 anos, que fala gíria de Londres e ganha do Rafa no FIFA. Moram no norte de Londres (N5 M04).
 - **Aoibhinn e Gary:** a prima da Saoirse, de Belfast (30 anos em 29 de outubro do segundo ano), e o namorado dela, de East Belfast, que chama o Rafa de "big lad" (N5 M04).
+- **Larissa Andrade:** cofundadora e CEO da Capibaribe Pay, em Recife. Calma, precisa, sempre com um caderno; nunca promete o que não pode garantir (N5 M05).
+- **Shane Whelan:** fundador irlandês famoso de uma startup de crescimento rápido; diz que "processo é coisa de perdedor". Adversário do Rafa no debate da Liffey Tech Week (N5 M07).
 - **Bridget:** enfermeira que cantava músicas antigas em irlandês para a avó da Saoirse no hospital. Foi por causa dela que a Saoirse virou enfermeira (N3 M10).
 
 ---
