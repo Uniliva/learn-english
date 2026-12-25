@@ -34,7 +34,7 @@ Halina Kowalski. Dona do apartamento, polonesa que mora em Dublin há 40 anos, n
 **Papel:** inglês formal, burocracia, mostrar que inglês com sotaque também é inglês.
 
 ## Biscuit
-O gato de Tom. Não fala, mas aparece em muita confusão.
+O gato de Tom. Não fala, mas aparece em muita confusão. Desde janeiro do terceiro ano, mora com a Mrs. Kowalski, na poltrona do Michael (guarda compartilhada: o Tom visita às segundas).
 **Papel:** alívio cômico e desculpa para vocabulário de casa.
 
 ## Personagens de passagem
@@ -58,7 +58,7 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 - **Michael:** marinheiro irlandês, marido falecido da Mrs. Kowalski. Conheceu Halina no Rio em 1979 e escreveu para ela todo mês por sete anos. Morreu há 11 anos; a poltrona dele agora é do Biscuit aos sábados (N3 M01, N3 M03).
 - **Fiona Gallagher:** CTO da Brightloop. Uns 50 anos, cabelo grisalho curto, óculos de armação vermelha, vai de bicicleta. Calma na crise, defende a cultura *blameless* e diz "My door is open" (a porta dela, num prédio de 1890, literalmente não fecha) (N3 M04).
 - **Liam:** 25 anos, neto da Nora de Cork. Instrutor de surfe em Bundoran no verão irlandês e em Boa Viagem, Recife, no inverno. Loiro, bronzeado demais para a Irlanda (N0 M07, N3 M06).
-- **Saoirse:** (pronuncia "sír-xa") de Galway, enfermeira, plantões de 12 horas. Cabelo escuro cacheado, ri de tudo, odeia frio e mesmo assim surfa. Conheceu Rafa na primeira aula de surfe em Bundoran (N3 M06).
+- **Saoirse:** (pronuncia "sír-xa") de Galway, enfermeira, plantões de 12 horas. Cabelo escuro cacheado, ri de tudo, odeia frio e mesmo assim surfa. Conheceu Rafa na primeira aula de surfe em Bundoran (N3 M06). Namora o Rafa desde setembro do primeiro ano. Candidatou-se a um cargo de um ano num projeto de pesquisa em saúde global em Recife, a partir de setembro do terceiro ano, e estuda português (N5 M10).
 
 - **Ronan:** de Vendas na Brightloop. Mesa ao lado da cozinha, formiga, tem uma gaveta só de biscoitos. Pergunta sobre reembolsos em todo all-hands (N3 M04, M07).
 - **Owen:** de Finanças na Brightloop. Cardigã e óculos; usa a mesma caneca há dez anos como lancheira (sanduíche de cheddar com picles). Não come bolo. Testemunha-chave do caso do bolo (N3 M07).
@@ -66,7 +66,7 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 - **Margaret Doyle:** presidente do conselho (chair of the board) da Brightloop, mora em Londres. Não costuma comer sobremesa e comeu três fatias do bolo de rolo. Quer conhecer o Rafa (N3 M07) Cabelo prateado, colar de pérolas, "trinta anos em conselhos". Recebeu o Rafa em 19 de outubro e pediu o processo de incidentes da empresa (N4 M01).
 - **Mr. Doherty:** Frank Doherty, vizinho do último andar, uns 80 anos, viúvo, suspensórios. Vê tudo da janela. Guarda a chave reserva da Mrs. Kowalski na lata de biscoitos (N3 M08).
 - **Dessie:** dançarino do tea dance do Shelbourne, com ciúmes do Garda Brennan (N3 M08).
-- **Marta Ruiz:** desenvolvedora front-end de Sevilha, 26 anos, entrou na Brightloop em 13 de setembro. Fala rápido e alto, cumprimenta com dois beijinhos, almoçava às 15h e não se conforma com o sanduíche das 12h30. Rafa é o "buddy" dela (N3 M09).
+- **Marta Ruiz:** desenvolvedora front-end de Sevilha, 26 anos, entrou na Brightloop em 13 de setembro. Fala rápido e alto, cumprimenta com dois beijinhos, almoçava às 15h e não se conforma com o sanduíche das 12h30. Rafa é o "buddy" dela (N3 M09). Em janeiro do terceiro ano, aluga o antigo quarto do Rafa no prédio da Mrs. Kowalski (N5 M10).
 - **Mick:** dono do pub em frente ao flat, onde o The Immersion tocou pela primeira vez. Marcou uma quiz night no mesmo dia do show de 10 anos e topou juntar os dois (N4 M06). Organiza um open mic de comédia no pub e ofereceu ao Rafa um horário fixo por mês (N5 M06).
 - **David Hughes:** cliente de Londres, da Harbourline Payments. Terno cinza, pergunta difícil sobre o regulador no Brightloop Day; convidou o Rafa para apresentar em Londres em junho (N4 M08).
 - **Deirdre Nolan:** do RH da Brightloop. Fez a carta do empregador para a renovação do visto do Rafa e esqueceu de assinar (N4 M10).

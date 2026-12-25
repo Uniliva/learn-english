@@ -366,8 +366,19 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [Same news, three tones](curso/nivel-5-fluencia/modulo-08-escrita-avancada/licao-03-same-news-three-tones.md)
   - 🟢 [Brazilian engineer wins debate](curso/nivel-5-fluencia/modulo-08-escrita-avancada/licao-04-engineer-wins-debate.md)
   - 🟢 [Revisão: Escrita avançada](curso/nivel-5-fluencia/modulo-08-escrita-avancada/revisao.md)
-- ⚪ [Módulo 09: Storytelling](curso/nivel-5-fluencia/modulo-09-storytelling/index.md)
-- ⚪ [Módulo 10: A decisão](curso/nivel-5-fluencia/modulo-10-a-decisao/index.md)
+- 🟢 [Módulo 09: Storytelling](curso/nivel-5-fluencia/modulo-09-storytelling/index.md)
+  - 🟢 [I was about to give up](curso/nivel-5-fluencia/modulo-09-storytelling/licao-01-i-was-about-to.md)
+  - 🟢 [So I'm standing there...](curso/nivel-5-fluencia/modulo-09-storytelling/licao-02-so-im-standing-there.md)
+  - 🟢 [It wasn't until later that I understood](curso/nivel-5-fluencia/modulo-09-storytelling/licao-03-it-wasnt-until.md)
+  - 🟢 [Looking back, ...](curso/nivel-5-fluencia/modulo-09-storytelling/licao-04-looking-back.md)
+  - 🟢 [Revisão: Storytelling](curso/nivel-5-fluencia/modulo-09-storytelling/revisao.md)
+- 🟢 [Módulo 10: A decisão](curso/nivel-5-fluencia/modulo-10-a-decisao/index.md)
+  - 🟢 [I've decided](curso/nivel-5-fluencia/modulo-10-a-decisao/licao-01-ive-decided.md)
+  - 🟢 [Please accept this letter as formal notice](curso/nivel-5-fluencia/modulo-10-a-decisao/licao-02-please-accept-this-letter.md)
+  - 🟢 [It's the end of an era](curso/nivel-5-fluencia/modulo-10-a-decisao/licao-03-the-end-of-an-era.md)
+  - 🟢 [This time next month, I'll be landing](curso/nivel-5-fluencia/modulo-10-a-decisao/licao-04-this-time-next-month.md)
+  - 🟢 [Revisão: A decisão](curso/nivel-5-fluencia/modulo-10-a-decisao/revisao.md)
+- 👾 [Chefão do nível](curso/nivel-5-fluencia/chefao.md)
 
 ## [Nível 6: Além (C2)](curso/nivel-6-alem/index.md)
 
@@ -390,4 +401,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 280 prontas, 0 em rascunho.
+**Lições:** 290 prontas, 0 em rascunho.
