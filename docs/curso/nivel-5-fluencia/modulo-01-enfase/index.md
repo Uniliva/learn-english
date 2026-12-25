@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Ênfase
 nivel: 5
 modulo: 01
-status: planejado
+status: pronto
 ---
 
 # Módulo 01: Ênfase
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: Never have I been so surprised](licao-01-never-have-i-been-so-surprised.md)
+- [Lição 02: No sooner had we arrived than...](licao-02-no-sooner-had-we-arrived.md)
+- [Lição 03: Should you require accommodation...](licao-03-should-you-require.md)
+- [Lição 04: Little did I know...](licao-04-little-did-i-know.md)
+- [Revisão do módulo](revisao.md)

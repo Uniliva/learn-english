@@ -318,8 +318,18 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 
 ## [Nível 5: Fluência (C1)](curso/nivel-5-fluencia/index.md)
 
-- ⚪ [Módulo 01: Ênfase](curso/nivel-5-fluencia/modulo-01-enfase/index.md)
-- ⚪ [Módulo 02: Deveria ter](curso/nivel-5-fluencia/modulo-02-deveria-ter/index.md)
+- 🟢 [Módulo 01: Ênfase](curso/nivel-5-fluencia/modulo-01-enfase/index.md)
+  - 🟢 [Never have I been so surprised](curso/nivel-5-fluencia/modulo-01-enfase/licao-01-never-have-i-been-so-surprised.md)
+  - 🟢 [No sooner had we arrived than...](curso/nivel-5-fluencia/modulo-01-enfase/licao-02-no-sooner-had-we-arrived.md)
+  - 🟢 [Should you require accommodation...](curso/nivel-5-fluencia/modulo-01-enfase/licao-03-should-you-require.md)
+  - 🟢 [Little did I know...](curso/nivel-5-fluencia/modulo-01-enfase/licao-04-little-did-i-know.md)
+  - 🟢 [Revisão: Ênfase](curso/nivel-5-fluencia/modulo-01-enfase/revisao.md)
+- 🟢 [Módulo 02: Deveria ter](curso/nivel-5-fluencia/modulo-02-deveria-ter/index.md)
+  - 🟢 [We should have tested it](curso/nivel-5-fluencia/modulo-02-deveria-ter/licao-01-we-should-have-tested-it.md)
+  - 🟢 [We could have asked](curso/nivel-5-fluencia/modulo-02-deveria-ter/licao-02-we-could-have-asked.md)
+  - 🟢 [You needn't have brought a cake](curso/nivel-5-fluencia/modulo-02-deveria-ter/licao-03-you-neednt-have.md)
+  - 🟢 [It might have been worth...](curso/nivel-5-fluencia/modulo-02-deveria-ter/licao-04-it-might-have-been-worth.md)
+  - 🟢 [Revisão: Deveria ter](curso/nivel-5-fluencia/modulo-02-deveria-ter/revisao.md)
 - ⚪ [Módulo 03: Idioms no trabalho](curso/nivel-5-fluencia/modulo-03-idioms-trabalho/index.md)
 - ⚪ [Módulo 04: Gírias e sotaques](curso/nivel-5-fluencia/modulo-04-girias/index.md)
 - ⚪ [Módulo 05: Negociação](curso/nivel-5-fluencia/modulo-05-negociacao/index.md)
@@ -331,7 +341,12 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 
 ## [Nível 6: Além (C2)](curso/nivel-6-alem/index.md)
 
-- ⚪ [Módulo 01: A definir](curso/nivel-6-alem/modulo-01-a-definir/index.md)
+- ⚪ [Módulo 01: Nuances](curso/nivel-6-alem/modulo-01-nuances/index.md)
+- ⚪ [Módulo 02: Números e tendências](curso/nivel-6-alem/modulo-02-numeros-e-tendencias/index.md)
+- ⚪ [Módulo 03: Literatura](curso/nivel-6-alem/modulo-03-literatura/index.md)
+- ⚪ [Módulo 04: Ensinar](curso/nivel-6-alem/modulo-04-ensinar/index.md)
+- ⚪ [Módulo 05: Entre culturas](curso/nivel-6-alem/modulo-05-entre-culturas/index.md)
+- ⚪ [Módulo 06: Domingo](curso/nivel-6-alem/modulo-06-domingo/index.md)
 
 ## Trilhas extras
 
@@ -345,4 +360,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 240 prontas, 0 em rascunho.
+**Lições:** 250 prontas, 0 em rascunho.

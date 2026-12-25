@@ -3,7 +3,7 @@ tipo: modulo
 titulo: Deveria ter
 nivel: 5
 modulo: 02
-status: planejado
+status: pronto
 ---
 
 # Módulo 02: Deveria ter
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: We should have tested it](licao-01-we-should-have-tested-it.md)
+- [Lição 02: We could have asked](licao-02-we-could-have-asked.md)
+- [Lição 03: You needn't have brought a cake](licao-03-you-neednt-have.md)
+- [Lição 04: It might have been worth...](licao-04-it-might-have-been-worth.md)
+- [Revisão do módulo](revisao.md)

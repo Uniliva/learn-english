@@ -95,4 +95,9 @@ Quando um ponto ganhar uma explicação de consulta própria (mais completa que 
 
 | Tópico | Onde |
 |---|---|
-| Nuances finas, literatura, registro acadêmico | [N6 M01: A definir](../curso/nivel-6-alem/modulo-01-a-definir/index.md) |
+| Conotação, quase sinônimos, collocations de precisão | [N6 M01: Nuances](../curso/nivel-6-alem/modulo-01-nuances/index.md) |
+| Descrever dados e tendências; persuasão com evidência | [N6 M02: Números e tendências](../curso/nivel-6-alem/modulo-02-numeros-e-tendencias/index.md) |
+| Linguagem figurada e registro literário | [N6 M03: Literatura](../curso/nivel-6-alem/modulo-03-literatura/index.md) |
+| Metalinguagem: explicar e corrigir | [N6 M04: Ensinar](../curso/nivel-6-alem/modulo-04-ensinar/index.md) |
+| Pragmática: implicatura, indiretas, polidez | [N6 M05: Entre culturas](../curso/nivel-6-alem/modulo-05-entre-culturas/index.md) |
+| Revisão geral de C2 | [N6 M06: Domingo](../curso/nivel-6-alem/modulo-06-domingo/index.md) |

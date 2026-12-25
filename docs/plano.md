@@ -145,10 +145,15 @@ Somando as trilhas extras, séries e conversação, dá uns 18 meses do zero ao 
 
 ## Nível 6: Além (C2)
 
-**Temporada 6: em aberto.** Nível aberto para quando o resto estiver pronto: literatura, nuance, especialização e o que você quiser explorar.
+**Temporada 6: Além.** Rafa volta para Recife e descobre que o inglês continua: nuance, literatura, ensino e a ponte entre duas culturas.
 
 | # | Módulo | Na história | Gramática | Vocabulário | Missão |
 |---|---|---|---|---|---|
-| 01 | [A definir](curso/nivel-6-alem/modulo-01-a-definir/index.md) | A definir | Nuances finas, literatura, registro acadêmico | a definir | a definir |
+| 01 | [Nuances](curso/nivel-6-alem/modulo-01-nuances/index.md) | Os primeiros meses como Head of Engineering em Recife: escrever para investidores e parceiros escolhendo a palavra exata | Conotação, quase sinônimos, collocations de precisão; falsos amigos sutis | conotação, registro, precisão | Reescrever um texto escolhendo a palavra exata |
+| 02 | [Números e tendências](curso/nivel-6-alem/modulo-02-numeros-e-tendencias/index.md) | A primeira reunião do conselho da Capibaribe Pay em inglês | Descrever dados e tendências; precisão com números; persuasão baseada em evidência | dados, finanças, crescimento | Apresentar um gráfico em 2 minutos |
+| 03 | [Literatura](curso/nivel-6-alem/modulo-03-literatura/index.md) | As cartas que o avô escreveu à avó em 1964 | Linguagem figurada; metáfora, ritmo e registro literário; traduzir com alma | literatura, emoções, memória | Traduzir (ou escrever) uma carta ou poema curto |
+| 04 | [Ensinar](curso/nivel-6-alem/modulo-04-ensinar/index.md) | Rafa dá aulas de inglês ao time e volta à escola da Dona Ana | Metalinguagem: explicar gramática, dar feedback, corrigir com tato | ensino, aprendizagem | Explicar um ponto de inglês para alguém |
+| 05 | [Entre culturas](curso/nivel-6-alem/modulo-05-entre-culturas/index.md) | A parceria Brightloop–Capibaribe e a chegada da Saoirse a Recife | Pragmática: implicatura, indiretas, ironia e polidez entre culturas | cultura, mal-entendidos | Explicar um mal-entendido cultural e como resolvê-lo |
+| 06 | [Domingo](curso/nivel-6-alem/modulo-06-domingo/index.md) | A formatura da Bia e o último almoço de domingo na casa da avó | Revisão geral de C2: registro, nuance, narrativa e discurso | tudo | Escrever ou gravar a sua própria história com o inglês |
 
 **Fim do nível:** chefão em `curso/nivel-6-alem/chefao.md`.

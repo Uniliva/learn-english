@@ -44,7 +44,7 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 - **Carla:** atendente do check-in no aeroporto do Recife. Topou fazer o check-in em inglês para Rafa treinar (N0 M07).
 - **Nora:** senhora irlandesa de Cork, 70 anos, vizinha de assento no voo para Lisboa. Fala muito, chama todo mundo de *love* e diz *grand* para tudo. O neto, Liam, é professor de surfe em Recife (N0 M07).
 - **Ciarán:** funcionário jovem do supermercado da esquina, em Stoneybatter. Indica a Capel Street para achar comida brasileira (N1 M04).
-- **Kasia:** polonesa que trabalha no "Sabor do Brasil", mercadinho brasileiro na Capel Street. Sabe falar "obrigada" e "feijão" e conhece os produtos brasileiros melhor que muito brasileiro (N1 M04).
+- **Kasia:** polonesa que trabalha no "Sabor do Brasil", mercadinho brasileiro na Capel Street. Sabe falar "obrigada" e "feijão" e conhece os produtos brasileiros melhor que muito brasileiro (N1 M04). Nome completo: Katarzyna Nowak; os pais, Andrzej e a esposa, moram em Gdańsk. Namorou o Tom em segredo desde maio do primeiro ano e casou com ele em 6 de agosto do segundo ano (N5 M01).
 - **Darragh:** atendente da loja de celular na Henry Street. Uns 20 anos, fala *Hiya*, *No bother* e *Deadly!*. Tem um primo em São Paulo (N1 M05).
 - **Fergal** e **Niamh:** os outros integrantes do The Immersion, a banda do Tom. Fergal toca bateria e tem uma van azul muito velha; Niamh toca baixo e escreve os setlists (N2 M03).
 - **Ger:** funcionário do posto perto de Athlone que guardou o case do Tom (N2 M03).
