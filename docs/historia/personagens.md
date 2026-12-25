@@ -78,6 +78,9 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 - **Larissa Andrade:** cofundadora e CEO da Capibaribe Pay, em Recife. Calma, precisa, sempre com um caderno; nunca promete o que não pode garantir (N5 M05).
 - **Shane Whelan:** fundador irlandês famoso de uma startup de crescimento rápido; diz que "processo é coisa de perdedor". Adversário do Rafa no debate da Liffey Tech Week (N5 M07).
 - **Orla Kenny:** jornalista de tecnologia, moderou o debate da Liffey Tech Week e edita a newsletter TechLiffey (40 mil leitores). Encomendou e editou o artigo "Move fast and fix things" (N5 M07, M08).
+- **Thiago:** dev de 23 anos, de Caruaru, o mais novo do time da Capibaribe Pay; entusiasmado, escreve inglês "grande demais" e cai nos falsos amigos (N6 M01).
+- **Camila Barros:** líder de QA da Capibaribe Pay, 35 anos, de Olinda. Precisa, seca, acha todos os bugs; "English is a dance" (N6 M01, M02).
+- **Helen Marsh:** investidora de risco de Londres, óculos prateados, famosa por fazer a pergunta que destrói apresentações (N6 M02).
 - **Bridget:** enfermeira que cantava músicas antigas em irlandês para a avó da Saoirse no hospital. Foi por causa dela que a Saoirse virou enfermeira (N3 M10).
 
 ---

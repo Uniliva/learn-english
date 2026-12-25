@@ -3,7 +3,7 @@ tipo: modulo
 titulo: "Nuances"
 nivel: 6
 modulo: 01
-status: planejado
+status: pronto
 ---
 
 # Módulo 01: Nuances
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: Cheap or affordable?](licao-01-cheap-or-affordable.md)
+- [Lição 02: A glitch, not a disaster](licao-02-a-glitch-not-a-disaster.md)
+- [Lição 03: Highly likely, deeply concerned](licao-03-highly-likely.md)
+- [Lição 04: She's very sympathetic (and other traps)](licao-04-subtle-false-friends.md)
+- [Revisão do módulo](revisao.md)

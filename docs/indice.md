@@ -382,8 +382,18 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 
 ## [Nível 6: Além (C2)](curso/nivel-6-alem/index.md)
 
-- ⚪ [Módulo 01: Nuances](curso/nivel-6-alem/modulo-01-nuances/index.md)
-- ⚪ [Módulo 02: Números e tendências](curso/nivel-6-alem/modulo-02-numeros-e-tendencias/index.md)
+- 🟢 [Módulo 01: Nuances](curso/nivel-6-alem/modulo-01-nuances/index.md)
+  - 🟢 [Cheap or affordable?](curso/nivel-6-alem/modulo-01-nuances/licao-01-cheap-or-affordable.md)
+  - 🟢 [A glitch, not a disaster](curso/nivel-6-alem/modulo-01-nuances/licao-02-a-glitch-not-a-disaster.md)
+  - 🟢 [Highly likely, deeply concerned](curso/nivel-6-alem/modulo-01-nuances/licao-03-highly-likely.md)
+  - 🟢 [She's very sympathetic (and other traps)](curso/nivel-6-alem/modulo-01-nuances/licao-04-subtle-false-friends.md)
+  - 🟢 [Revisão: Nuances](curso/nivel-6-alem/modulo-01-nuances/revisao.md)
+- 🟢 [Módulo 02: Números e tendências](curso/nivel-6-alem/modulo-02-numeros-e-tendencias/index.md)
+  - 🟢 [Transactions rose sharply](curso/nivel-6-alem/modulo-02-numeros-e-tendencias/licao-01-rose-sharply.md)
+  - 🟢 [Three per cent or three percentage points?](curso/nivel-6-alem/modulo-02-numeros-e-tendencias/licao-02-percentage-points.md)
+  - 🟢 [This growth was driven by...](curso/nivel-6-alem/modulo-02-numeros-e-tendencias/licao-03-driven-by.md)
+  - 🟢 [The headline number is...](curso/nivel-6-alem/modulo-02-numeros-e-tendencias/licao-04-the-headline-number.md)
+  - 🟢 [Revisão: Números e tendências](curso/nivel-6-alem/modulo-02-numeros-e-tendencias/revisao.md)
 - ⚪ [Módulo 03: Literatura](curso/nivel-6-alem/modulo-03-literatura/index.md)
 - ⚪ [Módulo 04: Ensinar](curso/nivel-6-alem/modulo-04-ensinar/index.md)
 - ⚪ [Módulo 05: Entre culturas](curso/nivel-6-alem/modulo-05-entre-culturas/index.md)
@@ -401,4 +411,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 290 prontas, 0 em rascunho.
+**Lições:** 300 prontas, 0 em rascunho.

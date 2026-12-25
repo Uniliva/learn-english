@@ -3,7 +3,7 @@ tipo: modulo
 titulo: "Números e tendências"
 nivel: 6
 modulo: 02
-status: planejado
+status: pronto
 ---
 
 # Módulo 02: Números e tendências
@@ -18,4 +18,8 @@ status: planejado
 
 ## Lições
 
-Planejado: 4 lições de 15 a 20 minutos e uma revisão (`revisao.md`).
+- [Lição 01: Transactions rose sharply](licao-01-rose-sharply.md)
+- [Lição 02: Three per cent or three percentage points?](licao-02-percentage-points.md)
+- [Lição 03: This growth was driven by...](licao-03-driven-by.md)
+- [Lição 04: The headline number is...](licao-04-the-headline-number.md)
+- [Revisão do módulo](revisao.md)

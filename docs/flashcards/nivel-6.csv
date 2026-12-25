@@ -1,1 +1,113 @@
 frente;verso;tags
+affordable;acessível (preço, positivo);n6 m01 l01
+cost-effective;com bom custo-benefício;n6 m01 l01
+cheap;barato (às vezes = de má qualidade);n6 m01 l01
+determined;determinado (positivo);n6 m01 l01
+stubborn;teimoso (negativo);n6 m01 l01
+frugal;econômico, cuidadoso com dinheiro;n6 m01 l01
+stingy;mão de vaca;n6 m01 l01
+ambitious;ambicioso (em inglês, geralmente positivo);n6 m01 l01
+aroma / scent / stench;aroma / perfume / fedor;n6 m01 l01
+slim / skinny;magro (elegante) / magricela;n6 m01 l01
+connotation;conotação;n6 m01 l01
+😬 Our product is cheap.;🙂 Our product is affordable.;n6 m01 l01
+a glitch;uma pequena falha técnica;n6 m01 l02
+a hiccup;um probleminha passageiro;n6 m01 l02
+an issue;um problema (neutro, trabalho);n6 m01 l02
+a setback;um revés;n6 m01 l02
+a minor / major issue;um problema menor / grave;n6 m01 l02
+a brief disruption;uma breve interrupção;n6 m01 l02
+to prevent a recurrence;evitar que se repita;n6 m01 l02
+annoyed → frustrated → angry → furious;irritado → frustrado → bravo → furioso;n6 m01 l02
+be fond of;gostar de (com carinho);n6 m01 l02
+Accurate is calm.;Preciso é calmo.;n6 m01 l02
+😬 a huge disaster (12 minutes);🙂 a brief disruption;n6 m01 l02
+❌ a big issue small;✅ a minor issue;n6 m01 l02 erro-classico
+highly likely;muito provável;n6 m01 l03
+deeply concerned;profundamente preocupado;n6 m01 l03
+fully aware;totalmente ciente;n6 m01 l03
+bitterly disappointed;amargamente decepcionado;n6 m01 l03
+heavy traffic;tráfego intenso;n6 m01 l03
+a high / significant risk;um risco alto / significativo;n6 m01 l03
+meet / miss a deadline;cumprir / perder um prazo;n6 m01 l03
+draw / reach a conclusion;chegar a uma conclusão;n6 m01 l03
+reach an agreement;chegar a um acordo;n6 m01 l03
+pose a risk;representar um risco;n6 m01 l03
+raise a concern;levantar uma preocupação;n6 m01 l03
+❌ strong traffic / take a conclusion;✅ heavy traffic / draw a conclusion;n6 m01 l03 erro-classico
+eventually;no fim, depois de muito tempo (≠ eventualmente);n6 m01 l04
+occasionally;de vez em quando (= eventualmente);n6 m01 l04
+sympathetic;solidário, compreensivo (≠ simpático);n6 m01 l04
+friendly / nice;simpático;n6 m01 l04
+comprehensive;abrangente, completo (≠ compreensivo);n6 m01 l04
+understanding;compreensivo (pessoa);n6 m01 l04
+disappointed;decepcionado (≠ deceived);n6 m01 l04
+attend a meeting;comparecer a uma reunião;n6 m01 l04
+answer the phone;atender o telefone;n6 m01 l04
+resume;retomar (≠ resumir);n6 m01 l04
+summarise;resumir;n6 m01 l04
+No harm done.;Não foi nada. / Sem problema.;n6 m01 l04
+the four nuance checks;as quatro checagens de nuance;n6 m01 revisao
+Save "major" for when it's major.;Guarde "grave" para quando for grave.;n6 m01 revisao
+If in doubt, ask.;Na dúvida, pergunte.;n6 m01 revisao
+I've stopped writing "very".;Parei de escrever "very".;n6 m01 revisao
+the first board meeting of the year;a primeira reunião do conselho do ano;n6 m01 revisao
+Harbourline has invested in us.;A Harbourline investiu em nós.;n6 m01 revisao
+a spreadsheet with forty tabs;uma planilha com quarenta abas;n6 m01 revisao
+Numbers are the most precise words of all.;Números são as palavras mais precisas de todas.;n6 m01 revisao
+rose sharply;subiu acentuadamente;n6 m02 l01
+dipped slightly;teve uma leve queda;n6 m02 l01
+grew steadily;cresceu de forma constante;n6 m02 l01
+fell dramatically;caiu drasticamente;n6 m02 l01
+levelled off / stabilised;estabilizou;n6 m02 l01
+peaked at;atingiu o pico de;n6 m02 l01
+soar / plunge;disparar / despencar;n6 m02 l01
+fluctuate;oscilar;n6 m02 l01
+a sharp rise / a dramatic fall;um aumento acentuado / uma queda drástica;n6 m02 l01
+❌ Transactions raised.;✅ Transactions rose.;n6 m02 l01 erro-classico
+❌ Revenue grew up 50%.;✅ Revenue grew by 50%.;n6 m02 l01 erro-classico
+the error rate;a taxa de erro;n6 m02 l01
+percentage points;pontos percentuais;n6 m02 l02
+a 75% reduction;uma redução de 75%;n6 m02 l02
+rose from X to Y;subiu de X para Y;n6 m02 l02
+rose by 20%;subiu 20%;n6 m02 l02
+more than doubled;mais que dobrou;n6 m02 l02
+two and a half times;duas vezes e meia;n6 m02 l02
+just under 5,000;pouco menos de 5.000;n6 m02 l02
+well over;bem mais de;n6 m02 l02
+the vast majority;a grande maioria;n6 m02 l02
+one in fifty;um em cada cinquenta;n6 m02 l02
+❌ It increased in 20%.;✅ It increased by 20%.;n6 m02 l02 erro-classico
+❌ less customers;✅ fewer customers;n6 m02 l02 erro-classico
+was largely driven by;foi impulsionado principalmente por;n6 m02 l03
+compared with;comparado com;n6 m02 l03
+twice as many... as;o dobro de... que;n6 m02 l03
+three times higher than;três vezes maior que;n6 m02 l03
+By contrast, ...;Em contrapartida, ...;n6 m02 l03
+word of mouth;boca a boca;n6 m02 l03
+appears to be largely attributable to;parece ser atribuível em grande parte a;n6 m02 l03
+coincided with;coincidiu com;n6 m02 l03
+as a result of;como resultado de;n6 m02 l03
+a controlled experiment;um experimento controlado;n6 m02 l03
+❌ two times more clients that before;✅ twice as many clients as before;n6 m02 l03 erro-classico
+for the first time in living memory;pela primeira vez em séculos (exagero);n6 m02 l03
+The headline number is...;O número principal é...;n6 m02 l04
+To put this in perspective, ...;Para colocar isso em perspectiva, ...;n6 m02 l04
+In other words, ...;Em outras palavras, ...;n6 m02 l04
+What this means is that...;O que isso significa é que...;n6 m02 l04
+It's worth noting that...;Vale notar que...;n6 m02 l04
+One caveat: ...;Uma ressalva: ...;n6 m02 l04
+We should be cautious about...;Devemos ter cautela com...;n6 m02 l04
+The key takeaway is...;A principal mensagem é...;n6 m02 l04
+What keeps you awake at night?;O que tira o seu sono?;n6 m02 l04
+zero point eight per cent;zero vírgula oito por cento;n6 m02 l04
+❌ It worths noting...;✅ It's worth noting...;n6 m02 l04 erro-classico
+a venture capitalist;um investidor de risco;n6 m02 l04
+a reduction of roughly 80%;uma redução de cerca de 80%;n6 m02 revisao
+Over the same period, ...;No mesmo período, ...;n6 m02 revisao
+compared with two days previously;comparado com dois dias antes;n6 m02 revisao
+extrapolate;extrapolar;n6 m02 revisao
+The board approved...;O conselho aprovou...;n6 m02 revisao
+Clear, honest, no fog.;Claro, honesto, sem névoa.;n6 m02 revisao
+a biscuit tin;uma lata de biscoitos;n6 m02 revisao
+She should know where she's coming to.;Ela deveria saber para onde está vindo.;n6 m02 revisao
