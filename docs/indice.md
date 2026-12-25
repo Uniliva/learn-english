@@ -394,8 +394,18 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
   - 🟢 [This growth was driven by...](curso/nivel-6-alem/modulo-02-numeros-e-tendencias/licao-03-driven-by.md)
   - 🟢 [The headline number is...](curso/nivel-6-alem/modulo-02-numeros-e-tendencias/licao-04-the-headline-number.md)
   - 🟢 [Revisão: Números e tendências](curso/nivel-6-alem/modulo-02-numeros-e-tendencias/revisao.md)
-- ⚪ [Módulo 03: Literatura](curso/nivel-6-alem/modulo-03-literatura/index.md)
-- ⚪ [Módulo 04: Ensinar](curso/nivel-6-alem/modulo-04-ensinar/index.md)
+- 🟢 [Módulo 03: Literatura](curso/nivel-6-alem/modulo-03-literatura/index.md)
+  - 🟢 [A hammock without a breeze](curso/nivel-6-alem/modulo-03-literatura/licao-01-a-hammock-without-a-breeze.md)
+  - 🟢 [Tread softly](curso/nivel-6-alem/modulo-03-literatura/licao-02-tread-softly.md)
+  - 🟢 [There's no direct equivalent](curso/nivel-6-alem/modulo-03-literatura/licao-03-no-direct-equivalent.md)
+  - 🟢 [Show, don't tell](curso/nivel-6-alem/modulo-03-literatura/licao-04-show-dont-tell.md)
+  - 🟢 [Revisão: Literatura](curso/nivel-6-alem/modulo-03-literatura/revisao.md)
+- 🟢 [Módulo 04: Ensinar](curso/nivel-6-alem/modulo-04-ensinar/index.md)
+  - 🟢 [It just sounds wrong](curso/nivel-6-alem/modulo-04-ensinar/licao-01-it-just-sounds-wrong.md)
+  - 🟢 [Close, but not quite](curso/nivel-6-alem/modulo-04-ensinar/licao-02-close-but-not-quite.md)
+  - 🟢 [Let me put it another way](curso/nivel-6-alem/modulo-04-ensinar/licao-03-let-me-put-it-another-way.md)
+  - 🟢 [The more you speak](curso/nivel-6-alem/modulo-04-ensinar/licao-04-the-more-you-speak.md)
+  - 🟢 [Revisão: Ensinar](curso/nivel-6-alem/modulo-04-ensinar/revisao.md)
 - ⚪ [Módulo 05: Entre culturas](curso/nivel-6-alem/modulo-05-entre-culturas/index.md)
 - ⚪ [Módulo 06: Domingo](curso/nivel-6-alem/modulo-06-domingo/index.md)
 
@@ -411,4 +421,4 @@ Legenda: ⚪ planejado · 🟡 rascunho · 🟢 pronto
 - [Phrasal verbs](trilhas/phrasal-verbs/index.md) (0 itens)
 - [Pronúncia](trilhas/pronuncia/index.md) (0 itens)
 
-**Lições:** 300 prontas, 0 em rascunho.
+**Lições:** 310 prontas, 0 em rascunho.
