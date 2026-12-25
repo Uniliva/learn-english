@@ -21,7 +21,7 @@ Primeira lição, nada para lembrar ainda. A partir da próxima, toda lição co
 
 ## 🎬 Cena
 
-*Segunda-feira, 7h da manhã, Recife. Rafa abre o notebook ainda de pijama e vê um e-mail com o assunto "Job opportunity at Brightloop 🚀". Duas horas depois, já de camisa (e bermuda), Rafa está numa videochamada.*
+*Segunda-feira, 7h da manhã, Recife. Rafa abre o notebook ainda de pijama e vê um e-mail com o assunto "Job opportunity at Brightloop 🚀". Uma hora depois, já de camisa (e bermuda), Rafa está numa videochamada.*
 
 **Maya:** Hi! Can you hear me?
 

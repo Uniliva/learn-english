@@ -18,10 +18,10 @@ criado: 2026-12-03
 > 🎄 **OPERATION LIMA CHRISTMAS**
 >
 > **Confirmed (it's in the calendar!)**
-> - Sat 19 Dec: Grandma, Mom and Bia are landing at 17:45. Rafa and Jake are picking them up.
-> - Wed 23 Dec: Tom's band is playing a gig at the pub. Everybody's going.
-> - Thu 24 Dec: Rafa is cooking Christmas Eve dinner. Mrs. Kowalski is coming. (Garda Brennan too!)
-> - Sat 2 Jan: the family is flying back to Recife. The flight leaves at 19:20.
+> - Sun 19 Dec: Grandma, Mom and Bia are landing at 17:45. Rafa and Jake are picking them up.
+> - Thu 23 Dec: Tom's band is playing a gig at the pub. Everybody's going.
+> - Fri 24 Dec: Rafa is cooking Christmas Eve dinner. Mrs. Kowalski is coming. (Garda Brennan too!)
+> - Sun 2 Jan: the family is flying back to Recife. The flight leaves at 19:20.
 >
 > **Plans (we decided, but nothing is booked)**
 > - Grandma is going to bring bolo de rolo. Real bolo de rolo.

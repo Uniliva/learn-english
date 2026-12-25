@@ -28,7 +28,7 @@ criado: 2026-12-25
 
 ## 🎬 Cena
 
-*Sunday, 23 October, 1 p.m. After two days of testing at Harbourline, Rafa stayed in London for the weekend. Priya, who was visiting her family, invited him to Sunday lunch at her parents' house in north London. At the table: Mr and Mrs Shah, Priya's grandmother and her younger brother, Arjun, seventeen, who speaks very fast and never looks up from his phone.*
+*Sunday, 23 October, 1 p.m. After two days of testing at Harbourline, Rafa stayed in London for the weekend. Priya, who was visiting her family, invited him to Sunday lunch at her parents' house in north London. At the table: Mr and Mrs Shah, Priya's grandmother and Priya's young cousin, Arjun, seventeen, who speaks very fast and never looks up from his phone.*
 
 **Mrs. Shah:** Rafa, have some more. You look knackered.
 

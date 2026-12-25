@@ -40,7 +40,7 @@ criado: 2026-12-03
 
 **Jake:** Caramelo! Like the colour! And who's the boy next to you? The one with the ice cream?
 
-**Rafa:** That's my cousin Diego. My aunt's son. Now he's a dentist. *(aponta para os próprios dentes na foto)* Ironic.
+**Rafa:** That's my cousin Marcelo. My aunt's son. Now he's a dentist. *(aponta para os próprios dentes na foto)* Ironic.
 
 **Maya:** Do you have a big family?
 
@@ -167,7 +167,7 @@ d) My sister's son is my ___.
 **3. Responda sobre a cena:**
 
 a) Whose dog is Caramelo?
-b) Who's Diego?
+b) Who's Marcelo?
 c) Is Priya an only child?
 d) What's Jake's twin brother's name?
 

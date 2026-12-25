@@ -34,7 +34,7 @@ criado: 2026-12-03
 
 **Rafa:** I'm sitting down. And I have my residence card! Look!
 
-**Bia:** Amazing, congrats. Now listen. Here's the itinerary. We're flying on Friday, the 18th of December. Recife to Lisbon.
+**Bia:** Amazing, congrats. Now listen. Here's the itinerary. We're flying on Saturday, the 18th of December. Recife to Lisbon.
 
 **Rafa:** OK...
 
@@ -42,7 +42,7 @@ criado: 2026-12-03
 
 **Rafa:** Of course she is.
 
-**Bia:** The flight to Dublin departs at 15:30 and lands at 17:45. So, on Saturday the 19th, at a quarter to six, you're picking us up. With Jake.
+**Bia:** The flight to Dublin departs at 15:30 and lands at 17:45. So, on Sunday the 19th, at a quarter to six, you're picking us up. With Jake.
 
 **Rafa:** With Jake? Who told you that?
 
@@ -66,7 +66,7 @@ criado: 2026-12-03
 | **Confirmed!** | kân-fârmd | Confirmado! |
 | **Are you sitting down?** | ár iú sí-tin dáun | Você está sentado? |
 | **the itinerary** | di ai-tí-nâ-ré-ri | o roteiro, o itinerário |
-| **We're flying on Friday.** | uír flái-in ón frái-dêi | Vamos voar na sexta. |
+| **We're flying on Saturday.** | uír flái-in ón sá-târ-dêi | Vamos voar no sábado. |
 | **The flight leaves at 22:10.** | dâ fláit lívz ét tuén-ti tú tén | O voo sai às 22h10. |
 | **snacks for the whole airport** | snéks fór dâ rôul ér-pórt | lanche para o aeroporto inteiro |
 | **It lands at 17:45.** | it léndz ét sé-vân-tín fór-ti fáiv | Ele pousa às 17h45. |
@@ -177,7 +177,7 @@ b) What time does the flight to Dublin land?
 c) Who is Bia having a video call with?
 d) When are they going back?
 
-<details><summary>Resposta</summary>a) On Friday, the 18th of December. b) At 17:45 (a quarter to six). c) With Jake. d) On the 2nd of January.</details>
+<details><summary>Resposta</summary>a) On Saturday, the 18th of December. b) At 17:45 (a quarter to six). c) With Jake. d) On the 2nd of January.</details>
 
 **6. Traduza:**
 

@@ -17,7 +17,7 @@ criado: 2026-12-25
 
 > **🗺️ Rafa's Slang Map: three weekends, three Englishes**
 >
-> **London** I was **knackered** after two days of testing, but **chuffed** with the results. Then Priya's brother beat me at FIFA and I was **gutted**. He said I was "**bold**", which is a compliment. Everything is "**innit**", like our "né". Lunch cost twenty **quid** (not "quids").
+> **London** I was **knackered** after two days of testing, but **chuffed** with the results. Then Priya's cousin beat me at FIFA and I was **gutted**. He said I was "**bold**", which is a compliment. Everything is "**innit**", like our "né". Lunch cost twenty **quid** (not "quids").
 >
 > **Belfast** "**Bout ye?**" means "how are you?", and the answer is "**dead on**". Everything is **wee**, even a full pint. **Yer man** is the guy we're talking about. When someone says something silly, you say "**catch yourself on**". I was told I'm "a natural, **so I am**". I'm taking it.
 >

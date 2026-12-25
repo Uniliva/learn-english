@@ -50,7 +50,7 @@ criado: 2026-12-04
 
 **Rafa:** Can I ask you something? How long have you lived in Dublin?
 
-**Maya:** For six years. Since 2020. I came for a one-year contract, like you. I've been here for six years, and I've been team lead for three.
+**Maya:** For six years. Since 2021. I came for a one-year contract, like you. I've been here for six years, and I've been team lead for three.
 
 **Rafa:** Was it an easy decision? To stay?
 
@@ -80,7 +80,7 @@ criado: 2026-12-04
 | **with a raise** | uith a rêiz | com aumento |
 | **the best thing that's happened to...** | dâ bést thing déts ré-pând tu | a melhor coisa que já aconteceu com... |
 | **Take a week.** | têik a uík | Pensa por uma semana. |
-| **For six years. Since 2020.** | fór síks iírz. sins tuén-ti tuén-ti | Há seis anos. Desde 2020. |
+| **For six years. Since 2021.** | fór síks iírz. sins tuén-ti tuén-ti uân | Há seis anos. Desde 2021. |
 | **I've been team lead for three.** | áiv bín tím líd fór thrí | Sou líder do time há três. |
 | **I've missed a lot of birthdays.** | áiv mist a lót âv bârth-dêiz | Já perdi muitos aniversários. |
 | **I've built a life here.** | áiv bilt a láif rír | Construí uma vida aqui. |
@@ -107,7 +107,7 @@ fevereiro ───────────────────────�
 | for = **duração** (quanto tempo) | since = **ponto de partida** (desde quando) |
 |---|---|
 | **for** four months | **since** February |
-| **for** six years | **since** 2020 |
+| **for** six years | **since** 2021 |
 | **for** a long time | **since** I was a kid |
 | **for** two weeks | **since** Monday |
 | **for** ages *(há séculos)* | **since** last summer |
@@ -194,7 +194,7 @@ b) When does his contract end?
 c) What's the offer?
 d) How long has Maya lived in Dublin?
 
-<details><summary>Resposta</summary>a) For four and a half months. (Since February the first.) b) On the 31st of July. c) A two-year contract, with a raise. d) For six years. (Since 2020.)</details>
+<details><summary>Resposta</summary>a) For four and a half months. (Since February the first.) b) On the 31st of July. c) A two-year contract, with a raise. d) For six years. (Since 2021.)</details>
 
 **6. Traduza:**
 

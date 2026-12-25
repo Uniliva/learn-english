@@ -32,7 +32,7 @@ criado: 2026-12-25
 
 **Yasmin:** How long did it take you? To speak like this?
 
-**Rafa:** *(thinking honestly)* To speak like this? Almost three years in Dublin, and fifteen years of being bad before that. *(smiling at Dona Ana)* Sorry, Dona Ana.
+**Rafa:** *(thinking honestly)* To speak like this? Two years in Dublin, and fifteen years of being bad before that. *(smiling at Dona Ana)* Sorry, Dona Ana.
 
 **Dona Ana:** *(without turning around)* You were not bad. You were quiet. It's different.
 
@@ -58,7 +58,7 @@ criado: 2026-12-25
 
 **Rafa:** *(very quietly)* That's my e-mail.
 
-**Dona Ana:** Three years on that wall. Every class reads it on the first day. *(she puts her red pen in her bag)* I'm retiring in December, Rafael. Forty-one years. The sooner someone takes over that wall, the better.
+**Dona Ana:** Two years on that wall. Every class reads it on the first day. *(she puts her red pen in her bag)* I'm retiring in December, Rafael. Forty-one years. The sooner someone takes over that wall, the better.
 
 **Rafa:** *(after a long pause)* Once a month. Saturday mornings. An English club. Here.
 
@@ -84,7 +84,7 @@ criado: 2026-12-25
 
 ## 🧠 Gramática de bolso
 
-**Bia:** My brother's e-mail on a school wall for three years and he NEVER KNEW?! I'm telling Grandma. She's going to make a poster for the kitchen too. 😭
+**Bia:** My brother's e-mail on a school wall for two years and he NEVER KNEW?! I'm telling Grandma. She's going to make a poster for the kitchen too. 😭
 
 Two structures make reflections about learning (and life) sound clear and memorable at C2.
 
@@ -180,7 +180,7 @@ b) What does Dona Ana say about Rafa as a student?
 c) What's on the poster, and how long has it been there?
 d) What does Rafa offer to do, and why now?
 
-<details><summary>Resposta</summary>a) Almost three years in Dublin, and fifteen years of being "bad" before that. b) He wasn't bad; he was quiet. c) A quote from his e-mail ("They shouldn't be afraid of mistakes. They don't have to be perfect. They have to talk."), for three years. d) An English club once a month, on Saturday mornings, at the school, because Dona Ana is retiring in December and someone needs to "take over the wall".</details>
+<details><summary>Resposta</summary>a) Two years in Dublin, and fifteen years of being "bad" before that. b) He wasn't bad; he was quiet. c) A quote from his e-mail ("They shouldn't be afraid of mistakes. They don't have to be perfect. They have to talk."), for two years. d) An English club once a month, on Saturday mornings, at the school, because Dona Ana is retiring in December and someone needs to "take over the wall".</details>
 
 **6. Translate:**
 

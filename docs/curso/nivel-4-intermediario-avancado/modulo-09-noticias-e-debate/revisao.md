@@ -19,7 +19,7 @@ criado: 2026-12-10
 >
 > **Will AI replace us?** Apparently, yes. According to some headlines, AI will write all the code in five years. It seems that experts disagree, though, and the evidence tends to be less dramatic than the headlines.
 >
-> In this episode, five guests try to answer the question. Owen, from Finance, is absolutely convinced that numbers need a human who can say "that's strange". Marta, a front-end developer, is inclined to think that AI is just a tool, like a calculator. Our special guest, Mrs. Kowalski, firmly believes that a machine should never write a letter, and she has seven years of handwritten letters to prove it.
+> In this episode, four guests try to answer the question. Owen, from Finance, is absolutely convinced that numbers need a human who can say "that's strange". Marta, a front-end developer, is inclined to think that AI is just a tool, like a calculator. Our special guest, Mrs. Kowalski, firmly believes that a machine should never write a letter, and she has seven years of handwritten letters to prove it.
 >
 > On the one hand, our team's one-week experiment showed that AI tools are likely to save time on simple tasks. On the other hand, they tend to invent things, and they sound very confident even when they're wrong. While it's true that they make mistakes, so do humans. Having said that, a mistake from a tool you trust too much can be more dangerous than one from a colleague you check.
 >

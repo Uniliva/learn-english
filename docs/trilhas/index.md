@@ -7,7 +7,7 @@ Para criar uma trilha nova, crie a pasta com um `index.md` igual ao das outras (
 |---|---|---|
 | [Pronúncia](pronuncia/index.md) | A0 | Um som por item: th, h, r, vogais curtas e longas, -ed, -s, schwa, entonação, ligação entre palavras. |
 | [Falsos cognatos](falsos-cognatos/index.md) | A1 | Palavras que parecem português mas enganam: pretend, push, actually, library, parents, exquisite. |
-| [Phrasal verbs](phrasal-verbs/index.md) | A2 | Organizados por partícula (up, out, off, on, down. |
+| [Phrasal verbs](phrasal-verbs/index.md) | A2 | Organizados por partícula (up, out, off, on, down) |
 | [Expressões idiomáticas](expressoes-idiomaticas/index.md) | B1 | Idioms agrupados por tema, sempre com a história de onde vieram quando ela for boa. |
 | [Inglês para tech](ingles-para-tech/index.md) | A2 | Inglês do dia a dia de quem trabalha com tecnologia: daily/standup, code review, comentários de PR, documentação, entrevista técnica, falar de arquitetura. |
 | [Listening: séries, podcasts e vídeos](listening/index.md) | A1 | Indicações por nível, com roteiro de como assistir (com legenda em inglês, depois sem, depois shadowing de uma cena). |

@@ -36,7 +36,7 @@ criado: 2026-12-25
 
 **Larissa:** Not very. Our investors want the team complete before the new year. What did you have in mind?
 
-**Rafa:** The sixteenth. I'm doing a talk on the thirtieth, a storytelling event on the eighth, and I'd like to finish Bridge's pilot properly. I'd rather decide well than decide fast.
+**Rafa:** The sixteenth. Bridge's pilot runs until the fifteenth, and I'd like to finish it properly. I'd rather decide well than decide fast.
 
 **Diego:** *(to Larissa)* Could we meet halfway? The ninth?
 
@@ -171,7 +171,7 @@ b) Why does Rafa want more time?
 c) What's Rafa's "bigger picture" idea?
 d) Why does Rafa say "this isn't a condition"?
 
-<details><summary>Resposta</summary>a) Capibaribe: 1 December; Rafa: the 16th; agreement: Monday, the 12th. b) He has a talk on the 30th, a storytelling event on the 8th, and he wants to finish Bridge's pilot properly; he'd rather decide well than fast. c) A partnership: Capibaribe could be one of Brightloop's new Bridge partners, with Rafa as the "bridge" between Dublin and Recife. d) Because he wants it clear that if he goes, he goes for Capibaribe, with or without the partnership.</details>
+<details><summary>Resposta</summary>a) Capibaribe: 1 December; Rafa: the 16th; agreement: Monday, the 12th. b) Bridge's pilot runs until the 15th, and he wants to finish it properly; he'd rather decide well than fast. c) A partnership: Capibaribe could be one of Brightloop's new Bridge partners, with Rafa as the "bridge" between Dublin and Recife. d) Because he wants it clear that if he goes, he goes for Capibaribe, with or without the partnership.</details>
 
 **6. Translate:**
 

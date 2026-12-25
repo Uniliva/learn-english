@@ -41,11 +41,11 @@ criado: 2026-12-25
 
 > **Tom:** *Lads. Kasia has booked the flights. We're coming for Bia's graduation in São Paulo, and then Christmas in Recife. ALL of us.*
 >
-> **Priya:** *Me, Jake and Maya on the same flight. Jake has already bought a hat.*
+> **Priya:** *Me and Jake on the same flight. Jake has already bought a hat.*
 >
 > **Jake:** *It's a sun hat. It's a very serious hat.*
 >
-> **Maya:** *Fiona says she's coming too, "because Grandma insisted on it".*
+> **Maya:** *And I'm flying straight to São Paulo with Fiona. She's coming too, "because Grandma insisted on it".*
 >
 > **Tom:** *And... wait for it...*
 >

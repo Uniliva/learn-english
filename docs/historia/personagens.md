@@ -73,7 +73,7 @@ Aparecem em uma ou duas cenas. Podem voltar, mas não são fixos.
 - **Diego Lima:** primo do Rafa, de Recife (jogavam futebol na rua da avó). Cofundador da Capibaribe Pay, empresa de pagamentos em Recife; em junho, convida o Rafa para ser Head of Engineering (N2 M10, N4 chefão).
 - **Nadia Okafor:** engenheira-chefe da Harbourline Payments, em Londres. Fala muito rápido, tem um quadro cheio de setas atrás dela e lidera o lado de Londres do Project Bridge (N5 M03).
 - **João Ferreira:** dev jovem da equipe da Harbourline em Lisboa. Não entendia os idioms das reuniões; revisou com o Rafa o guia de "plain English" (N5 M03).
-- **Família Shah:** os pais da Priya (Mr. e Mrs. Shah), a avó e o irmão Arjun, 17 anos, que fala gíria de Londres e ganha do Rafa no FIFA. Moram no norte de Londres (N5 M04).
+- **Família Shah:** os pais da Priya (Mr. e Mrs. Shah), a avó e o primo Arjun, 17 anos, que fala gíria de Londres e ganha do Rafa no FIFA. Moram no norte de Londres (N5 M04).
 - **Aoibhinn e Gary:** a prima da Saoirse, de Belfast (30 anos em 29 de outubro do segundo ano), e o namorado dela, de East Belfast, que chama o Rafa de "big lad" (N5 M04).
 - **Larissa Andrade:** cofundadora e CEO da Capibaribe Pay, em Recife. Calma, precisa, sempre com um caderno; nunca promete o que não pode garantir (N5 M05).
 - **Shane Whelan:** fundador irlandês famoso de uma startup de crescimento rápido; diz que "processo é coisa de perdedor". Adversário do Rafa no debate da Liffey Tech Week (N5 M07).

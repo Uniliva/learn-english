@@ -42,7 +42,7 @@ criado: 2026-12-03
 
 *O celular morre. Tela preta. Rafa olha pela janela. O ônibus para no trânsito. Ele pergunta para o rapaz ao lado.*
 
-**Rafa:** Excuse me. How long does it take to Rathmines Town Hall?
+**Rafa:** Excuse me. How long does it take to get to Rathmines Town Hall?
 
 **Rapaz:** With this traffic? Fifteen minutes by bus. But it's only a kilometre. On foot, it takes ten minutes. Walking is faster tonight, honestly.
 

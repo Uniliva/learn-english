@@ -28,7 +28,7 @@ criado: 2026-12-10
 
 ## 🎬 Cena
 
-*Sunday, 12 December, 2 p.m. in Dublin, 11 a.m. in Recife. Video call. On the screen: Grandma, Dona Célia and Bia, in the middle of three open suitcases. The flight is on the nineteenth.*
+*Sunday, 12 December, 2 p.m. in Dublin, 11 a.m. in Recife. Video call. On the screen: Grandma, Dona Célia and Bia, in the middle of three open suitcases. The airline has changed the flights: now they leave on the nineteenth and land in Dublin on Monday, the twentieth.*
 
 **Bia:** Rafa, tell Grandma she can't take four kilos of goma.
 

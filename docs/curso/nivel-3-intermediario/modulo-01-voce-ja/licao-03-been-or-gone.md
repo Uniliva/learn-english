@@ -46,7 +46,7 @@ criado: 2026-12-04
 
 **Rafa:** No. I've never been to the United States.
 
-**Bia:** Me neither. I've been to São Paulo, Salvador and Lisbon. That's my whole passport.
+**Bia:** Me neither. I've been to Salvador, Rio and Lisbon. That's my whole passport.
 
 **Rafa:** Why all the questions?
 
